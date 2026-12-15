@@ -1,0 +1,123 @@
+# Aproch demo: Frappe framework + the Aproch app, nothing else.
+# Start it with `make demo`. Everything listens on 127.0.0.1 only.
+
+x-app: &app
+  image: aproch-frappe:local
+  restart: unless-stopped
+  environment:
+    TZ: Asia/Kolkata
+    APROCH_PAYMENT_MODE: ${APROCH_PAYMENT_MODE:-simulator}
+    RAZORPAY_KEY_ID: ${RAZORPAY_KEY_ID:-}
+    RAZORPAY_KEY_SECRET: ${RAZORPAY_KEY_SECRET:-}
+    RAZORPAY_WEBHOOK_SECRET: ${RAZORPAY_WEBHOOK_SECRET:-}
+  volumes:
+    - sites:/home/frappe/frappe-bench/sites
+    - logs:/home/frappe/frappe-bench/logs
+    # The app source is mounted so edits apply after `make restart`.
+    - ./apps/aproch:/home/frappe/frappe-bench/apps/aproch
+  depends_on:
+    configurator:
+      condition: service_completed_successfully
+
+services:
+  db:
+    image: mariadb:11.8
+    restart: unless-stopped
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+      - --skip-character-set-client-handshake
+      - --skip-innodb-read-only-compressed
+      # MariaDB 11.8 turned snapshot isolation on by default. Frappe expects the
+      # classic InnoDB behaviour, where a locking read sees the latest committed row.
+      - --innodb-snapshot-isolation=OFF
+    environment:
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:?run make demo to create .env}
+      TZ: Asia/Kolkata
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      retries: 30
+    volumes:
+      - db:/var/lib/mysql
+
+  redis-cache:
+    image: redis:7-alpine
+    restart: unless-stopped
+
+  redis-queue:
+    image: redis:7-alpine
+    restart: unless-stopped
+    volumes:
+      - redis-queue:/data
+
+  # webserver_host/port: where the realtime server checks a browser's login. Without them it
+  # calls the page's own URL, which does not exist inside its container.
+  configurator:
+    image: aproch-frappe:local
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    restart: "no"
+    entrypoint: ["bash", "-c"]
+    command:
+      - >
+        bench set-config -g db_host db &&
+        bench set-config -gp db_port 3306 &&
+        bench set-config -g redis_cache redis://redis-cache:6379 &&
+        bench set-config -g redis_queue redis://redis-queue:6379 &&
+        bench set-config -g redis_socketio redis://redis-queue:6379 &&
+        bench set-config -gp socketio_port 9000 &&
+        bench set-config -g webserver_host backend &&
+        bench set-config -gp webserver_port 8000 &&
+        (grep -qx aproch sites/apps.txt || printf 'frappe\naproch\n' > sites/apps.txt)
+    volumes:
+      - sites:/home/frappe/frappe-bench/sites
+    depends_on:
+      db:
+        condition: service_healthy
+      redis-cache:
+        condition: service_started
+      redis-queue:
+        condition: service_started
+
+  backend:
+    <<: *app
+
+  websocket:
+    <<: *app
+    command: ["node", "/home/frappe/frappe-bench/apps/frappe/socketio.js"]
+
+  worker:
+    <<: *app
+    command: ["bench", "worker", "--queue", "long,default,short"]
+
+  scheduler:
+    <<: *app
+    command: ["bench", "schedule"]
+
+  frontend:
+    <<: *app
+    command: ["nginx-entrypoint.sh"]
+    environment:
+      BACKEND: backend:8000
+      SOCKETIO: websocket:9000
+      FRAPPE_SITE_NAME_HEADER: aproch.localhost
+      CLIENT_MAX_BODY_SIZE: 10m
+    volumes:
+      # Listed in full: a service's own volumes replace the shared list rather than adding to it.
+      - sites:/home/frappe/frappe-bench/sites
+      - logs:/home/frappe/frappe-bench/logs
+      - ./apps/aproch:/home/frappe/frappe-bench/apps/aproch
+      - ./docker/nginx/frappe.conf.template:/templates/nginx/frappe.conf.template:ro
+    ports:
+      - "127.0.0.1:${APROCH_PORT:-8080}:8080"
+    depends_on:
+      - backend
+      - websocket
+
+volumes:
+  db:
+  redis-queue:
+  sites:
+  logs:

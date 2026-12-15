@@ -1,0 +1,299 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "ENQ-.####",
+ "creation": "2026-12-15 09:00:00.000000",
+ "description": "Every incoming message, handled in order of arrival.",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enquiry_section",
+  "received_at",
+  "channel",
+  "status",
+  "enquiry_column",
+  "client",
+  "client_label",
+  "contact_name",
+  "assigned_to",
+  "needs_section",
+  "interest",
+  "language",
+  "topic",
+  "needs_column",
+  "message",
+  "safety_flag",
+  "contact_section",
+  "contact_phone",
+  "contact_column",
+  "contact_email",
+  "outcome_section",
+  "acknowledged_at",
+  "session",
+  "minutes_to_book",
+  "outcome_column",
+  "closed_reason"
+ ],
+ "fields": [
+  {
+   "fieldname": "enquiry_section",
+   "fieldtype": "Section Break",
+   "label": ""
+  },
+  {
+   "default": "Now",
+   "fieldname": "received_at",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Received",
+   "reqd": 1
+  },
+  {
+   "fieldname": "channel",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Channel",
+   "options": "WhatsApp\nWebsite\nInstagram\nCampus referral\nPractitioner referral\nFeedback form",
+   "reqd": 1
+  },
+  {
+   "default": "New",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "New\nAcknowledged\nSlot held\nBooked\nClosed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "enquiry_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "client",
+   "fieldtype": "Link",
+   "label": "Client",
+   "options": "Client"
+  },
+  {
+   "fetch_from": "client.display_name",
+   "fieldname": "client_label",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Client",
+   "read_only": 1
+  },
+  {
+   "fieldname": "contact_name",
+   "fieldtype": "Data",
+   "label": "Name given",
+   "reqd": 1
+  },
+  {
+   "fieldname": "assigned_to",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Handled by",
+   "options": "User"
+  },
+  {
+   "fieldname": "needs_section",
+   "fieldtype": "Section Break",
+   "label": "What they need"
+  },
+  {
+   "default": "Therapy",
+   "fieldname": "interest",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Interested in",
+   "options": "Therapy\nNutrition consultation\nNutrition package\nNot sure yet"
+  },
+  {
+   "fieldname": "language",
+   "fieldtype": "Link",
+   "label": "Language",
+   "options": "Spoken Language"
+  },
+  {
+   "fieldname": "topic",
+   "fieldtype": "Link",
+   "label": "Topic",
+   "options": "Support Topic"
+  },
+  {
+   "fieldname": "needs_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "message",
+   "fieldtype": "Small Text",
+   "label": "Message"
+  },
+  {
+   "fieldname": "safety_flag",
+   "fieldtype": "Check",
+   "label": "Safety alert raised",
+   "read_only": 1
+  },
+  {
+   "fieldname": "contact_section",
+   "fieldtype": "Section Break",
+   "label": "Contact details",
+   "permlevel": 0
+  },
+  {
+   "fieldname": "contact_phone",
+   "fieldtype": "Data",
+   "label": "WhatsApp number",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "contact_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "contact_email",
+   "fieldtype": "Data",
+   "label": "Email",
+   "options": "Email",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "outcome_section",
+   "fieldtype": "Section Break",
+   "label": "Outcome"
+  },
+  {
+   "fieldname": "acknowledged_at",
+   "fieldtype": "Datetime",
+   "label": "Acknowledged",
+   "read_only": 1
+  },
+  {
+   "fieldname": "session",
+   "fieldtype": "Link",
+   "label": "Session",
+   "options": "Session",
+   "read_only": 1
+  },
+  {
+   "fieldname": "minutes_to_book",
+   "fieldtype": "Int",
+   "label": "Minutes from first message to booking",
+   "read_only": 1
+  },
+  {
+   "fieldname": "outcome_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "closed_reason",
+   "fieldtype": "Select",
+   "label": "Closed because",
+   "options": "\nBooked\nNo reply\nNot the right fit\nDuplicate\nReferred elsewhere"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-15 09:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Bookings",
+ "name": "Enquiry",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Founder",
+   "share": 1,
+   "submit": 0,
+   "write": 1
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 0,
+   "export": 0,
+   "permlevel": 1,
+   "print": 0,
+   "read": 1,
+   "report": 0,
+   "role": "Founder",
+   "share": 0,
+   "submit": 0,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 0,
+   "write": 1
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 0,
+   "export": 0,
+   "permlevel": 1,
+   "print": 0,
+   "read": 1,
+   "report": 0,
+   "role": "System Manager",
+   "share": 0,
+   "submit": 0,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 0,
+   "export": 0,
+   "permlevel": 0,
+   "print": 0,
+   "read": 1,
+   "report": 1,
+   "role": "Aproch Admin",
+   "share": 0,
+   "submit": 0,
+   "write": 1
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 0,
+   "export": 0,
+   "permlevel": 1,
+   "print": 0,
+   "read": 1,
+   "report": 0,
+   "role": "Aproch Admin",
+   "share": 0,
+   "submit": 0,
+   "write": 1
+  }
+ ],
+ "search_fields": "channel,status",
+ "sort_field": "received_at",
+ "sort_order": "ASC",
+ "states": [],
+ "title_field": "contact_name",
+ "track_changes": 1
+}

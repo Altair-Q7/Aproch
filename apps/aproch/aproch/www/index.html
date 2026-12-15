@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aproch Health — Mental wellness support for young India</title>
+  <meta name="description" content="Book a session with a verified clinical psychologist. Online. Affordable. Confidential.">
+  <link rel="preload" href="/assets/aproch/site/fonts/google_sans_latin_400_normal-s.p.0o7bjzcm1a7k8.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/aproch/site/fonts/google_sans_latin_700_normal-s.p.38z7ikol2z7zi.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="/assets/aproch/site/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/aproch/site/styles/main.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="/">
+        <img src="/assets/aproch/site/images/aproch-logo.svg" alt="Aproch Health" width="171" height="56">
+      </a>
+      <div class="nav-links">
+        <a class="nav-link active" href="/">Home</a>
+        <a class="nav-link" href="/how-it-works">How It Works</a>
+        <a class="nav-link" href="/our-psychologist">Our Psychologists</a>
+        <div class="nav-dropdown" id="servicesDropdown">
+          <button type="button" class="nav-dropdown-toggle" id="servicesToggle" aria-expanded="false" aria-haspopup="menu">
+            Our Services
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu" aria-label="Our Services">
+            <a role="menuitem" href="/therapy">Therapy</a>
+            <a role="menuitem" href="/nutrition">Food &amp; Nutrition</a>
+          </div>
+        </div>
+        <a class="nav-link" href="/contact">Contact</a>
+      </div>
+      <div class="nav-right">
+        <a class="pill-outline-red" href="/crisis-help">Crisis Help</a>
+        <time class="time-pill" id="indiaTime" aria-label="Current time in India" datetime="">--:-- pm</time>
+        <a class="btn-coral" href="/book">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path><path d="m9 16 2 2 4-4"></path></svg>
+          Book a Session
+        </a>
+      </div>
+      <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
+      </button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+      <a class="mobile-link active" href="/">Home</a>
+      <a class="mobile-link" href="/how-it-works">How It Works</a>
+      <a class="mobile-link" href="/our-psychologist">Our Psychologists</a>
+      <button class="mobile-services-toggle" id="mobileServicesToggle" aria-expanded="false" type="button">
+        <span>Our Services</span>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+      </button>
+      <div class="mobile-sub" id="mobileServicesSub">
+        <a href="/therapy">Therapy</a>
+        <a href="/nutrition">Food &amp; Nutrition</a>
+      </div>
+      <a class="mobile-link" href="/contact">Contact</a>
+      <div class="mobile-menu-actions">
+        <a class="pill-outline-red" href="/crisis-help">Crisis Help</a>
+        <a class="btn-coral" href="/book">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path><path d="m9 16 2 2 4-4"></path></svg>
+          Book a Session
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <!-- Hero -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <h1 id="heroHeading">
+          <span class="hero-title-visible">You matter. Your wellbeing matters.</span>
+          <span class="hero-title-space" aria-hidden="true">You matter. Your wellbeing matters.</span>
+        </h1>
+        <p class="hero-sub">Book your first conversation, let us handle the rest</p>
+        <div class="hero-cta-wrap">
+          <a class="hero-book-btn" href="/book">
+            <img src="/assets/aproch/site/images/hero-book-cat.png" alt="Book Appointment" width="640" height="200" draggable="false">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why people choose Aproch -->
+    <section class="why-section" aria-labelledby="why-title">
+      <div class="why-head">
+        <h2 class="section-title" id="why-title">Why people choose Aproch</h2>
+        <p class="section-lead">Care that feels human — clear, private, and built around you.</p>
+      </div>
+
+      <div class="feature-track" id="featureTrack" aria-label="Why people choose Aproch highlights">
+        <article class="feature-card pink" data-feature="0" id="feature-card-0" role="tabpanel" aria-labelledby="feature-tab-0">
+          <div class="feature-icon">
+            <img src="/assets/aproch/site/images/feature-compassionate-care.jpg" alt="Smiling heart icon" width="96" height="96" loading="eager">
+          </div>
+          <h3>Compassionate Care</h3>
+          <p>A warm, judgment-free space where you’re heard with care — so opening up feels a little easier.</p>
+          <a class="feature-btn pink" href="/therapy">Explore therapy</a>
+        </article>
+
+        <article class="feature-card yellow" data-feature="1" id="feature-card-1" role="tabpanel" aria-labelledby="feature-tab-1">
+          <div class="feature-icon">
+            <img src="/assets/aproch/site/images/feature-personalized-support.jpg" alt="Smiling plant icon" width="96" height="96" loading="eager">
+          </div>
+          <h3>Personalized Support</h3>
+          <p>Plans and sessions shaped around your goals, pace, and daily life — not a one-size-fits-all script.</p>
+          <a class="feature-btn amber" href="/book">Book a session</a>
+        </article>
+
+        <article class="feature-card mint" data-feature="2" id="feature-card-2" role="tabpanel" aria-labelledby="feature-tab-2">
+          <div class="feature-icon">
+            <img src="/assets/aproch/site/images/feature-evidence-based.jpg" alt="Smiling book with checkmark icon" width="96" height="96" loading="eager">
+          </div>
+          <h3>Evidence-Based</h3>
+          <p>Guidance grounded in proven approaches, delivered by trained professionals who stay with you.</p>
+          <a class="feature-btn green" href="/how-it-works">How it works</a>
+        </article>
+
+        <article class="feature-card blue" data-feature="3" id="feature-card-3" role="tabpanel" aria-labelledby="feature-tab-3">
+          <div class="feature-icon">
+            <img src="/assets/aproch/site/images/feature-safe-confidential.jpg" alt="Smiling shield with lock icon" width="96" height="96" loading="eager">
+          </div>
+          <h3>Safe &amp; Confidential</h3>
+          <p>Your conversations stay private. We protect your information so you can focus on feeling better.</p>
+          <a class="feature-btn blue" href="/book">Get started</a>
+        </article>
+      </div>
+
+      <div class="feature-dots" role="tablist" aria-label="Why people choose Aproch slides">
+        <button type="button" role="tab" aria-selected="true" aria-controls="feature-card-0" id="feature-tab-0" aria-label="Show Compassionate Care" class="feature-dot active" data-slide="0"></button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="feature-card-1" id="feature-tab-1" aria-label="Show Personalized Support" class="feature-dot" data-slide="1"></button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="feature-card-2" id="feature-tab-2" aria-label="Show Evidence-Based" class="feature-dot" data-slide="2"></button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="feature-card-3" id="feature-tab-3" aria-label="Show Safe &amp; Confidential" class="feature-dot" data-slide="3"></button>
+      </div>
+    </section>
+    <!-- Our mental health services -->
+    <section class="services-section" aria-labelledby="services-title">
+      <div class="services-inner">
+        <h2 class="section-title" id="services-title">Our mental health services</h2>
+        <p class="section-lead">Online support for your mental wellbeing.</p>
+        <a class="how-booking-link" href="/how-it-works">
+          <span>How booking works</span>
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+        </a>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-card-head">
+              <span class="service-icon">
+                <img src="/assets/aproch/site/images/service-therapy.jpg" alt="Therapy session illustration" width="64" height="64">
+              </span>
+              <h3>Therapy</h3>
+            </div>
+            <p class="service-desc">A space to talk, reflect and feel supported.</p>
+            <ul class="service-list">
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="check-purple" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                <span>100% online sessions</span>
+              </li>
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="check-purple" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                <span>Choose psychologist and slot → WhatsApp confirmation → payment before session</span>
+              </li>
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="check-purple" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                <span>Attend session with follow-up support</span>
+              </li>
+            </ul>
+            <a class="service-link" href="/therapy">Learn more <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card-head">
+              <span class="service-icon">
+                <img src="/assets/aproch/site/images/service-nutrition.jpg" alt="Nutrition bowl illustration" width="64" height="64">
+              </span>
+              <h3>Food &amp; Nutrition</h3>
+            </div>
+            <p class="service-desc">Build a healthier relationship with food.</p>
+            <div class="service-meta">
+              <span class="service-meta-label">Pricing</span>
+              <ul class="price-list">
+                <li><strong>Initial consultation</strong> <span>— ₹400</span></li>
+                <li><strong>1-month package</strong> <span>— ₹3,499</span></li>
+              </ul>
+            </div>
+            <ul class="service-list">
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="check-green" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                <span>Initial goals consultation</span>
+              </li>
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="check-green" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                <span>Personalized plan via WhatsApp</span>
+              </li>
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="check-green" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                <span>Ongoing food logging, check-ins and reviews with adjustments</span>
+              </li>
+            </ul>
+            <a class="service-link green" href="/nutrition">Learn more <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- Our Psychologists -->
+    <section class="psych-section" aria-labelledby="psych-title">
+      <div class="psych-inner">
+        <h2 class="section-title" id="psych-title">Our Psychologists</h2>
+        <p class="section-lead">Online therapy with trained psychologists</p>
+
+        <div class="psych-grid">
+          <article class="person-card">
+            <div class="person-top">
+              <div class="person-photo"><img src="/assets/aproch/site/images/psychologists/safiyath-t-s.webp" alt="Safiyath T S" loading="lazy" width="300" height="375"></div>
+              <div class="person-meta">
+                <div class="avail-badge"><span class="avail-dot"></span>Available for online sessions</div>
+                <h3 class="person-name">Safiyath T S</h3>
+                <p class="person-role">Consultant Psychologist</p>
+                <p class="person-degree">M.Sc. Applied Psychology</p>
+                <div class="person-stats">
+                  <div class="person-stat"><span class="person-stat-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span><div class="person-stat-copy"><p class="person-stat-value">530+</p><p class="person-stat-label">hours of therapy experience</p></div></div>
+                  <div class="person-stat"><span class="person-stat-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12"></path><path d="M6 8h12"></path><path d="m6 13 8.5 8"></path><path d="M6 13h3"></path><path d="M9 13c6.667 0 6.667-10 0-10"></path></svg></span><div class="person-stat-copy"><p class="person-stat-value">₹799</p><p class="person-stat-label">per session · video or audio</p></div></div>
+                </div>
+              </div>
+            </div>
+            <p class="person-quote">— Healing starts here —</p>
+            <div class="person-actions">
+              <a class="btn-small primary" href="/book?psychologist=safiyath-t-s">Book a Session</a>
+              <a class="btn-small outline" href="/our-psychologist/safiyath-t-s">View full profile</a>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="person-top">
+              <div class="person-photo"><img src="/assets/aproch/site/images/psychologists/swathija-das-kv.webp" alt="Swathija Das K V" loading="lazy" width="300" height="375"></div>
+              <div class="person-meta">
+                <div class="avail-badge"><span class="avail-dot"></span>Available for online sessions</div>
+                <h3 class="person-name">Swathija Das K V</h3>
+                <p class="person-role">Consultant Psychologist</p>
+                <p class="person-degree">M.Sc. Psychology</p>
+                <div class="person-stats">
+                  <div class="person-stat"><span class="person-stat-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span><div class="person-stat-copy"><p class="person-stat-value">1000+</p><p class="person-stat-label">hours of therapy experience</p></div></div>
+                  <div class="person-stat"><span class="person-stat-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12"></path><path d="M6 8h12"></path><path d="m6 13 8.5 8"></path><path d="M6 13h3"></path><path d="M9 13c6.667 0 6.667-10 0-10"></path></svg></span><div class="person-stat-copy"><p class="person-stat-value">₹999</p><p class="person-stat-label">per session · video or audio</p></div></div>
+                </div>
+              </div>
+            </div>
+            <p class="person-quote">— One conversation at a time —</p>
+            <div class="person-actions">
+              <a class="btn-small primary" href="/book?psychologist=swathija-das-kv">Book a Session</a>
+              <a class="btn-small outline" href="/our-psychologist/swathija-das-kv">View full profile</a>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="person-top">
+              <div class="person-photo"><img src="/assets/aproch/site/images/psychologists/parvathi-r.webp" alt="Parvathi R" loading="lazy" width="300" height="375"></div>
+              <div class="person-meta">
+                <div class="avail-badge"><span class="avail-dot"></span>Available for online sessions</div>
+                <h3 class="person-name">Parvathi R</h3>
+                <p class="person-role">Consultant Psychologist &amp; Certified Clinical Hypnotherapist</p>
+                <p class="person-degree">MA Psychology</p>
+                <div class="person-stats">
+                  <div class="person-stat"><span class="person-stat-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span><div class="person-stat-copy"><p class="person-stat-value">480+</p><p class="person-stat-label">hours of therapy experience</p></div></div>
+                  <div class="person-stat"><span class="person-stat-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12"></path><path d="M6 8h12"></path><path d="m6 13 8.5 8"></path><path d="M6 13h3"></path><path d="M9 13c6.667 0 6.667-10 0-10"></path></svg></span><div class="person-stat-copy"><p class="person-stat-value">₹799</p><p class="person-stat-label">per session · video or audio</p></div></div>
+                </div>
+              </div>
+            </div>
+            <p class="person-quote">— Healing starts here —</p>
+            <div class="person-actions">
+              <a class="btn-small primary" href="/book?psychologist=parvathi-r">Book a Session</a>
+              <a class="btn-small outline" href="/our-psychologist/parvathi-r">View full profile</a>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="person-top">
+              <div class="person-photo"><img src="/assets/aproch/site/images/psychologists/gopika-muraleedhran.webp" alt="Gopika Muraleedhran" loading="lazy" width="300" height="375"></div>
+              <div class="person-meta">
+                <div class="avail-badge"><span class="avail-dot"></span>Available for online sessions</div>
+                <h3 class="person-name">Gopika Muraleedhran</h3>
+                <p class="person-role">Consultant Psychologist</p>
+                <p class="person-degree">M.Sc. Psychology</p>
+                <div class="person-stats">
+                  <div class="person-stat"><span class="person-stat-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span><div class="person-stat-copy"><p class="person-stat-value">520+</p><p class="person-stat-label">hours of therapy experience</p></div></div>
+                  <div class="person-stat"><span class="person-stat-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12"></path><path d="M6 8h12"></path><path d="m6 13 8.5 8"></path><path d="M6 13h3"></path><path d="M9 13c6.667 0 6.667-10 0-10"></path></svg></span><div class="person-stat-copy"><p class="person-stat-value">₹799</p><p class="person-stat-label">per session · video or audio</p></div></div>
+                </div>
+              </div>
+            </div>
+            <p class="person-quote">— Lasting well-being begins here —</p>
+            <div class="person-actions">
+              <a class="btn-small primary" href="/book?psychologist=gopika-muraleedhran">Book a Session</a>
+              <a class="btn-small outline" href="/our-psychologist/gopika-muraleedhran">View full profile</a>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="person-top">
+              <div class="person-photo"><img src="/assets/aproch/site/images/psychologists/nidhuna-narayanan.webp" alt="Nidhuna Narayanan" loading="lazy" width="300" height="375"></div>
+              <div class="person-meta">
+                <div class="avail-badge"><span class="avail-dot"></span>Available for online sessions</div>
+                <h3 class="person-name">Nidhuna Narayanan</h3>
+                <p class="person-role">Consultant Psychologist</p>
+                <p class="person-degree">M.Sc. Psychology</p>
+                <div class="person-stats">
+                  <div class="person-stat"><span class="person-stat-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span><div class="person-stat-copy"><p class="person-stat-value">560+</p><p class="person-stat-label">hours of therapy experience</p></div></div>
+                  <div class="person-stat"><span class="person-stat-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12"></path><path d="M6 8h12"></path><path d="m6 13 8.5 8"></path><path d="M6 13h3"></path><path d="M9 13c6.667 0 6.667-10 0-10"></path></svg></span><div class="person-stat-copy"><p class="person-stat-value">₹799</p><p class="person-stat-label">per session · video or audio</p></div></div>
+                </div>
+              </div>
+            </div>
+            <p class="person-quote">— Your story matters —</p>
+            <div class="person-actions">
+              <a class="btn-small primary" href="/book?psychologist=nidhuna-narayanan">Book a Session</a>
+              <a class="btn-small outline" href="/our-psychologist/nidhuna-narayanan">View full profile</a>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="person-top">
+              <div class="person-photo"><img src="/assets/aproch/site/images/psychologists/sagar-m.jpg" alt="Sagar M" loading="lazy" width="300" height="375"></div>
+              <div class="person-meta">
+                <div class="avail-badge"><span class="avail-dot"></span>Available for online sessions</div>
+                <h3 class="person-name">Sagar M</h3>
+                <p class="person-role">Psychologist</p>
+                <p class="person-degree">M.Sc. Clinical Psychology</p>
+                <div class="person-stats">
+                  <div class="person-stat"><span class="person-stat-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span><div class="person-stat-copy"><p class="person-stat-value">430+</p><p class="person-stat-label">hours of therapy experience</p></div></div>
+                  <div class="person-stat"><span class="person-stat-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12"></path><path d="M6 8h12"></path><path d="m6 13 8.5 8"></path><path d="M6 13h3"></path><path d="M9 13c6.667 0 6.667-10 0-10"></path></svg></span><div class="person-stat-copy"><p class="person-stat-value">₹799</p><p class="person-stat-label">per session · video or audio</p></div></div>
+                </div>
+              </div>
+            </div>
+            <p class="person-quote">— A safe space to understand and grow —</p>
+            <div class="person-actions">
+              <a class="btn-small primary" href="/book?psychologist=sagar-m">Book a Session</a>
+              <a class="btn-small outline" href="/our-psychologist/sagar-m">View full profile</a>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="person-top">
+              <div class="person-photo"><img src="/assets/aproch/site/images/psychologists/madhav-chaturvedi.jpg" alt="Madhav Chaturvedi" loading="lazy" width="300" height="375"></div>
+              <div class="person-meta">
+                <div class="avail-badge"><span class="avail-dot"></span>Available for online sessions</div>
+                <h3 class="person-name">Madhav Chaturvedi</h3>
+                <p class="person-role">Consultant Psychologist</p>
+                <p class="person-degree">MSc Counselling Psychology</p>
+                <div class="person-stats">
+                  <div class="person-stat"><span class="person-stat-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span><div class="person-stat-copy"><p class="person-stat-value">450+</p><p class="person-stat-label">hours of therapy experience</p></div></div>
+                  <div class="person-stat"><span class="person-stat-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12"></path><path d="M6 8h12"></path><path d="m6 13 8.5 8"></path><path d="M6 13h3"></path><path d="M9 13c6.667 0 6.667-10 0-10"></path></svg></span><div class="person-stat-copy"><p class="person-stat-value">₹749</p><p class="person-stat-label">per session · video or audio</p></div></div>
+                </div>
+              </div>
+            </div>
+            <p class="person-quote">— A warm space to re-author your story —</p>
+            <div class="person-actions">
+              <a class="btn-small primary" href="/book?psychologist=madhav-chaturvedi">Book a Session</a>
+              <a class="btn-small outline" href="/our-psychologist/madhav-chaturvedi">View full profile</a>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="person-top">
+              <div class="person-photo"><img src="/assets/aproch/site/images/psychologists/ranjeeta-patil.jpg" alt="Ranjeeta Shantappa R. Patil" loading="lazy" width="300" height="375"></div>
+              <div class="person-meta">
+                <div class="avail-badge"><span class="avail-dot"></span>Available for online sessions</div>
+                <h3 class="person-name">Ranjeeta Shantappa R. Patil</h3>
+                <p class="person-role">Consultant Psychologist</p>
+                <p class="person-degree">M.Sc. Clinical Psychology</p>
+                <div class="person-stats">
+                  <div class="person-stat"><span class="person-stat-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span><div class="person-stat-copy"><p class="person-stat-value">510+</p><p class="person-stat-label">hours of therapy experience</p></div></div>
+                  <div class="person-stat"><span class="person-stat-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12"></path><path d="M6 8h12"></path><path d="m6 13 8.5 8"></path><path d="M6 13h3"></path><path d="M9 13c6.667 0 6.667-10 0-10"></path></svg></span><div class="person-stat-copy"><p class="person-stat-value">₹799</p><p class="person-stat-label">per session · video or audio</p></div></div>
+                </div>
+              </div>
+            </div>
+            <p class="person-quote">— Make sense of your experiences —</p>
+            <div class="person-actions">
+              <a class="btn-small primary" href="/book?psychologist=ranjeeta-patil">Book a Session</a>
+              <a class="btn-small outline" href="/our-psychologist/ranjeeta-patil">View full profile</a>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="person-top">
+              <div class="person-photo"><img src="/assets/aproch/site/images/psychologists/theertha.jpg" alt="Theertha" loading="lazy" width="300" height="375"></div>
+              <div class="person-meta">
+                <div class="avail-badge"><span class="avail-dot"></span>Available for online sessions</div>
+                <h3 class="person-name">Theertha</h3>
+                <p class="person-role">Psychologist</p>
+                <p class="person-degree">M.Sc. Clinical &amp; Counselling Psychology</p>
+                <div class="person-stats">
+                  <div class="person-stat"><span class="person-stat-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span><div class="person-stat-copy"><p class="person-stat-value">490+</p><p class="person-stat-label">hours of therapy experience</p></div></div>
+                  <div class="person-stat"><span class="person-stat-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12"></path><path d="M6 8h12"></path><path d="m6 13 8.5 8"></path><path d="M6 13h3"></path><path d="M9 13c6.667 0 6.667-10 0-10"></path></svg></span><div class="person-stat-copy"><p class="person-stat-value">₹799</p><p class="person-stat-label">per session · video or audio</p></div></div>
+                </div>
+              </div>
+            </div>
+            <p class="person-quote">— Assessment, CBT, and individual care —</p>
+            <div class="person-actions">
+              <a class="btn-small primary" href="/book?psychologist=theertha">Book a Session</a>
+              <a class="btn-small outline" href="/our-psychologist/theertha">View full profile</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="nutrition-banner">
+          <h2 class="section-title">Food &amp; Nutrition</h2>
+          <p class="section-lead">Clinical dietitian support for lasting habits</p>
+          <article class="person-card">
+            <div class="person-top">
+              <div class="person-photo"><img src="/assets/aproch/site/images/nutritionists/prathyusha-k-v.webp" alt="Prathyusha K. V." loading="lazy" width="300" height="375"></div>
+              <div class="person-meta">
+                <div class="avail-badge"><span class="avail-dot"></span>Available for online sessions</div>
+                <h3 class="person-name">Prathyusha K. V.</h3>
+                <p class="person-role">Clinical Dietitian</p>
+                <p class="person-degree">MSc. Dietetics &amp; Food Service Management</p>
+                <div class="person-stats">
+                  <div class="person-stat"><span class="person-stat-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span><div class="person-stat-copy"><p class="person-stat-value">100+</p><p class="person-stat-label">hours of nutrition practice</p></div></div>
+                  <div class="person-stat"><span class="person-stat-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12"></path><path d="M6 8h12"></path><path d="m6 13 8.5 8"></path><path d="M6 13h3"></path><path d="M9 13c6.667 0 6.667-10 0-10"></path></svg></span><div class="person-stat-copy"><p class="person-stat-value">₹400</p><p class="person-stat-label">consult from · packages available</p></div></div>
+                </div>
+              </div>
+            </div>
+            <p class="person-quote">— Informed food choices, lasting well-being —</p>
+            <div class="person-actions">
+              <a class="btn-small primary" href="/book?service=nutrition&nutritionist=prathyusha-k-v" style="background:#059669;box-shadow:0 8px 22px #05966947;">Book a consultation</a>
+              <a class="btn-small outline" href="/nutrition/prathyusha-k-v">View full profile</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- About -->
+    <section class="about-section" aria-labelledby="about-title">
+      <div class="about-inner">
+        <span class="about-kicker">About Aproch Health</span>
+        <h2 class="about-title" id="about-title"><span>We're</span><span class="accent">reimagining</span><span>how</span><span>people</span><span>access</span><span class="accent">mental</span><span class="accent">health</span><span>care</span></h2>
+        <div class="about-copy">
+          <p>We make trusted online care easier to find and book — without the friction of outdated systems.</p>
+          <p>We support students and young adults who want practical help with mental wellbeing and everyday nourishment.</p>
+          <p>Sessions are fully online, so you can show up from wherever you are.</p>
+          <p>Care on your terms: choose your professional, pick a time, and confirm on WhatsApp.</p>
+        </div>
+        <div class="about-stats">
+          <div class="about-stat">
+            <p class="about-stat-value">₹477</p>
+            <p class="about-stat-label">Starting Price</p>
+          </div>
+          <div class="about-stat">
+            <p class="about-stat-value">59%</p>
+            <p class="about-stat-label">Online Sessions</p>
+          </div>
+          <div class="about-stat">
+            <p class="about-stat-value">1+</p>
+            <p class="about-stat-label">Years Experience</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Steps -->
+    <section class="steps-section" aria-labelledby="steps-title">
+      <div class="steps-inner">
+        <span class="steps-kicker">Simple process</span>
+        <h2 class="section-title" id="steps-title">Book your first session in 3 steps</h2>
+        <p class="section-lead">From choosing a professional to confirming on WhatsApp — clear steps, no guesswork.</p>
+
+        <div class="steps-row">
+          <div class="step-item">
+            <div class="step-circle-wrap">
+              <div class="step-circle">
+                <img src="/assets/aproch/site/images/step-choose-psychologist.jpg" alt="Smiling calendar icon" width="96" height="96">
+              </div>
+              <div class="step-badge" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>
+              </div>
+            </div>
+            <span class="step-label">Step 1</span>
+            <span class="step-title">Choose your psychologist</span>
+            <span class="step-desc">Browse available professionals and select the right fit.</span>
+          </div>
+
+          <div class="step-line" aria-hidden="true"><div class="step-line-fill"></div></div>
+
+          <div class="step-item">
+            <div class="step-circle-wrap">
+              <div class="step-circle">
+                <img src="/assets/aproch/site/images/step-pick-datetime.jpg" alt="Smiling clock icon" width="96" height="96">
+              </div>
+              <div class="step-badge" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>
+              </div>
+            </div>
+            <span class="step-label">Step 2</span>
+            <span class="step-title">Pick a date &amp; time</span>
+            <span class="step-desc">Select a slot that works for you.</span>
+          </div>
+
+          <div class="step-line" aria-hidden="true"><div class="step-line-fill"></div></div>
+
+          <div class="step-item">
+            <div class="step-circle-wrap">
+              <div class="step-circle">
+                <img src="/assets/aproch/site/images/step-confirm-whatsapp.jpg" alt="Smiling chat bubble icon" width="96" height="96">
+              </div>
+              <div class="step-badge" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>
+              </div>
+            </div>
+            <span class="step-label">Step 3</span>
+            <span class="step-title">Confirm on WhatsApp</span>
+            <span class="step-desc">Send your booking request and we’ll confirm your slot.</span>
+          </div>
+        </div>
+        <div class="steps-cta">
+          <a class="btn-coral" href="/book">Book a Session</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why students choose us -->
+    <section class="stack-section" aria-labelledby="students-title">
+      <div class="stack-inner">
+        <h2 class="section-title" id="students-title">Why students choose us</h2>
+        <div class="stack-stage" id="stackStage">
+          <ul class="stack-list" id="stackList" aria-label="Reasons students choose us">
+            <li class="stack-card" style="z-index:5; transform:translateY(0) scale(1); filter:brightness(1);">
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&h=600&fit=crop" alt="Students in a supportive group setting" loading="lazy">
+              <div class="stack-card-overlay" aria-hidden="true"></div>
+              <div class="stack-card-copy">
+                <h3>Confidential &amp; safe</h3>
+                <p>Sessions are private, online, and conducted by an RCI-registered clinical psychologist.</p>
+              </div>
+            </li>
+            <li class="stack-card" style="z-index:4; transform:translateY(-10%) scale(0.94); filter:brightness(0.85);">
+              <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800&h=600&fit=crop" alt="Planning and scheduling on a laptop" loading="lazy">
+              <div class="stack-card-overlay" aria-hidden="true"></div>
+              <div class="stack-card-copy">
+                <h3>Flexible scheduling</h3>
+                <p>Book around your classes and hostel life — evenings and weekends available.</p>
+              </div>
+            </li>
+            <li class="stack-card" style="z-index:3; transform:translateY(-20%) scale(0.88); filter:brightness(0.7);">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&h=600&fit=crop" alt="Young professional smiling confidently" loading="lazy">
+              <div class="stack-card-overlay" aria-hidden="true"></div>
+              <div class="stack-card-copy">
+                <h3>Affordable support</h3>
+                <p>Introductory sessions from ₹500, designed for students and young adults.</p>
+              </div>
+            </li>
+            <li class="stack-card" style="z-index:2; transform:translateY(-30%) scale(0.82); filter:brightness(0.55);">
+              <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&h=600&fit=crop" alt="Online video call therapy session" loading="lazy">
+              <div class="stack-card-overlay" aria-hidden="true"></div>
+              <div class="stack-card-copy">
+                <h3>100% online</h3>
+                <p>Meet your psychologist from anywhere — video or audio via Google Meet.</p>
+              </div>
+            </li>
+            <li class="stack-card" style="z-index:1; transform:translateY(-40%) scale(0.76); filter:brightness(0.4);">
+              <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=800&h=600&fit=crop" alt="Students studying together on campus" loading="lazy">
+              <div class="stack-card-overlay" aria-hidden="true"></div>
+              <div class="stack-card-copy">
+                <h3>Built for students</h3>
+                <p>Care tailored to academic stress, transitions, and life as a young adult in India.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <p class="stack-hint">Drag the top card upward to see the next reason</p>
+      </div>
+    </section>
+    <!-- FAQ -->
+    <section class="faq-section" aria-labelledby="faq-title">
+      <div class="faq-inner">
+        <h2 class="section-title" id="faq-title">Common questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Is my session confidential?</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="faq-chevron" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            <div class="faq-a" aria-hidden="true"><div class="faq-a-inner">Yes. Your sessions and personal information are kept private and handled with care. We only share information when required by law or to prevent serious harm.</div></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>What platform is the session conducted on?</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="faq-chevron" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            <div class="faq-a" aria-hidden="true"><div class="faq-a-inner">Sessions are conducted online via Google Meet. You’ll receive the joining details after your booking is confirmed on WhatsApp.</div></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Can I cancel or reschedule?</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="faq-chevron" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            <div class="faq-a" aria-hidden="true"><div class="faq-a-inner">Yes. You can reschedule or cancel by reaching out to us on WhatsApp. Please check our refund and rescheduling policy for timing details.</div></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>What qualifications do our psychologists have?</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="faq-chevron" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            <div class="faq-a" aria-hidden="true"><div class="faq-a-inner">Every professional on Aproch holds at least a postgraduate degree (M.A./M.Sc.) in Psychology or a related mental health discipline. Each profile shows qualifications, experience, and areas of focus so you can choose with confidence.</div></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>How do I book and pay?</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="faq-chevron" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            <div class="faq-a" aria-hidden="true"><div class="faq-a-inner">Complete the booking form on our website, then send your details to us on WhatsApp. We’ll confirm your slot and share payment instructions if needed. UPI and other common methods are accepted once your booking is confirmed.</div></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>What happens after I book?</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="faq-chevron" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            <div class="faq-a" aria-hidden="true"><div class="faq-a-inner">After you send your booking request on WhatsApp, we’ll confirm your slot. About 30 minutes before your session, your psychologist or dietitian will share the Google Meet link. Just click the link when it’s time — that’s it.</div></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>How long is a session?</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="faq-chevron" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            <div class="faq-a" aria-hidden="true"><div class="faq-a-inner">Therapy introductory sessions are 60 minutes; fees vary by psychologist (₹499–₹999). Nutrition offers an initial consultation (₹400) or a 1-month package (₹3,499) — details are shown when you book.</div></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Can I switch psychologists later?</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="faq-chevron" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            <div class="faq-a" aria-hidden="true"><div class="faq-a-inner">Yes. You can choose a different psychologist when booking a new session. If you’d like guidance on who might be the best fit, reach out to us on WhatsApp and we’ll help you decide.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="footer-logo" href="/">
+            <img src="/assets/aproch/site/images/aproch-logo.svg" alt="Aproch Health" width="171" height="56">
+          </a>
+          <p class="footer-tagline">Mental wellness, made accessible — online therapy and nutrition support for students and young adults.</p>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/aprochhere" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg>
+            </a>
+            <a href="https://www.linkedin.com/company/aprochhere/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8.5h4V23h-4V8.5zM8.5 8.5h3.8v2h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V23h-4v-7.1c0-1.7-.03-3.88-2.37-3.88-2.37 0-2.73 1.85-2.73 3.76V23h-4V8.5z"></path></svg>
+            </a>
+            <a href="https://www.facebook.com/share/1Ef38bBwd6/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-title">Explore</p>
+          <ul class="footer-links">
+            <li><a href="/therapy">Therapy</a></li>
+            <li><a href="/nutrition">Food &amp; Nutrition</a></li>
+            <li><a href="/our-psychologist">Our Psychologists</a></li>
+            <li><a href="/how-it-works">How It Works</a></li>
+            <li><a href="/book">Book a Session</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-title">Support</p>
+          <ul class="footer-links">
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms</a></li>
+            <li><a href="/refund-policy">Refund Policy</a></li>
+            <li><a href="/minor-safety-policy">Minor Safety</a></li>
+            <li><a href="/security-policy">Security Policy</a></li>
+            <li><a href="/crisis-help">Crisis Help</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Aproch Health. All rights reserved.</p>
+        <p class="footer-credit">Website by <a href="https://kaltrix.live/" target="_blank" rel="noopener noreferrer">Kaltrix</a></p>
+        <p class="footer-disclaimer">Aproch Health does not handle medical or psychological emergencies. If you are in crisis, see <a class="footer-disclaimer-link" href="/crisis-help">Crisis Help</a> or contact iCall: <a href="tel:919152987821" class="footer-disclaimer-link">9152987821</a>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/aproch/site/js/main.js"></script>
+  <a class="demo-ribbon" href="/desk/aproch-operations"><span>Demo</span> Open the staff view →</a>
+</body>
+</html>

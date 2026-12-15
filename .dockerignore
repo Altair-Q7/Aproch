@@ -1,0 +1,4 @@
+*
+!apps/aproch
+apps/aproch/**/__pycache__
+apps/aproch/**/node_modules

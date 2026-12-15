@@ -1,0 +1,127 @@
+@import url('./brand.css');
+
+html:not([data-theme='dark']) {
+  --bg-color: var(--aproch-paper);
+  --subtle-accent: #f6f9f4;
+  --fg-color: #ffffff;
+  --surface-base: #ffffff;
+  --surface-gray-1: #f8f7f2;
+  --surface-sidebar: #f8f8ef;
+  --text-color: var(--aproch-ink);
+  --heading-color: var(--aproch-ink);
+  --border-color: #e7e7dc;
+  --btn-primary: var(--aproch-blue);
+  --btn-primary-hover: var(--aproch-blue-hover);
+  --primary-color: var(--aproch-blue);
+  --font-stack: var(--aproch-font);
+  --input-focus: #eef5ff;
+}
+
+html:not([data-theme='dark']) .main-section,
+html:not([data-theme='dark']) .page-container {
+  background-color: var(--aproch-paper);
+}
+
+html:not([data-theme='dark']) .page-head,
+html:not([data-theme='dark']) .navbar {
+  background-color: #fffefa;
+  border-color: #e7e7dc;
+}
+
+html:not([data-theme='dark']) .btn.btn-primary:not(:disabled),
+html:not([data-theme='dark']) .es-button[data-variant='solid']:not(:disabled) {
+  background: var(--aproch-blue);
+  color: white;
+}
+
+html:not([data-theme='dark']) .btn.btn-primary:hover,
+html:not([data-theme='dark']) .es-button[data-variant='solid']:hover {
+  background: var(--aproch-blue-hover);
+}
+
+html:not([data-theme='dark']) .btn,
+html:not([data-theme='dark']) .form-control {
+  border-radius: 8px;
+}
+
+.widget.custom-block-widget-box:has(.widget-body:not(:empty)) {
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.widget.shortcut-widget-box:is([aria-label='Open enquiries'], [aria-label='Payments to verify'],
+    [aria-label='Confirmed bookings'], [aria-label='UPI payments and refunds']) {
+  --queue-color: var(--aproch-sky);
+  background: var(--queue-color);
+  color: var(--aproch-ink);
+  border: 1px solid #1d3b2714;
+  border-radius: 16px;
+  padding: 15px;
+  min-height: 68px;
+  height: auto;
+  box-shadow: 0 4px 12px #1738270a;
+  transition: transform .16s, box-shadow .16s;
+}
+
+.widget.shortcut-widget-box[aria-label='Open enquiries'] { --queue-color: var(--aproch-pink); }
+.widget.shortcut-widget-box[aria-label='Payments to verify'] { --queue-color: var(--aproch-yellow); }
+.widget.shortcut-widget-box[aria-label='Confirmed bookings'] { --queue-color: var(--aproch-mint); }
+
+.widget.shortcut-widget-box:is([aria-label='Open enquiries'], [aria-label='Payments to verify'],
+    [aria-label='Confirmed bookings'], [aria-label='UPI payments and refunds']) .widget-title {
+  color: var(--aproch-ink);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+.widget.shortcut-widget-box:is([aria-label='Open enquiries'], [aria-label='Payments to verify'],
+    [aria-label='Confirmed bookings'], [aria-label='UPI payments and refunds']) .widget-title .ellipsis {
+  white-space: normal;
+}
+
+.widget.shortcut-widget-box:is([aria-label='Open enquiries'], [aria-label='Payments to verify'],
+    [aria-label='Confirmed bookings'], [aria-label='UPI payments and refunds']):hover {
+  background: var(--queue-color);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px #17382716;
+}
+
+.widget.shortcut-widget-box:focus-visible {
+  outline: 2px solid var(--aproch-blue);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .widget.shortcut-widget-box { transition: none; }
+}
+
+/* ---- Find a slot ---- */
+.aproch-finder { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 20px; padding: 8px 0 40px; }
+.aproch-queue { border: 1px solid var(--border-color); border-radius: 12px; background: var(--card-bg); align-self: start; position: sticky; top: 80px; max-height: calc(100vh - 110px); overflow: auto; }
+.aproch-queue-head { padding: 14px 16px; border-bottom: 1px solid var(--border-color); }
+.aproch-queue-head strong, .aproch-queue-head span { display: block; }
+.aproch-queue-item { display: block; width: 100%; text-align: left; border: 0; border-bottom: 1px solid var(--border-color); background: none; padding: 10px 16px; position: relative; }
+.aproch-queue-item:hover, .aproch-queue-item.is-active { background: var(--subtle-fg); }
+.aproch-queue-item.is-active { box-shadow: inset 3px 0 0 #0d9488; }
+.aproch-queue-item strong, .aproch-queue-item small { display: block; }
+.aproch-queue-item small { color: var(--text-muted); }
+.aproch-wait { position: absolute; right: 14px; top: 10px; font-size: 11px; color: var(--text-muted); }
+.aproch-wait.is-late { color: var(--red-600); font-weight: 600; }
+.aproch-enquiry-card { display: none; }
+.aproch-enquiry-card.is-set { display: flex; justify-content: space-between; gap: 16px; padding: 14px 18px; border-radius: 12px; background: #f1fbf7; border: 1px solid #c4ece0; margin-bottom: 14px; }
+.aproch-enquiry-card h4 { margin: 2px 0 4px; }
+.aproch-enquiry-card p { margin: 0; color: var(--text-color); }
+.aproch-filters { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.aproch-days { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 8px; }
+.aproch-day h5 { margin: 0 0 10px; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--text-muted); }
+.aproch-person { border: 1px solid var(--border-color); border-radius: 12px; padding: 10px 12px; margin-bottom: 10px; background: var(--card-bg); }
+.aproch-person-head { display: flex; gap: 10px; align-items: center; margin-bottom: 8px; }
+.aproch-person-head img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; }
+.aproch-person-head strong, .aproch-person-head small { display: block; }
+.aproch-person-head small { color: var(--text-muted); font-size: 11px; }
+.aproch-times { display: flex; flex-wrap: wrap; gap: 6px; }
+.aproch-times .btn:hover { background: #0d9488; color: #fff; }
+@media (max-width: 1100px) { .aproch-finder { grid-template-columns: 1fr; } .aproch-queue { position: static; max-height: 260px; } .aproch-days, .aproch-filters { grid-template-columns: 1fr 1fr; } }

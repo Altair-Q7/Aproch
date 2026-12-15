@@ -1,0 +1,145 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "FL-.#####",
+ "creation": "2026-12-15 09:00:00.000000",
+ "description": "What a nutrition client ate, with the dietitian's notes.",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "nutrition_plan",
+  "client_label",
+  "dietitian",
+  "log_date",
+  "meal",
+  "log_column",
+  "what_was_eaten",
+  "dietitian_note"
+ ],
+ "fields": [
+  {
+   "fieldname": "nutrition_plan",
+   "fieldtype": "Link",
+   "label": "Plan",
+   "options": "Nutrition Plan",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "nutrition_plan.client_label",
+   "fieldname": "client_label",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Client",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "nutrition_plan.dietitian",
+   "fieldname": "dietitian",
+   "fieldtype": "Link",
+   "label": "Dietitian",
+   "options": "Practitioner",
+   "read_only": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "log_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "meal",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Meal",
+   "options": "Breakfast\nLunch\nEvening snack\nDinner\nWater and drinks"
+  },
+  {
+   "fieldname": "log_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "what_was_eaten",
+   "fieldtype": "Small Text",
+   "label": "What they had",
+   "reqd": 1
+  },
+  {
+   "fieldname": "dietitian_note",
+   "fieldtype": "Small Text",
+   "label": "Dietitian's note"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-15 09:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Nutrition",
+ "name": "Food Log",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Founder",
+   "share": 1,
+   "submit": 0,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 0,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 0,
+   "export": 0,
+   "permlevel": 0,
+   "print": 0,
+   "read": 1,
+   "report": 1,
+   "role": "Aproch Admin",
+   "share": 0,
+   "submit": 0,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 0,
+   "export": 0,
+   "permlevel": 0,
+   "print": 0,
+   "read": 1,
+   "report": 1,
+   "role": "Practitioner",
+   "share": 0,
+   "submit": 0,
+   "write": 1
+  }
+ ],
+ "sort_field": "log_date",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "client_label",
+ "track_changes": 1
+}

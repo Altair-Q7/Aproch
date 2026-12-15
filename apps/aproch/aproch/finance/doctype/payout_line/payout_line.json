@@ -1,0 +1,95 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-12-15 09:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "practitioner",
+  "sessions",
+  "gross",
+  "refunds",
+  "commission",
+  "tds",
+  "payable",
+  "session_list"
+ ],
+ "fields": [
+  {
+   "columns": 2,
+   "fieldname": "practitioner",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Practitioner",
+   "options": "Practitioner",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "sessions",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Sessions"
+  },
+  {
+   "columns": 1,
+   "fieldname": "gross",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Fees received",
+   "options": "INR"
+  },
+  {
+   "columns": 1,
+   "fieldname": "refunds",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Refunded",
+   "options": "INR"
+  },
+  {
+   "columns": 1,
+   "fieldname": "commission",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Aproch commission",
+   "options": "INR"
+  },
+  {
+   "columns": 1,
+   "fieldname": "tds",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "TDS withheld",
+   "options": "INR"
+  },
+  {
+   "bold": 1,
+   "columns": 2,
+   "fieldname": "payable",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "To pay",
+   "options": "INR"
+  },
+  {
+   "fieldname": "session_list",
+   "fieldtype": "Small Text",
+   "label": "Sessions included"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-15 09:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Finance",
+ "name": "Payout Line",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 0
+}

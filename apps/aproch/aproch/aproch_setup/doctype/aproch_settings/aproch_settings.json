@@ -1,0 +1,263 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-12-15 09:00:00.000000",
+ "description": "Rules the system follows. Change them here, not in code.",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "booking_section",
+  "hold_minutes",
+  "minimum_notice_minutes",
+  "booking_column",
+  "booking_horizon_days",
+  "buffer_minutes",
+  "reminder_section",
+  "reminder_minutes",
+  "reminder_column",
+  "no_join_alert_minutes",
+  "feedback_section",
+  "low_rating_threshold",
+  "callback_hours",
+  "feedback_column",
+  "follow_up_offer_hours",
+  "money_section",
+  "commission_percent",
+  "tds_percent",
+  "payment_mode",
+  "money_column",
+  "full_refund_hours",
+  "partial_refund_percent",
+  "refund_note",
+  "nutrition_section",
+  "consultation_fee",
+  "nutrition_column",
+  "package_fee",
+  "safety_section",
+  "safety_phrases"
+ ],
+ "fields": [
+  {
+   "fieldname": "booking_section",
+   "fieldtype": "Section Break",
+   "label": "Booking"
+  },
+  {
+   "default": "30",
+   "fieldname": "hold_minutes",
+   "fieldtype": "Int",
+   "label": "Hold a slot for (minutes)",
+   "reqd": 1
+  },
+  {
+   "default": "60",
+   "fieldname": "minimum_notice_minutes",
+   "fieldtype": "Int",
+   "label": "Earliest bookable time (minutes from now)"
+  },
+  {
+   "fieldname": "booking_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "21",
+   "fieldname": "booking_horizon_days",
+   "fieldtype": "Int",
+   "label": "Show availability for (days ahead)"
+  },
+  {
+   "default": "10",
+   "fieldname": "buffer_minutes",
+   "fieldtype": "Int",
+   "label": "Gap after each session (minutes)"
+  },
+  {
+   "fieldname": "reminder_section",
+   "fieldtype": "Section Break",
+   "label": "Reminders"
+  },
+  {
+   "default": "1440, 30, 10",
+   "description": "Comma-separated. 1440 is 24 hours.",
+   "fieldname": "reminder_minutes",
+   "fieldtype": "Data",
+   "label": "Remind the client (minutes before)"
+  },
+  {
+   "fieldname": "reminder_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "5",
+   "fieldname": "no_join_alert_minutes",
+   "fieldtype": "Int",
+   "label": "Alert admin if the client has not joined after (minutes)"
+  },
+  {
+   "fieldname": "feedback_section",
+   "fieldtype": "Section Break",
+   "label": "Feedback and follow-up"
+  },
+  {
+   "default": "2",
+   "fieldname": "low_rating_threshold",
+   "fieldtype": "Int",
+   "label": "A rating at or below this is low"
+  },
+  {
+   "default": "24",
+   "fieldname": "callback_hours",
+   "fieldtype": "Int",
+   "label": "Call back a low rating within (hours)"
+  },
+  {
+   "fieldname": "feedback_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "48",
+   "fieldname": "follow_up_offer_hours",
+   "fieldtype": "Int",
+   "label": "Send the follow-up offer after (hours)"
+  },
+  {
+   "description": "Sample values for the demo. The founders confirm the real policy.",
+   "fieldname": "money_section",
+   "fieldtype": "Section Break",
+   "label": "Money"
+  },
+  {
+   "default": "30",
+   "fieldname": "commission_percent",
+   "fieldtype": "Percent",
+   "label": "Aproch commission %"
+  },
+  {
+   "default": "10",
+   "fieldname": "tds_percent",
+   "fieldtype": "Percent",
+   "label": "TDS on practitioner fees %"
+  },
+  {
+   "default": "simulator",
+   "description": "Set by the server environment.",
+   "fieldname": "payment_mode",
+   "fieldtype": "Select",
+   "label": "Payments through",
+   "options": "simulator\nrazorpay-test",
+   "read_only": 1
+  },
+  {
+   "fieldname": "money_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "24",
+   "fieldname": "full_refund_hours",
+   "fieldtype": "Int",
+   "label": "Full refund if cancelled at least (hours before)"
+  },
+  {
+   "default": "50",
+   "fieldname": "partial_refund_percent",
+   "fieldtype": "Percent",
+   "label": "Otherwise refund %"
+  },
+  {
+   "default": "Full refund when cancelled 24 hours or more before the session. 50% when cancelled later. No refund once the session has started or for a missed session.",
+   "fieldname": "refund_note",
+   "fieldtype": "Small Text",
+   "label": "Refund policy in words"
+  },
+  {
+   "fieldname": "nutrition_section",
+   "fieldtype": "Section Break",
+   "label": "Nutrition"
+  },
+  {
+   "default": "400",
+   "fieldname": "consultation_fee",
+   "fieldtype": "Currency",
+   "label": "Initial consultation fee",
+   "options": "INR"
+  },
+  {
+   "fieldname": "nutrition_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "3499",
+   "fieldname": "package_fee",
+   "fieldtype": "Currency",
+   "label": "1-month package fee",
+   "options": "INR"
+  },
+  {
+   "fieldname": "safety_section",
+   "fieldtype": "Section Break",
+   "label": "Safety"
+  },
+  {
+   "description": "One per line. Matching ignores case.",
+   "fieldname": "safety_phrases",
+   "fieldtype": "Small Text",
+   "label": "Words and phrases that raise a safety alert"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-15 09:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Aproch Setup",
+ "name": "Aproch Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 0,
+   "export": 0,
+   "permlevel": 0,
+   "print": 0,
+   "read": 1,
+   "report": 0,
+   "role": "Founder",
+   "share": 0,
+   "submit": 0,
+   "write": 1
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 0,
+   "export": 0,
+   "permlevel": 0,
+   "print": 0,
+   "read": 1,
+   "report": 0,
+   "role": "System Manager",
+   "share": 0,
+   "submit": 0,
+   "write": 1
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 0,
+   "export": 0,
+   "permlevel": 0,
+   "print": 0,
+   "read": 1,
+   "report": 0,
+   "role": "Aproch Admin",
+   "share": 0,
+   "submit": 0,
+   "write": 0
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
