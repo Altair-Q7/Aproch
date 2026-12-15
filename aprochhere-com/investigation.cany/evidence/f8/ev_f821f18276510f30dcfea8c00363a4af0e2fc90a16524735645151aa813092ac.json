@@ -1,0 +1,377 @@
+{
+  "id": "ev_f821f18276510f30dcfea8c00363a4af0e2fc90a16524735645151aa813092ac",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:33151/contact"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": false,
+    "visitor_view": false,
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 1,
+      "headings": 4,
+      "images": 2,
+      "links": 37,
+      "outline": 73
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 11,
+          "value": "#ffffff"
+        },
+        {
+          "count": 2,
+          "value": "#2563eb"
+        },
+        {
+          "count": 1,
+          "value": "#fffefe83"
+        },
+        {
+          "count": 1,
+          "value": "#ffffff8c"
+        }
+      ],
+      "css_variables": {
+        "--background": "#fff",
+        "--body-text": "#5c5c5c",
+        "--border": "#efe8e3",
+        "--dark-text": "#1a1a1a",
+        "--font": "'googleSans', \"googleSans Fallback\", system-ui, \"Segoe UI\", sans-serif",
+        "--foreground": "#1a1a1a",
+        "--hero-accent": "#0d9488",
+        "--hero-brown": "#1a1a1a",
+        "--hero-nav": "#2a2a2a",
+        "--hero-subtext": "#5c5c5c",
+        "--muted": "#8a8a8a",
+        "--primary": "#2563eb",
+        "--primary-dark": "#1d4ed8",
+        "--radius-12": "12px",
+        "--radius-16": "16px",
+        "--radius-24": "24px",
+        "--radius-28": "28px",
+        "--radius-pill": "9999px",
+        "--success": "#30a46c",
+        "--surface": "#fff"
+      },
+      "font_faces": [
+        {
+          "family": "googleSans",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "googleSans",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "googleSans",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "googleSans",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "700"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 21,
+          "value": "14px"
+        },
+        {
+          "count": 11,
+          "value": "12px"
+        },
+        {
+          "count": 8,
+          "value": "15px"
+        },
+        {
+          "count": 7,
+          "value": "16px"
+        },
+        {
+          "count": 2,
+          "value": "28px"
+        },
+        {
+          "count": 1,
+          "value": "52px"
+        },
+        {
+          "count": 1,
+          "value": "18px"
+        },
+        {
+          "count": 1,
+          "value": "36px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 24,
+          "value": "400"
+        },
+        {
+          "count": 11,
+          "value": "600"
+        },
+        {
+          "count": 10,
+          "value": "500"
+        },
+        {
+          "count": 6,
+          "value": "700"
+        },
+        {
+          "count": 1,
+          "value": "800"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 52,
+          "value": "googleSans, \"googleSans Fallback\", system-ui, \"Segoe UI\", sans-serif"
+        }
+      ],
+      "max_widths": [
+        {
+          "count": 2,
+          "value": "800px"
+        },
+        {
+          "count": 2,
+          "value": "1200px"
+        },
+        {
+          "count": 1,
+          "value": "1400px"
+        },
+        {
+          "count": 1,
+          "value": "640px"
+        },
+        {
+          "count": 1,
+          "value": "320px"
+        },
+        {
+          "count": 1,
+          "value": "576px"
+        }
+      ],
+      "radii": [
+        {
+          "count": 5,
+          "value": "24px"
+        },
+        {
+          "count": 4,
+          "value": "9999px"
+        },
+        {
+          "count": 3,
+          "value": "12px"
+        }
+      ],
+      "shadows": [
+        {
+          "count": 2,
+          "value": "rgba(37, 99, 235, 0.28) 0px 8px 22px 0px"
+        },
+        {
+          "count": 2,
+          "value": "rgba(26, 26, 26, 0.04) 0px 12px 40px 0px"
+        }
+      ],
+      "spacing": [
+        {
+          "count": 31,
+          "value": "20px"
+        },
+        {
+          "count": 19,
+          "value": "16px"
+        },
+        {
+          "count": 15,
+          "value": "32px"
+        },
+        {
+          "count": 11,
+          "value": "24px"
+        },
+        {
+          "count": 10,
+          "value": "10px"
+        },
+        {
+          "count": 9,
+          "value": "12px"
+        },
+        {
+          "count": 8,
+          "value": "14px"
+        },
+        {
+          "count": 7,
+          "value": "8px"
+        },
+        {
+          "count": 6,
+          "value": "6px"
+        },
+        {
+          "count": 3,
+          "value": "40px"
+        },
+        {
+          "count": 3,
+          "value": "80px"
+        },
+        {
+          "count": 2,
+          "value": "2px"
+        },
+        {
+          "count": 2,
+          "value": "96px"
+        },
+        {
+          "count": 2,
+          "value": "48px"
+        },
+        {
+          "count": 1,
+          "value": "1px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 20,
+          "value": "#5c5c5c"
+        },
+        {
+          "count": 10,
+          "value": "#1a1a1a"
+        },
+        {
+          "count": 9,
+          "value": "#8a8a8a"
+        },
+        {
+          "count": 5,
+          "value": "#2a2a2a"
+        },
+        {
+          "count": 4,
+          "value": "#2563eb"
+        },
+        {
+          "count": 2,
+          "value": "#ffffff"
+        },
+        {
+          "count": 1,
+          "value": "#0d9488"
+        },
+        {
+          "count": 1,
+          "value": "#e40014"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "/home/altair/Documents/Craft Anything/aprochhere-com/checks/round-1/routes/contact",
+    "own_browser": false,
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 2006,
+        "sha256": "9bb0876256b872a16fc97410807287388fbc821ea1cc35e3bd143ad280323482",
+        "width": 1440
+      },
+      {
+        "css_width": 768,
+        "cut": false,
+        "file": "screenshot-768.png",
+        "height": 1962,
+        "sha256": "20af36aaad254de8f43869d4d5b81ca0388987994328b63e4e7e667d99d4d421",
+        "width": 768
+      },
+      {
+        "css_width": 390,
+        "cut": false,
+        "file": "screenshot-390.png",
+        "height": 2865,
+        "sha256": "e405753c8d6069a93a01baccf45250412795ea6002bd80cf3a1a5f4c80f178b0",
+        "width": 390
+      }
+    ],
+    "sign_in_page": false,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "Contact | Aproch Health",
+    "url": "http://127.0.0.1:33151/contact"
+  },
+  "summary": "Captured http://127.0.0.1:33151/contact: 3 screenshot(s), 73 outline items, 4 headings, 2 images, 37 links, 1 forms → /home/altair/Documents/Craft Anything/aprochhere-com/checks/round-1/routes/contact.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "linux-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "cross_origin_css",
+      "message": "CSS custom properties and breakpoints from cross-origin stylesheets can't be read."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:33151/contact"
+    },
+    {
+      "kind": "path",
+      "value": "/home/altair/Documents/Craft Anything/aprochhere-com/checks/round-1/routes/contact"
+    }
+  ],
+  "links": []
+}

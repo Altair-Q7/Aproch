@@ -1,0 +1,80 @@
+{
+  "states": [
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-1.png",
+      "index": 0,
+      "kind": "menu",
+      "label": "Our Services",
+      "sha256": "904fde427151922d908992af58b4050f125b6cb50caefd82eb9b7c5dd747e9b9"
+    },
+    {
+      "changed": [],
+      "file": "state-2.png",
+      "index": 1,
+      "kind": "tab",
+      "label": "Show Compassionate Care",
+      "sha256": "33a313c1887a00c305e702810b97677cfaa6ef513f4cccb0068b3053e06a8e31"
+    },
+    {
+      "changed": [],
+      "file": "state-3.png",
+      "index": 2,
+      "kind": "tab",
+      "label": "Show Personalized Support",
+      "sha256": "506ac83436557ed7d3999b86b03179bf6407289b91df4d8e294a878bcc92e444"
+    },
+    {
+      "changed": [],
+      "file": "state-4.png",
+      "index": 3,
+      "kind": "tab",
+      "label": "Show Safe & Confidential",
+      "sha256": "433936b5b799c52fa2f5c702112ce380afdf8d4bf0524a022c8c53565802db1f"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-5.png",
+      "index": 4,
+      "kind": "menu",
+      "label": "Is my session confidential?",
+      "sha256": "60a531ddacf4530bf36b9c441a12fe1021519aaa0b8c46ef25bbdb3006dcd721"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-6.png",
+      "index": 5,
+      "kind": "menu",
+      "label": "What platform is the session conducted on?",
+      "sha256": "3ca4eca76b419562e52e32fa48c45ee780379a0704824e9c05fd88468136fc1f"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-7.png",
+      "index": 6,
+      "kind": "menu",
+      "label": "Can I cancel or reschedule?",
+      "sha256": "ee49552d76e2e520fecae54748cb5b97fc2ec8ab21b6e5e88285420a60e62506"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-8.png",
+      "index": 7,
+      "kind": "menu",
+      "label": "What qualifications do our psychologists have?",
+      "sha256": "e90c3cb51088ef7b8c9b458f7844d487bf3aee4c6f4abc3a08b06a26485b5c0f"
+    }
+  ],
+  "url": "http://127.0.0.1:40385/",
+  "width": 1440
+}

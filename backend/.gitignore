@@ -1,0 +1,6 @@
+.env.local
+.env.aproch.local
+.aproch-admin.local
+.aproch-operator.local
+.aproch-payments.local
+__pycache__/

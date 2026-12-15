@@ -1,0 +1,2519 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "banner": 1,
+      "contentinfo": 1,
+      "main": 1,
+      "navigation": 1
+    },
+    "lang": "en",
+    "unnamed_controls": 0,
+    "unnamed_examples": []
+  },
+  "assets": {
+    "background_images": [],
+    "fonts": [
+      "http://127.0.0.1:46093/fonts/google_sans_latin_400_normal-s.p.0o7bjzcm1a7k8.woff2",
+      "http://127.0.0.1:46093/fonts/google_sans_latin_700_normal-s.p.38z7ikol2z7zi.woff2",
+      "http://127.0.0.1:46093/fonts/google_sans_latin_500_normal-s.p.0zfqqa6z1ei_v.woff2",
+      "http://127.0.0.1:46093/fonts/google_sans_latin_600_normal-s.p.12gbuqmgt4h2z.woff2"
+    ],
+    "images": [
+      {
+        "alt": "Aproch Health",
+        "h": 98,
+        "src": "http://127.0.0.1:46093/images/aproch-logo.svg",
+        "w": 300
+      },
+      {
+        "alt": "Aproch Health",
+        "h": 98,
+        "src": "http://127.0.0.1:46093/images/aproch-logo.svg",
+        "w": 300
+      }
+    ],
+    "inline_scripts": 0,
+    "requests": [
+      {
+        "bytes": 22484,
+        "type": "link",
+        "url": "http://127.0.0.1:46093/fonts/google_sans_latin_400_normal-s.p.0o7bjzcm1a7k8.woff2"
+      },
+      {
+        "bytes": 23376,
+        "type": "link",
+        "url": "http://127.0.0.1:46093/fonts/google_sans_latin_700_normal-s.p.38z7ikol2z7zi.woff2"
+      },
+      {
+        "bytes": 40714,
+        "type": "link",
+        "url": "http://127.0.0.1:46093/styles/main.css"
+      },
+      {
+        "bytes": 10081,
+        "type": "img",
+        "url": "http://127.0.0.1:46093/images/aproch-logo.svg"
+      },
+      {
+        "bytes": 9491,
+        "type": "script",
+        "url": "http://127.0.0.1:46093/js/main.js"
+      },
+      {
+        "bytes": 23728,
+        "type": "css",
+        "url": "http://127.0.0.1:46093/fonts/google_sans_latin_500_normal-s.p.0zfqqa6z1ei_v.woff2"
+      },
+      {
+        "bytes": 23964,
+        "type": "css",
+        "url": "http://127.0.0.1:46093/fonts/google_sans_latin_600_normal-s.p.12gbuqmgt4h2z.woff2"
+      },
+      {
+        "bytes": 561,
+        "type": "other",
+        "url": "http://127.0.0.1:46093/favicon.svg"
+      }
+    ],
+    "scripts": [
+      "http://127.0.0.1:46093/js/main.js"
+    ],
+    "stylesheets": [
+      "http://127.0.0.1:46093/styles/main.css"
+    ]
+  },
+  "breakpoints": [
+    {
+      "count": 1,
+      "px": 420,
+      "query": "max-width 420px"
+    },
+    {
+      "count": 3,
+      "px": 767,
+      "query": "max-width 767px"
+    },
+    {
+      "count": 2,
+      "px": 768,
+      "query": "min-width 768px"
+    },
+    {
+      "count": 2,
+      "px": 1023,
+      "query": "max-width 1023px"
+    },
+    {
+      "count": 3,
+      "px": 1024,
+      "query": "min-width 1024px"
+    },
+    {
+      "count": 1,
+      "px": 1279,
+      "query": "max-width 1279px"
+    }
+  ],
+  "design": {
+    "backgrounds": [
+      {
+        "count": 12,
+        "value": "#2ecc71"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#fffefe4b"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff8c"
+      },
+      {
+        "count": 1,
+        "value": "#2563eb"
+      },
+      {
+        "count": 1,
+        "value": "#fefffe66"
+      },
+      {
+        "count": 1,
+        "value": "#2563eb0d"
+      }
+    ],
+    "css_variables": {
+      "--background": "#fff",
+      "--body-text": "#5c5c5c",
+      "--border": "#efe8e3",
+      "--dark-text": "#1a1a1a",
+      "--font": "'googleSans', \"googleSans Fallback\", system-ui, \"Segoe UI\", sans-serif",
+      "--foreground": "#1a1a1a",
+      "--hero-accent": "#0d9488",
+      "--hero-brown": "#1a1a1a",
+      "--hero-nav": "#2a2a2a",
+      "--hero-subtext": "#5c5c5c",
+      "--muted": "#8a8a8a",
+      "--primary": "#2563eb",
+      "--primary-dark": "#1d4ed8",
+      "--radius-12": "12px",
+      "--radius-16": "16px",
+      "--radius-24": "24px",
+      "--radius-28": "28px",
+      "--radius-pill": "9999px",
+      "--success": "#30a46c",
+      "--surface": "#fff"
+    },
+    "font_faces": [
+      {
+        "family": "googleSans",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "googleSans",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "googleSans",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "googleSans",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "700"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 18,
+        "value": "14px"
+      },
+      {
+        "count": 15,
+        "value": "16px"
+      },
+      {
+        "count": 13,
+        "value": "18px"
+      },
+      {
+        "count": 7,
+        "value": "12px"
+      },
+      {
+        "count": 5,
+        "value": "15px"
+      },
+      {
+        "count": 4,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "48px"
+      },
+      {
+        "count": 1,
+        "value": "30px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 31,
+        "value": "400"
+      },
+      {
+        "count": 20,
+        "value": "500"
+      },
+      {
+        "count": 12,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "700"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 64,
+        "value": "googleSans, \"googleSans Fallback\", system-ui, \"Segoe UI\", sans-serif"
+      }
+    ],
+    "max_widths": [
+      {
+        "count": 1,
+        "value": "1400px"
+      },
+      {
+        "count": 1,
+        "value": "1024px"
+      },
+      {
+        "count": 1,
+        "value": "1200px"
+      },
+      {
+        "count": 1,
+        "value": "320px"
+      },
+      {
+        "count": 1,
+        "value": "576px"
+      }
+    ],
+    "radii": [
+      {
+        "count": 12,
+        "value": "50%"
+      },
+      {
+        "count": 4,
+        "value": "9999px"
+      }
+    ],
+    "shadows": [
+      {
+        "count": 1,
+        "value": "rgba(37, 99, 235, 0.28) 0px 8px 22px 0px"
+      }
+    ],
+    "spacing": [
+      {
+        "count": 36,
+        "value": "4px"
+      },
+      {
+        "count": 31,
+        "value": "12px"
+      },
+      {
+        "count": 10,
+        "value": "32px"
+      },
+      {
+        "count": 8,
+        "value": "10px"
+      },
+      {
+        "count": 7,
+        "value": "40px"
+      },
+      {
+        "count": 6,
+        "value": "24px"
+      },
+      {
+        "count": 5,
+        "value": "6px"
+      },
+      {
+        "count": 5,
+        "value": "20px"
+      },
+      {
+        "count": 5,
+        "value": "16px"
+      },
+      {
+        "count": 4,
+        "value": "14px"
+      },
+      {
+        "count": 4,
+        "value": "56px"
+      },
+      {
+        "count": 3,
+        "value": "8px"
+      },
+      {
+        "count": 3,
+        "value": "44px"
+      },
+      {
+        "count": 2,
+        "value": "2px"
+      },
+      {
+        "count": 2,
+        "value": "64px"
+      },
+      {
+        "count": 2,
+        "value": "80px"
+      },
+      {
+        "count": 2,
+        "value": "48px"
+      },
+      {
+        "count": 1,
+        "value": "1px"
+      },
+      {
+        "count": 1,
+        "value": "35px"
+      },
+      {
+        "count": 1,
+        "value": "75px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 26,
+        "value": "#5c5c5c"
+      },
+      {
+        "count": 20,
+        "value": "#1a1a1a"
+      },
+      {
+        "count": 6,
+        "value": "#2a2a2a"
+      },
+      {
+        "count": 6,
+        "value": "#8a8a8a"
+      },
+      {
+        "count": 4,
+        "value": "#2563eb"
+      },
+      {
+        "count": 1,
+        "value": "#e40014"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Crisis Helplines"
+    },
+    {
+      "level": 2,
+      "text": "Professional Support"
+    },
+    {
+      "level": 3,
+      "text": "Suicide Helplines"
+    },
+    {
+      "level": 3,
+      "text": "Domestic Violence Helplines"
+    },
+    {
+      "level": 3,
+      "text": "Child Helplines"
+    },
+    {
+      "level": 3,
+      "text": "Emergency Helplines"
+    }
+  ],
+  "health": {
+    "errors": [],
+    "failed_requests": []
+  },
+  "lang": "en",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "background": "#fffefe4b",
+          "column": {
+            "max_w": 1400,
+            "pad": [
+              32,
+              32
+            ],
+            "w": 1400,
+            "x": 13
+          },
+          "h": 84,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 1425,
+          "y": 137
+        },
+        {
+          "column": {
+            "max_w": 1400,
+            "pad": [
+              32,
+              32
+            ],
+            "w": 1400,
+            "x": 13
+          },
+          "gap": 24,
+          "h": 84,
+          "pad": [
+            14,
+            32,
+            14,
+            32
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 1400,
+          "y": 137
+        },
+        {
+          "background": "#fefffe66",
+          "column": {
+            "max_w": 1024,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 1024,
+            "x": 201
+          },
+          "h": 1342,
+          "heading": "Crisis Helplines",
+          "pad": [
+            64,
+            32,
+            64,
+            32
+          ],
+          "per_row": 2,
+          "tag": "main",
+          "w": 1425,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 1024,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 1024,
+            "x": 201
+          },
+          "h": 1214,
+          "heading": "Crisis Helplines",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 1361,
+          "y": 64
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 1200,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 1200,
+            "x": 113
+          },
+          "h": 552,
+          "pad": [
+            80,
+            32,
+            80,
+            32
+          ],
+          "per_row": 3,
+          "tag": "footer",
+          "w": 1425,
+          "y": 1342
+        }
+      ],
+      "page_h": 1894,
+      "page_w": 1425,
+      "type": {
+        "body": 18,
+        "h1": 48,
+        "h2": 30,
+        "h3": 20
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "background": "#fffefe4b",
+          "column": {
+            "max_w": 1400,
+            "pad": [
+              0,
+              16
+            ],
+            "w": 753,
+            "x": 0
+          },
+          "h": 72,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 753,
+          "y": 215
+        },
+        {
+          "column": {
+            "max_w": 1400,
+            "pad": [
+              0,
+              16
+            ],
+            "w": 753,
+            "x": 0
+          },
+          "gap": 24,
+          "h": 72,
+          "pad": [
+            12,
+            16,
+            12,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 753,
+          "y": 215
+        },
+        {
+          "background": "#fefffe66",
+          "column": {
+            "max_w": 512,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 512,
+            "x": 121
+          },
+          "h": 1528,
+          "heading": "Crisis Helplines",
+          "pad": [
+            96,
+            16,
+            40,
+            16
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 753,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 512,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 512,
+            "x": 121
+          },
+          "h": 1392,
+          "heading": "Crisis Helplines",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 721,
+          "y": 96
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 1200,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 705,
+            "x": 24
+          },
+          "h": 520,
+          "pad": [
+            64,
+            24,
+            64,
+            24
+          ],
+          "per_row": 3,
+          "tag": "footer",
+          "w": 753,
+          "y": 1528
+        }
+      ],
+      "page_h": 2048,
+      "page_w": 753,
+      "type": {
+        "body": 14,
+        "h1": 30,
+        "h2": 20,
+        "h3": 18
+      },
+      "width": 768
+    },
+    {
+      "blocks": [
+        {
+          "background": "#fffefe4b",
+          "column": {
+            "max_w": 1400,
+            "pad": [
+              0,
+              16
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 68,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 390,
+          "y": 303
+        },
+        {
+          "column": {
+            "max_w": 1400,
+            "pad": [
+              0,
+              16
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "gap": 24,
+          "h": 68,
+          "pad": [
+            12,
+            16,
+            12,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 390,
+          "y": 303
+        },
+        {
+          "background": "#fefffe66",
+          "h": 1303,
+          "heading": "Crisis Helplines",
+          "pad": [
+            96,
+            16,
+            32,
+            16
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "h": 1175,
+          "heading": "Crisis Helplines",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 358,
+          "y": 96
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 1200,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 358,
+            "x": 16
+          },
+          "h": 927,
+          "pad": [
+            48,
+            16,
+            48,
+            16
+          ],
+          "per_row": 1,
+          "tag": "footer",
+          "w": 390,
+          "y": 1303
+        }
+      ],
+      "page_h": 2229,
+      "page_w": 390,
+      "type": {
+        "body": 14,
+        "h1": 24,
+        "h2": 18,
+        "h3": 16
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "http://127.0.0.1:46093/",
+      "text": ""
+    },
+    {
+      "href": "http://127.0.0.1:46093/",
+      "text": "Home"
+    },
+    {
+      "href": "http://127.0.0.1:46093/how-it-works/",
+      "text": "How It Works"
+    },
+    {
+      "href": "http://127.0.0.1:46093/our-psychologist/",
+      "text": "Our Psychologists"
+    },
+    {
+      "href": "http://127.0.0.1:46093/therapy/",
+      "text": "Therapy"
+    },
+    {
+      "href": "http://127.0.0.1:46093/nutrition/",
+      "text": "Food & Nutrition"
+    },
+    {
+      "href": "http://127.0.0.1:46093/contact/",
+      "text": "Contact"
+    },
+    {
+      "href": "http://127.0.0.1:46093/crisis-help/",
+      "text": "Crisis Help"
+    },
+    {
+      "href": "http://127.0.0.1:46093/book/",
+      "text": "Book a Session"
+    },
+    {
+      "href": "http://127.0.0.1:46093/",
+      "text": "Home"
+    },
+    {
+      "href": "http://127.0.0.1:46093/how-it-works/",
+      "text": "How It Works"
+    },
+    {
+      "href": "http://127.0.0.1:46093/our-psychologist/",
+      "text": "Our Psychologists"
+    },
+    {
+      "href": "http://127.0.0.1:46093/therapy/",
+      "text": "Therapy"
+    },
+    {
+      "href": "http://127.0.0.1:46093/nutrition/",
+      "text": "Food & Nutrition"
+    },
+    {
+      "href": "http://127.0.0.1:46093/contact/",
+      "text": "Contact"
+    },
+    {
+      "href": "http://127.0.0.1:46093/crisis-help/",
+      "text": "Crisis Help"
+    },
+    {
+      "href": "http://127.0.0.1:46093/book/",
+      "text": "Book a Session"
+    },
+    {
+      "href": "http://127.0.0.1:46093/",
+      "text": "Back to home"
+    },
+    {
+      "href": "tel:14416",
+      "text": "Call Tele MANAS"
+    },
+    {
+      "href": "tel:+919152987821",
+      "text": "Call iCall"
+    },
+    {
+      "href": "tel:+919999666555",
+      "text": "Call Vandrevala Foundation"
+    },
+    {
+      "href": "tel:+914842448830",
+      "text": "Call Pratheeksha Kerala"
+    },
+    {
+      "href": "tel:+914424640050",
+      "text": "Call Sneha Chennai"
+    },
+    {
+      "href": "tel:+914842540530",
+      "text": "Call Maithri Kochi"
+    },
+    {
+      "href": "tel:+918025497777",
+      "text": "Call Sahai Bangalore"
+    },
+    {
+      "href": "tel:+919892278287",
+      "text": "Call Sneha"
+    },
+    {
+      "href": "tel:1091",
+      "text": "Call Special Cell"
+    },
+    {
+      "href": "tel:1098",
+      "text": "Call Childline India Foundation"
+    },
+    {
+      "href": "tel:100",
+      "text": "Call Police"
+    },
+    {
+      "href": "tel:112",
+      "text": "Call All Emergency Services"
+    },
+    {
+      "href": "tel:112",
+      "text": "112"
+    },
+    {
+      "href": "http://127.0.0.1:46093/",
+      "text": ""
+    },
+    {
+      "href": "https://www.instagram.com/aprochhere",
+      "text": "Instagram"
+    },
+    {
+      "href": "https://www.linkedin.com/company/aprochhere/",
+      "text": "LinkedIn"
+    },
+    {
+      "href": "https://www.facebook.com/share/1Ef38bBwd6/",
+      "text": "Facebook"
+    },
+    {
+      "href": "http://127.0.0.1:46093/therapy/",
+      "text": "Therapy"
+    },
+    {
+      "href": "http://127.0.0.1:46093/nutrition/",
+      "text": "Food & Nutrition"
+    },
+    {
+      "href": "http://127.0.0.1:46093/our-psychologist/",
+      "text": "Our Psychologists"
+    },
+    {
+      "href": "http://127.0.0.1:46093/how-it-works/",
+      "text": "How It Works"
+    },
+    {
+      "href": "http://127.0.0.1:46093/book/",
+      "text": "Book a Session"
+    },
+    {
+      "href": "http://127.0.0.1:46093/contact/",
+      "text": "Contact"
+    },
+    {
+      "href": "http://127.0.0.1:46093/privacy/",
+      "text": "Privacy Policy"
+    },
+    {
+      "href": "http://127.0.0.1:46093/terms/",
+      "text": "Terms"
+    },
+    {
+      "href": "http://127.0.0.1:46093/refund-policy/",
+      "text": "Refund Policy"
+    },
+    {
+      "href": "http://127.0.0.1:46093/minor-safety-policy/",
+      "text": "Minor Safety"
+    },
+    {
+      "href": "http://127.0.0.1:46093/security-policy/",
+      "text": "Security Policy"
+    },
+    {
+      "href": "http://127.0.0.1:46093/crisis-help/",
+      "text": "Crisis Help"
+    },
+    {
+      "href": "https://kaltrix.live/",
+      "text": "Kaltrix"
+    },
+    {
+      "href": "http://127.0.0.1:46093/crisis-help/",
+      "text": "Crisis Help"
+    },
+    {
+      "href": "tel:919152987821",
+      "text": "9152987821"
+    }
+  ],
+  "meta": {
+    "description": "India crisis and emergency helplines — suicide support, domestic violence, childline, and emergency services. Aproch Health does not provide emergency care.",
+    "icons": [
+      "http://127.0.0.1:46093/favicon.svg"
+    ],
+    "og_image": "",
+    "og_title": "",
+    "theme_color": ""
+  },
+  "outline": [
+    {
+      "background": "#fffefe4b",
+      "box": {
+        "h": 84,
+        "w": 1425,
+        "x": 0,
+        "y": 167
+      },
+      "class": "site-header",
+      "color": "#5c5c5c",
+      "depth": 2,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "header"
+    },
+    {
+      "box": {
+        "h": 84,
+        "w": 1400,
+        "x": 13,
+        "y": 167
+      },
+      "class": "nav",
+      "color": "#5c5c5c",
+      "depth": 3,
+      "display": "flex",
+      "flex": "row",
+      "font": "16px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 56,
+        "w": 171,
+        "x": 45,
+        "y": 181
+      },
+      "class": "brand",
+      "color": "#5c5c5c",
+      "depth": 4,
+      "font": "16px 400",
+      "href": "http://127.0.0.1:46093/",
+      "tag": "a"
+    },
+    {
+      "alt": "Aproch Health",
+      "box": {
+        "h": 56,
+        "w": 171,
+        "x": 45,
+        "y": 181
+      },
+      "color": "#5c5c5c",
+      "depth": 5,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:46093/images/aproch-logo.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 42,
+        "x": 342,
+        "y": 199
+      },
+      "class": "nav-link",
+      "color": "#2a2a2a",
+      "depth": 5,
+      "font": "15px 500",
+      "href": "http://127.0.0.1:46093/",
+      "tag": "a",
+      "text": "Home"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 93,
+        "x": 407,
+        "y": 199
+      },
+      "class": "nav-link",
+      "color": "#2a2a2a",
+      "depth": 5,
+      "font": "15px 500",
+      "href": "http://127.0.0.1:46093/how-it-works/",
+      "tag": "a",
+      "text": "How It Works"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 126,
+        "x": 524,
+        "y": 199
+      },
+      "class": "nav-link",
+      "color": "#2a2a2a",
+      "depth": 5,
+      "font": "15px 500",
+      "href": "http://127.0.0.1:46093/our-psychologist/",
+      "tag": "a",
+      "text": "Our Psychologists"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 105,
+        "x": 674,
+        "y": 199
+      },
+      "class": "nav-dropdown-toggle",
+      "color": "#2a2a2a",
+      "depth": 6,
+      "font": "15px 500",
+      "id": "servicesToggle",
+      "tag": "button",
+      "text": "Our Services"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 765,
+        "y": 203
+      },
+      "color": "#2a2a2a",
+      "depth": 7,
+      "font": "15px 500",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 56,
+        "x": 803,
+        "y": 199
+      },
+      "class": "nav-link",
+      "color": "#2a2a2a",
+      "depth": 5,
+      "font": "15px 500",
+      "href": "http://127.0.0.1:46093/contact/",
+      "tag": "a",
+      "text": "Contact"
+    },
+    {
+      "box": {
+        "h": 34,
+        "w": 96,
+        "x": 986,
+        "y": 192
+      },
+      "class": "pill-outline-red",
+      "color": "#e40014",
+      "depth": 5,
+      "font": "14px 600",
+      "href": "http://127.0.0.1:46093/crisis-help/",
+      "tag": "a",
+      "text": "Crisis Help"
+    },
+    {
+      "background": "#2563eb",
+      "box": {
+        "h": 40,
+        "w": 162,
+        "x": 1218,
+        "y": 189
+      },
+      "class": "btn-coral",
+      "color": "#ffffff",
+      "depth": 5,
+      "font": "14px 600",
+      "href": "http://127.0.0.1:46093/book/",
+      "tag": "a",
+      "text": "Book a Session"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1238,
+        "y": 201
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "14px 600",
+      "tag": "svg"
+    },
+    {
+      "background": "#fefffe66",
+      "box": {
+        "h": 1342,
+        "w": 1425,
+        "x": 0,
+        "y": 0
+      },
+      "class": "crisis-main",
+      "color": "#5c5c5c",
+      "depth": 2,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "main"
+    },
+    {
+      "box": {
+        "h": 1214,
+        "w": 1361,
+        "x": 32,
+        "y": 64
+      },
+      "class": "crisis-page",
+      "color": "#5c5c5c",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 101,
+        "x": 201,
+        "y": 64
+      },
+      "class": "crisis-back",
+      "color": "#1a1a1a",
+      "depth": 5,
+      "font": "16px 500",
+      "href": "http://127.0.0.1:46093/",
+      "tag": "a",
+      "text": "Back to home"
+    },
+    {
+      "box": {
+        "h": 53,
+        "w": 336,
+        "x": 201,
+        "y": 123
+      },
+      "class": "crisis-title",
+      "color": "#1a1a1a",
+      "depth": 6,
+      "font": "48px 700",
+      "tag": "h1",
+      "text": "Crisis Helplines"
+    },
+    {
+      "background": "#2563eb0d",
+      "box": {
+        "h": 35,
+        "w": 108,
+        "x": 557,
+        "y": 132
+      },
+      "class": "crisis-region",
+      "color": "#2563eb",
+      "depth": 6,
+      "font": "14px 600",
+      "id": "crisisRegion",
+      "tag": "button",
+      "text": "I am in India"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 1024,
+        "x": 201,
+        "y": 251
+      },
+      "class": "crisis-heading",
+      "color": "#1a1a1a",
+      "depth": 5,
+      "font": "30px 600",
+      "tag": "h2",
+      "text": "Professional Support"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 1024,
+        "x": 201,
+        "y": 295
+      },
+      "class": "crisis-lead",
+      "color": "#5c5c5c",
+      "depth": 5,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "Professionals or helplines I can contact during crisis in my location."
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 1024,
+        "x": 201,
+        "y": 380
+      },
+      "class": "crisis-group-title",
+      "color": "#1a1a1a",
+      "depth": 5,
+      "font": "20px 600",
+      "tag": "h3",
+      "text": "Suicide Helplines"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 154,
+        "x": 201,
+        "y": 444
+      },
+      "class": "crisis-name",
+      "color": "#1a1a1a",
+      "depth": 8,
+      "font": "18px 500",
+      "tag": "p",
+      "text": "Tele MANAS (24/7)"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 154,
+        "x": 201,
+        "y": 475
+      },
+      "class": "crisis-number",
+      "color": "#5c5c5c",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "14416"
+    },
+    {
+      "background": "#2ecc71",
+      "box": {
+        "h": 48,
+        "w": 48,
+        "x": 645,
+        "y": 448
+      },
+      "class": "crisis-call",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "tel:14416",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 659,
+        "y": 462
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 247,
+        "x": 733,
+        "y": 444
+      },
+      "class": "crisis-name",
+      "color": "#1a1a1a",
+      "depth": 8,
+      "font": "18px 500",
+      "tag": "p",
+      "text": "iCall (Mon-Sat: 08:00 - 22:00)"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 247,
+        "x": 733,
+        "y": 475
+      },
+      "class": "crisis-number",
+      "color": "#5c5c5c",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "+91 9152987821"
+    },
+    {
+      "background": "#2ecc71",
+      "box": {
+        "h": 48,
+        "w": 48,
+        "x": 1177,
+        "y": 448
+      },
+      "class": "crisis-call",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "tel:+919152987821",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1191,
+        "y": 462
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 243,
+        "x": 201,
+        "y": 551
+      },
+      "class": "crisis-name",
+      "color": "#1a1a1a",
+      "depth": 8,
+      "font": "18px 500",
+      "tag": "p",
+      "text": "Vandrevala Foundation (24/7)"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 243,
+        "x": 201,
+        "y": 583
+      },
+      "class": "crisis-number",
+      "color": "#5c5c5c",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "+91 9999666555"
+    },
+    {
+      "background": "#2ecc71",
+      "box": {
+        "h": 48,
+        "w": 48,
+        "x": 645,
+        "y": 555
+      },
+      "class": "crisis-call",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "tel:+919999666555",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 659,
+        "y": 569
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 288,
+        "x": 733,
+        "y": 551
+      },
+      "class": "crisis-name",
+      "color": "#1a1a1a",
+      "depth": 8,
+      "font": "18px 500",
+      "tag": "p",
+      "text": "Pratheeksha Kerala (10:00 - 18:00)"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 288,
+        "x": 733,
+        "y": 583
+      },
+      "class": "crisis-number",
+      "color": "#5c5c5c",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "+91 4842448830"
+    },
+    {
+      "background": "#2ecc71",
+      "box": {
+        "h": 48,
+        "w": 48,
+        "x": 1177,
+        "y": 555
+      },
+      "class": "crisis-call",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "tel:+914842448830",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1191,
+        "y": 569
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 350,
+        "x": 201,
+        "y": 659
+      },
+      "class": "crisis-name",
+      "color": "#1a1a1a",
+      "depth": 8,
+      "font": "18px 500",
+      "tag": "p",
+      "text": "Sneha Chennai (10am to 10pm on all days)"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 350,
+        "x": 201,
+        "y": 691
+      },
+      "class": "crisis-number",
+      "color": "#5c5c5c",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "+91 4424640050"
+    },
+    {
+      "background": "#2ecc71",
+      "box": {
+        "h": 48,
+        "w": 48,
+        "x": 645,
+        "y": 663
+      },
+      "class": "crisis-call",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "tel:+914424640050",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 659,
+        "y": 677
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 318,
+        "x": 733,
+        "y": 659
+      },
+      "class": "crisis-name",
+      "color": "#1a1a1a",
+      "depth": 8,
+      "font": "18px 500",
+      "tag": "p",
+      "text": "Maithri Kochi (Mon-Sun 10:00 - 19:00)"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 318,
+        "x": 733,
+        "y": 691
+      },
+      "class": "crisis-number",
+      "color": "#5c5c5c",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "+91 4842540530"
+    },
+    {
+      "background": "#2ecc71",
+      "box": {
+        "h": 48,
+        "w": 48,
+        "x": 1177,
+        "y": 663
+      },
+      "class": "crisis-call",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "tel:+914842540530",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1191,
+        "y": 677
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 340,
+        "x": 201,
+        "y": 767
+      },
+      "class": "crisis-name",
+      "color": "#1a1a1a",
+      "depth": 8,
+      "font": "18px 500",
+      "tag": "p",
+      "text": "Sahai Bangalore (Mon-Sat 10:00 - 20:00)"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 340,
+        "x": 201,
+        "y": 799
+      },
+      "class": "crisis-number",
+      "color": "#5c5c5c",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "+91 8025497777"
+    },
+    {
+      "background": "#2ecc71",
+      "box": {
+        "h": 48,
+        "w": 48,
+        "x": 645,
+        "y": 771
+      },
+      "class": "crisis-call",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "tel:+918025497777",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 659,
+        "y": 785
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 492,
+        "x": 201,
+        "y": 883
+      },
+      "class": "crisis-group-title",
+      "color": "#1a1a1a",
+      "depth": 7,
+      "font": "20px 600",
+      "tag": "h3",
+      "text": "Domestic Violence Helplines"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 114,
+        "x": 201,
+        "y": 947
+      },
+      "class": "crisis-name",
+      "color": "#1a1a1a",
+      "depth": 10,
+      "font": "18px 500",
+      "tag": "p",
+      "text": "Sneha (24/7)"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 114,
+        "x": 201,
+        "y": 979
+      },
+      "class": "crisis-number",
+      "color": "#5c5c5c",
+      "depth": 10,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "+91 9892278287"
+    },
+    {
+      "background": "#2ecc71",
+      "box": {
+        "h": 48,
+        "w": 48,
+        "x": 391,
+        "y": 951
+      },
+      "class": "crisis-call",
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "16px 400",
+      "href": "tel:+919892278287",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 405,
+        "y": 965
+      },
+      "color": "#ffffff",
+      "depth": 10,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 148,
+        "x": 455,
+        "y": 947
+      },
+      "class": "crisis-name",
+      "color": "#1a1a1a",
+      "depth": 10,
+      "font": "18px 500",
+      "tag": "p",
+      "text": "Special Cell (24/7)"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 148,
+        "x": 455,
+        "y": 979
+      },
+      "class": "crisis-number",
+      "color": "#5c5c5c",
+      "depth": 10,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "1091"
+    },
+    {
+      "background": "#2ecc71",
+      "box": {
+        "h": 48,
+        "w": 48,
+        "x": 645,
+        "y": 951
+      },
+      "class": "crisis-call",
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "16px 400",
+      "href": "tel:1091",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 659,
+        "y": 965
+      },
+      "color": "#ffffff",
+      "depth": 10,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 492,
+        "x": 733,
+        "y": 883
+      },
+      "class": "crisis-group-title",
+      "color": "#1a1a1a",
+      "depth": 7,
+      "font": "20px 600",
+      "tag": "h3",
+      "text": "Child Helplines"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 267,
+        "x": 733,
+        "y": 947
+      },
+      "class": "crisis-name",
+      "color": "#1a1a1a",
+      "depth": 10,
+      "font": "18px 500",
+      "tag": "p",
+      "text": "Childline India Foundation (24/7)"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 267,
+        "x": 733,
+        "y": 979
+      },
+      "class": "crisis-number",
+      "color": "#5c5c5c",
+      "depth": 10,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "1098"
+    },
+    {
+      "background": "#2ecc71",
+      "box": {
+        "h": 48,
+        "w": 48,
+        "x": 1177,
+        "y": 951
+      },
+      "class": "crisis-call",
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "16px 400",
+      "href": "tel:1098",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1191,
+        "y": 965
+      },
+      "color": "#ffffff",
+      "depth": 10,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 1024,
+        "x": 201,
+        "y": 1063
+      },
+      "class": "crisis-group-title",
+      "color": "#1a1a1a",
+      "depth": 5,
+      "font": "20px 600",
+      "tag": "h3",
+      "text": "Emergency Helplines"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 102,
+        "x": 201,
+        "y": 1127
+      },
+      "class": "crisis-name",
+      "color": "#1a1a1a",
+      "depth": 8,
+      "font": "18px 500",
+      "tag": "p",
+      "text": "Police (24/7)"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 102,
+        "x": 201,
+        "y": 1159
+      },
+      "class": "crisis-number",
+      "color": "#5c5c5c",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "100"
+    },
+    {
+      "background": "#2ecc71",
+      "box": {
+        "h": 48,
+        "w": 48,
+        "x": 645,
+        "y": 1131
+      },
+      "class": "crisis-call",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "tel:100",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 659,
+        "y": 1145
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 247,
+        "x": 733,
+        "y": 1127
+      },
+      "class": "crisis-name",
+      "color": "#1a1a1a",
+      "depth": 8,
+      "font": "18px 500",
+      "tag": "p",
+      "text": "All Emergency Services (24/7)"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 247,
+        "x": 733,
+        "y": 1159
+      },
+      "class": "crisis-number",
+      "color": "#5c5c5c",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "112"
+    },
+    {
+      "background": "#2ecc71",
+      "box": {
+        "h": 48,
+        "w": 48,
+        "x": 1177,
+        "y": 1131
+      },
+      "class": "crisis-call",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "tel:112",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1191,
+        "y": 1145
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 1024,
+        "x": 201,
+        "y": 1227
+      },
+      "class": "crisis-disclaimer",
+      "color": "#1a1a1a",
+      "depth": 5,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Aproch Health does not handle medical or psychological emergencies. If you or someone you know is in immediate danger, call 112 or your local emergency number."
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 23,
+        "x": 1111,
+        "y": 1229
+      },
+      "color": "#2563eb",
+      "depth": 6,
+      "font": "16px 500",
+      "href": "tel:112",
+      "tag": "a",
+      "text": "112"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 552,
+        "w": 1425,
+        "x": 0,
+        "y": 1342
+      },
+      "class": "site-footer",
+      "color": "#5c5c5c",
+      "depth": 2,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "footer"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 414,
+        "x": 113,
+        "y": 1423
+      },
+      "class": "footer-logo",
+      "color": "#5c5c5c",
+      "depth": 6,
+      "font": "16px 400",
+      "href": "http://127.0.0.1:46093/",
+      "tag": "a"
+    },
+    {
+      "alt": "Aproch Health",
+      "box": {
+        "h": 40,
+        "w": 122,
+        "x": 113,
+        "y": 1423
+      },
+      "color": "#5c5c5c",
+      "depth": 7,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:46093/images/aproch-logo.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 71,
+        "w": 320,
+        "x": 113,
+        "y": 1475
+      },
+      "class": "footer-tagline",
+      "color": "#5c5c5c",
+      "depth": 6,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "Mental wellness, made accessible — online therapy and nutrition support for students and young adults."
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 113,
+        "y": 1567
+      },
+      "class": "social-link",
+      "color": "#8a8a8a",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://www.instagram.com/aprochhere",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 113,
+        "y": 1567
+      },
+      "color": "#8a8a8a",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 147,
+        "y": 1567
+      },
+      "class": "social-link",
+      "color": "#8a8a8a",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://www.linkedin.com/company/aprochhere/",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 147,
+        "y": 1567
+      },
+      "color": "#8a8a8a",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 181,
+        "y": 1567
+      },
+      "class": "social-link",
+      "color": "#8a8a8a",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://www.facebook.com/share/1Ef38bBwd6/",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 181,
+        "y": 1567
+      },
+      "color": "#8a8a8a",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 345,
+        "x": 575,
+        "y": 1423
+      },
+      "class": "footer-col-title",
+      "color": "#8a8a8a",
+      "depth": 6,
+      "font": "12px 600",
+      "tag": "p",
+      "text": "EXPLORE"
+    },
+    {
+      "box": {
+        "h": 194,
+        "w": 345,
+        "x": 575,
+        "y": 1453
+      },
+      "class": "footer-links",
+      "color": "#5c5c5c",
+      "depth": 6,
+      "display": "flex",
+      "flex": "column",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 51,
+        "x": 575,
+        "y": 1456
+      },
+      "color": "#5c5c5c",
+      "depth": 8,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:46093/therapy/",
+      "tag": "a",
+      "text": "Therapy"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 102,
+        "x": 575,
+        "y": 1490
+      },
+      "color": "#5c5c5c",
+      "depth": 8,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:46093/nutrition/",
+      "tag": "a",
+      "text": "Food & Nutrition"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 113,
+        "x": 575,
+        "y": 1524
+      },
+      "color": "#5c5c5c",
+      "depth": 8,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:46093/our-psychologist/",
+      "tag": "a",
+      "text": "Our Psychologists"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 84,
+        "x": 575,
+        "y": 1558
+      },
+      "color": "#5c5c5c",
+      "depth": 8,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:46093/how-it-works/",
+      "tag": "a",
+      "text": "How It Works"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 94,
+        "x": 575,
+        "y": 1592
+      },
+      "color": "#5c5c5c",
+      "depth": 8,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:46093/book/",
+      "tag": "a",
+      "text": "Book a Session"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 51,
+        "x": 575,
+        "y": 1626
+      },
+      "color": "#5c5c5c",
+      "depth": 8,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:46093/contact/",
+      "tag": "a",
+      "text": "Contact"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 345,
+        "x": 968,
+        "y": 1423
+      },
+      "class": "footer-col-title",
+      "color": "#8a8a8a",
+      "depth": 6,
+      "font": "12px 600",
+      "tag": "p",
+      "text": "SUPPORT"
+    },
+    {
+      "box": {
+        "h": 194,
+        "w": 345,
+        "x": 968,
+        "y": 1453
+      },
+      "class": "footer-links",
+      "color": "#5c5c5c",
+      "depth": 6,
+      "display": "flex",
+      "flex": "column",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 85,
+        "x": 968,
+        "y": 1456
+      },
+      "color": "#5c5c5c",
+      "depth": 8,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:46093/privacy/",
+      "tag": "a",
+      "text": "Privacy Policy"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 38,
+        "x": 968,
+        "y": 1490
+      },
+      "color": "#5c5c5c",
+      "depth": 8,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:46093/terms/",
+      "tag": "a",
+      "text": "Terms"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 85,
+        "x": 968,
+        "y": 1524
+      },
+      "color": "#5c5c5c",
+      "depth": 8,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:46093/refund-policy/",
+      "tag": "a",
+      "text": "Refund Policy"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 79,
+        "x": 968,
+        "y": 1558
+      },
+      "color": "#5c5c5c",
+      "depth": 8,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:46093/minor-safety-policy/",
+      "tag": "a",
+      "text": "Minor Safety"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 91,
+        "x": 968,
+        "y": 1592
+      },
+      "color": "#5c5c5c",
+      "depth": 8,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:46093/security-policy/",
+      "tag": "a",
+      "text": "Security Policy"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 67,
+        "x": 968,
+        "y": 1626
+      },
+      "color": "#5c5c5c",
+      "depth": 8,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:46093/crisis-help/",
+      "tag": "a",
+      "text": "Crisis Help"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 1200,
+        "x": 113,
+        "y": 1712
+      },
+      "class": "footer-copy",
+      "color": "#8a8a8a",
+      "depth": 5,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "© 2026 Aproch Health. All rights reserved."
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 1200,
+        "x": 113,
+        "y": 1739
+      },
+      "class": "footer-credit",
+      "color": "#8a8a8a",
+      "depth": 5,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Website by Kaltrix"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 33,
+        "x": 175,
+        "y": 1740
+      },
+      "color": "#8a8a8a",
+      "depth": 6,
+      "font": "12px 400",
+      "href": "https://kaltrix.live/",
+      "tag": "a",
+      "text": "Kaltrix"
+    },
+    {
+      "box": {
+        "h": 41,
+        "w": 576,
+        "x": 113,
+        "y": 1773
+      },
+      "class": "footer-disclaimer",
+      "color": "#8a8a8a",
+      "depth": 5,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Aproch Health does not handle medical or psychological emergencies. If you are in crisis, see Crisis Help or contact iCall: 9152987821."
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 60,
+        "x": 613,
+        "y": 1775
+      },
+      "class": "footer-disclaimer-link",
+      "color": "#2563eb",
+      "depth": 6,
+      "font": "12px 600",
+      "href": "http://127.0.0.1:46093/crisis-help/",
+      "tag": "a",
+      "text": "Crisis Help"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 64,
+        "x": 185,
+        "y": 1796
+      },
+      "class": "footer-disclaimer-link",
+      "color": "#2563eb",
+      "depth": 6,
+      "font": "12px 600",
+      "href": "tel:919152987821",
+      "tag": "a",
+      "text": "9152987821"
+    }
+  ],
+  "own_browser": false,
+  "page": {
+    "h": 1894,
+    "w": 1425
+  },
+  "sign_in_page": false,
+  "signed_in": false,
+  "signed_in_site": null,
+  "text": "Home How It Works Our Psychologists Our Services Contact Crisis Help 10:47:50 am Book a Session Back to home Crisis Helplines I am in India Professional Support Professionals or helplines I can contact during crisis in my location. Suicide Helplines Tele MANAS (24/7) 14416 iCall (Mon-Sat: 08:00 - 22:00) +91 9152987821 Vandrevala Foundation (24/7) +91 9999666555 Pratheeksha Kerala (10:00 - 18:00) +91 4842448830 Sneha Chennai (10am to 10pm on all days) +91 4424640050 Maithri Kochi (Mon-Sun 10:00 - 19:00) +91 4842540530 Sahai Bangalore (Mon-Sat 10:00 - 20:00) +91 8025497777 Domestic Violence Helplines Sneha (24/7) +91 9892278287 Special Cell (24/7) 1091 Child Helplines Childline India Foundation (24/7) 1098 Emergency Helplines Police (24/7) 100 All Emergency Services (24/7) 112 Aproch Health does not handle medical or psychological emergencies. If you or someone you know is in immediate danger, call 112 or your local emergency number. Mental wellness, made accessible — online therapy and nutrition support for students and young adults. EXPLORE Therapy Food & Nutrition Our Psychologists How It Works Book a Session Contact SUPPORT Privacy Policy Terms Refund Policy Minor Safety Security Policy Crisis Help © 2026 Aproch Health. All rights reserved. Website by Kaltrix Aproch Health does not handle medical or psychological emergencies. If you are in crisis, see Crisis Help or contact iCall: 9152987821.",
+  "title": "Crisis Helplines | Aproch Health",
+  "unreadable_stylesheets": 0,
+  "url": "http://127.0.0.1:46093/crisis-help",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}

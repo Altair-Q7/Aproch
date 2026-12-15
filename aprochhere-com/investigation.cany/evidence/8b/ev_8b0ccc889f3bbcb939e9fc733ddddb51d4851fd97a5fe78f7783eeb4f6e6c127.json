@@ -1,0 +1,356 @@
+{
+  "id": "ev_8b0ccc889f3bbcb939e9fc733ddddb51d4851fd97a5fe78f7783eeb4f6e6c127",
+  "subject": {
+    "kind": "website",
+    "name": "https://www.aprochhere.com/"
+  },
+  "operation": "web_page_watch",
+  "params": {
+    "endpoint": "http://127.0.0.1:37821",
+    "sensitive_value_declarations": 0
+  },
+  "result": {
+    "accessibility": null,
+    "console": {
+      "count": 0,
+      "entries": [],
+      "has_text": false
+    },
+    "dialogs": [],
+    "dom": {
+      "attribute_names": [
+        "alt",
+        "aria-atomic",
+        "aria-expanded",
+        "aria-haspopup",
+        "aria-hidden",
+        "aria-label",
+        "aria-live",
+        "aria-selected",
+        "as",
+        "async",
+        "charset",
+        "class",
+        "content",
+        "crossorigin",
+        "cx",
+        "cy",
+        "d",
+        "data-nimg",
+        "data-precedence",
+        "data-theme",
+        "datetime",
+        "decoding",
+        "draggable",
+        "fetchpriority",
+        "fill",
+        "height",
+        "hidden",
+        "href",
+        "id",
+        "imagesrcset",
+        "lang",
+        "loading",
+        "name",
+        "nomodule",
+        "property",
+        "r",
+        "rel",
+        "role",
+        "rx",
+        "sizes",
+        "src",
+        "srcset",
+        "stroke",
+        "stroke-linecap",
+        "stroke-linejoin",
+        "stroke-width",
+        "style",
+        "target",
+        "type",
+        "viewbox",
+        "width",
+        "x",
+        "xmlns",
+        "y"
+      ],
+      "elements_by_name": {
+        "a": 56,
+        "article": 16,
+        "body": 1,
+        "button": 14,
+        "circle": 32,
+        "div": 301,
+        "footer": 1,
+        "h1": 1,
+        "h2": 8,
+        "h3": 16,
+        "head": 1,
+        "header": 1,
+        "html": 1,
+        "img": 27,
+        "li": 25,
+        "link": 17,
+        "main": 1,
+        "meta": 17,
+        "nav": 1,
+        "next-route-announcer": 1,
+        "p": 112,
+        "path": 163,
+        "picture": 10,
+        "rect": 12,
+        "script": 37,
+        "section": 8,
+        "source": 6,
+        "span": 71,
+        "svg": 96,
+        "time": 1,
+        "title": 1,
+        "ul": 6
+      },
+      "text_nodes": 286,
+      "total_nodes": 1382,
+      "truncated": false
+    },
+    "dropped_events": 0,
+    "frame_origins": [
+      "https://www.aprochhere.com"
+    ],
+    "network": {
+      "request_count": 0,
+      "requests": []
+    },
+    "origin": "https://www.aprochhere.com/",
+    "resources": [
+      {
+        "mime_type": "image/webp",
+        "type": "Image",
+        "url": "https://www.aprochhere.com/_next/image?url=%2Fimages%2Fservice-nutrition.jpg&w=64&q=75"
+      },
+      {
+        "mime_type": "font/woff2",
+        "type": "Font",
+        "url": "https://www.aprochhere.com/_next/static/media/google_sans_latin_400_normal-s.p.0o7bjzcm1a7k8.woff2"
+      },
+      {
+        "mime_type": "image/jpeg",
+        "type": "Image",
+        "url": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&h=500&fit=crop"
+      },
+      {
+        "mime_type": "font/woff2",
+        "type": "Font",
+        "url": "https://www.aprochhere.com/_next/static/media/google_sans_latin_700_normal-s.p.38z7ikol2z7zi.woff2"
+      },
+      {
+        "mime_type": "image/jpeg",
+        "type": "Image",
+        "url": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800&h=500&fit=crop"
+      },
+      {
+        "mime_type": "font/woff2",
+        "type": "Font",
+        "url": "https://www.aprochhere.com/_next/static/media/google_sans_latin_500_normal-s.p.0zfqqa6z1ei_v.woff2"
+      },
+      {
+        "mime_type": "image/webp",
+        "type": "Image",
+        "url": "https://www.aprochhere.com/_next/image?url=%2Fimages%2Fservice-therapy.jpg&w=64&q=75"
+      },
+      {
+        "mime_type": "image/webp",
+        "type": "Image",
+        "url": "https://www.aprochhere.com/_next/image?url=%2Fimages%2Ffeature-compassionate-care.jpg&w=96&q=75"
+      },
+      {
+        "mime_type": "image/jpeg",
+        "type": "Image",
+        "url": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=800&h=500&fit=crop"
+      },
+      {
+        "mime_type": "image/svg+xml",
+        "type": "Image",
+        "url": "https://www.aprochhere.com/_next/image?url=%2Fimages%2Faproch-logo.svg&w=1080&q=75"
+      },
+      {
+        "mime_type": "font/woff2",
+        "type": "Font",
+        "url": "https://www.aprochhere.com/_next/static/media/google_sans_latin_600_normal-s.p.12gbuqmgt4h2z.woff2"
+      },
+      {
+        "mime_type": "image/jpeg",
+        "type": "Image",
+        "url": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&h=500&fit=crop"
+      },
+      {
+        "mime_type": "image/webp",
+        "type": "Image",
+        "url": "https://www.aprochhere.com/_next/image?url=%2Fimages%2Ffeature-evidence-based.jpg&w=96&q=75"
+      },
+      {
+        "mime_type": "image/webp",
+        "type": "Image",
+        "url": "https://www.aprochhere.com/_next/image?url=%2Fimages%2Ffeature-safe-confidential.jpg&w=96&q=75"
+      },
+      {
+        "mime_type": "image/jpeg",
+        "type": "Image",
+        "url": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&h=500&fit=crop"
+      },
+      {
+        "mime_type": "image/webp",
+        "type": "Image",
+        "url": "https://www.aprochhere.com/_next/image?url=%2Fimages%2Ffeature-personalized-support.jpg&w=96&q=75"
+      },
+      {
+        "mime_type": "image/png",
+        "type": "Image",
+        "url": "https://www.aprochhere.com/images/hero-book-cat.png"
+      }
+    ],
+    "scripts": [
+      {
+        "length": 4832,
+        "source_map_url": null,
+        "url": "https://www.aprochhere.com/_next/static/chunks/3-8xb8jrl1rje.js"
+      },
+      {
+        "length": 779,
+        "source_map_url": null,
+        "url": "https://www.aprochhere.com/_next/static/chunks/2jsi8mu17ds2c.js"
+      },
+      {
+        "length": 15915,
+        "source_map_url": null,
+        "url": "https://www.aprochhere.com/_next/static/chunks/3qq3k3hua1xgf.js"
+      },
+      {
+        "length": 9206,
+        "source_map_url": null,
+        "url": "https://www.aprochhere.com/_next/static/chunks/1n3qyhcs40oqf.js"
+      },
+      {
+        "length": 44839,
+        "source_map_url": null,
+        "url": "https://www.aprochhere.com/_next/static/chunks/1_0v6exngdege.js"
+      },
+      {
+        "length": 27234,
+        "source_map_url": null,
+        "url": "https://www.aprochhere.com/_next/static/chunks/2k6zsswq_tqom.js"
+      },
+      {
+        "length": 138013,
+        "source_map_url": null,
+        "url": "https://www.aprochhere.com/_next/static/chunks/1q-d5l1tshtbn.js"
+      },
+      {
+        "length": 136543,
+        "source_map_url": null,
+        "url": "https://www.aprochhere.com/_next/static/chunks/24c7pck6l70hs.js"
+      },
+      {
+        "length": 61919,
+        "source_map_url": null,
+        "url": "https://www.aprochhere.com/_next/static/chunks/1levq3zg5e_60.js"
+      },
+      {
+        "length": 231603,
+        "source_map_url": null,
+        "url": "https://www.aprochhere.com/_next/static/chunks/1_864o2edv2p4.js"
+      },
+      {
+        "length": 54644,
+        "source_map_url": null,
+        "url": "https://www.aprochhere.com/_next/static/chunks/0jubty45h__ir.js"
+      },
+      {
+        "length": 11041,
+        "source_map_url": null,
+        "url": "https://www.aprochhere.com/_next/static/chunks/turbopack-3hxr5l8iciegk.js"
+      },
+      {
+        "length": 298,
+        "source_map_url": null,
+        "url": "https://www.aprochhere.com/"
+      },
+      {
+        "length": 9343,
+        "source_map_url": null,
+        "url": "https://www.aprochhere.com/_next/static/chunks/2oy3csfamrcy8.js"
+      },
+      {
+        "length": 31593,
+        "source_map_url": null,
+        "url": "https://www.aprochhere.com/_next/static/chunks/2j4i_r0abifib.js"
+      },
+      {
+        "length": 136543,
+        "source_map_url": null,
+        "url": "https://www.aprochhere.com/_next/static/chunks/0seku84j57cpk.js"
+      },
+      {
+        "length": 12534,
+        "source_map_url": null,
+        "url": "https://www.aprochhere.com/_next/static/chunks/2ar0a7qaq-iww.js"
+      },
+      {
+        "length": 26362,
+        "source_map_url": null,
+        "url": "https://www.aprochhere.com/_next/static/chunks/1f5ipptp8slt2.js"
+      },
+      {
+        "length": 111490,
+        "source_map_url": null,
+        "url": "https://www.aprochhere.com/_next/static/chunks/1kfj697scavto.js"
+      },
+      {
+        "length": 42114,
+        "source_map_url": null,
+        "url": "https://www.aprochhere.com/_next/static/chunks/1o79xorghwjrk.js"
+      },
+      {
+        "length": 29041,
+        "source_map_url": null,
+        "url": "https://www.aprochhere.com/_next/static/chunks/10v7z9l-v1bwq.js"
+      }
+    ],
+    "scripts_truncated": false,
+    "secret_redactions": 0,
+    "storage_keys": null,
+    "watch_ms": 10000,
+    "websockets": {
+      "connections": [],
+      "frames": []
+    }
+  },
+  "summary": "Watched https://www.aprochhere.com/ for 10000ms: 0 request outline(s), 0 console entr(y/ies).",
+  "confidence": "observed",
+  "authority": "earlier-record",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "linux-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "passive_snapshot",
+      "message": "A passive observation of one moment in a live page; it shows what happened during the window, not everything the page can do."
+    },
+    {
+      "code": "values_not_kept",
+      "message": "Cookies, authorization headers and storage values are never kept; JSON bodies are reduced to outlines and declared secrets are redacted."
+    }
+  ],
+  "coverage": {
+    "status": "partial"
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://www.aprochhere.com/"
+    }
+  ],
+  "links": []
+}

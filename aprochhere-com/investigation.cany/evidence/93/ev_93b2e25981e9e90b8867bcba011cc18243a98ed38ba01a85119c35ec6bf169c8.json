@@ -1,0 +1,124 @@
+{
+  "id": "ev_93b2e25981e9e90b8867bcba011cc18243a98ed38ba01a85119c35ec6bf169c8",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:44069/"
+  },
+  "operation": "web_page_states_capture",
+  "params": {
+    "max_states": 8,
+    "width": 1440
+  },
+  "result": {
+    "folder": "/home/altair/Documents/Craft Anything/aprochhere-com/checks/round-0/states",
+    "found": 8,
+    "states": [
+      {
+        "changed": [
+          "expanded"
+        ],
+        "file": "state-1.png",
+        "index": 0,
+        "kind": "menu",
+        "label": "Our Services",
+        "sha256": "fc3c8479fa0f084e0c84d3532616047caa23640178218c992052db96cf9cdd82"
+      },
+      {
+        "changed": [
+          "tab selected"
+        ],
+        "file": "state-2.png",
+        "index": 1,
+        "kind": "tab",
+        "label": "Show Compassionate Care",
+        "sha256": "513e1fa7af63053c35b584e70715dbac84ce1ff80ac28968c580541d1d497d9d"
+      },
+      {
+        "changed": [
+          "tab selected"
+        ],
+        "file": "state-3.png",
+        "index": 2,
+        "kind": "tab",
+        "label": "Show Evidence-Based",
+        "sha256": "d2f1d335bf4b1a1dd7de57aa71c37ef5fa21d2637577f56f1bb8d0d3107384c6"
+      },
+      {
+        "changed": [],
+        "file": "state-4.png",
+        "index": 3,
+        "kind": "tab",
+        "label": "Show Safe & Confidential",
+        "sha256": "7be2bfead9dd8e217e7f06d8cf40b7a7ea914e598813bc0657c56d58e93e918c"
+      },
+      {
+        "changed": [
+          "expanded"
+        ],
+        "file": "state-5.png",
+        "index": 4,
+        "kind": "menu",
+        "label": "Is my session confidential?",
+        "sha256": "487e390b2ec809ec75f497bddef0bc7b7fc7f5700008d42068a075b830bbef6a"
+      },
+      {
+        "changed": [
+          "expanded"
+        ],
+        "file": "state-6.png",
+        "index": 5,
+        "kind": "menu",
+        "label": "What platform is the session conducted on?",
+        "sha256": "58c2778d22da5e0ff8d066994ce14f97d615b16fb8375cfb5ac14d19d50415ff"
+      },
+      {
+        "changed": [
+          "expanded"
+        ],
+        "file": "state-7.png",
+        "index": 6,
+        "kind": "menu",
+        "label": "Can I cancel or reschedule?",
+        "sha256": "e579362292e4edcb2501c0f2d98a9964227a2c84ee3e32fd1e55b123c9a6b6c0"
+      },
+      {
+        "changed": [
+          "expanded"
+        ],
+        "file": "state-8.png",
+        "index": 7,
+        "kind": "menu",
+        "label": "What qualifications do our psychologists have?",
+        "sha256": "9a2e5a588bf6df47c2cb50f31fad6aa138778f1cd28467321bc76f52aac9101a"
+      }
+    ],
+    "url": "http://127.0.0.1:44069/"
+  },
+  "summary": "Opened 8 of 8 control(s) on http://127.0.0.1:44069/; 8 pictured in /home/altair/Documents/Craft Anything/aprochhere-com/checks/round-0/states.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "linux-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "first_controls",
+      "message": "Only the first controls found are opened, one at a time; menus inside menus and hover-only menus are not."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 8,
+    "total": 8
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:44069/"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,86 @@
+{
+  "states": [
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-1.png",
+      "index": 0,
+      "kind": "menu",
+      "label": "Open menu",
+      "sha256": "73980091539350e40bd8acd353753d9cb9e1be79b7448a64aae5eee6dabbda38"
+    },
+    {
+      "changed": [
+        "tab selected"
+      ],
+      "file": "state-2.png",
+      "index": 1,
+      "kind": "tab",
+      "label": "Show Personalized Support",
+      "sha256": "490561ba07c2f5fd791df6da16d1d262bc5a0aaf9740300cc3d5dc8ef270f893"
+    },
+    {
+      "changed": [
+        "tab selected"
+      ],
+      "file": "state-3.png",
+      "index": 2,
+      "kind": "tab",
+      "label": "Show Evidence-Based",
+      "sha256": "d9340135aa292edfb8dcd745cf299a58a81ca007a57f2b97dc43e7441d1ef311"
+    },
+    {
+      "changed": [
+        "tab selected"
+      ],
+      "file": "state-4.png",
+      "index": 3,
+      "kind": "tab",
+      "label": "Show Safe & Confidential",
+      "sha256": "f186a5f66e592143d749abc3323fe2ddf84c807b1ec1b4c5edede33a86cbde24"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-5.png",
+      "index": 4,
+      "kind": "menu",
+      "label": "Is my session confidential?",
+      "sha256": "cd32f68cdd3bea52239701d88ee8bedd43692eb5b61e6249015560df4776dc7e"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-6.png",
+      "index": 5,
+      "kind": "menu",
+      "label": "What platform is the session conducted on?",
+      "sha256": "66f898dd80ffeb8e1fede11adfad038a4ee2dc87e9743903f749abe5848a6f5d"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-7.png",
+      "index": 6,
+      "kind": "menu",
+      "label": "Can I cancel or reschedule?",
+      "sha256": "b245c8c2e8aa2c3e64cde820c2454ecd0ec8cbed3d90f74097ee81b7e787d3e8"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-8.png",
+      "index": 7,
+      "kind": "menu",
+      "label": "What qualifications do our psychologists have?",
+      "sha256": "6b5b9a91f58c2fdd41de8a51c9811c52316d9bd64adeefb60bddd7f5752d7b81"
+    }
+  ],
+  "url": "http://127.0.0.1:41951/",
+  "width": 390
+}

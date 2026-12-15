@@ -1,0 +1,84 @@
+{
+  "states": [
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-1.png",
+      "index": 0,
+      "kind": "menu",
+      "label": "Our Services",
+      "sha256": "67ad58c856c62f39c629dc9816795d4c1f2deec0ddab7296d48173d075ba0542"
+    },
+    {
+      "changed": [
+        "tab selected"
+      ],
+      "file": "state-2.png",
+      "index": 1,
+      "kind": "tab",
+      "label": "Show Compassionate Care",
+      "sha256": "5da13240ac27e32afbec3f7022eab13d100fc3a0b3c00bed63e0ccc522a7d4b4"
+    },
+    {
+      "changed": [
+        "tab selected"
+      ],
+      "file": "state-3.png",
+      "index": 2,
+      "kind": "tab",
+      "label": "Show Evidence-Based",
+      "sha256": "fcfd5ab84631f89c16a22dc58c22c775db9f6886badec04417e2ee9108bccd75"
+    },
+    {
+      "changed": [],
+      "file": "state-4.png",
+      "index": 3,
+      "kind": "tab",
+      "label": "Show Safe & Confidential",
+      "sha256": "fcfd5ab84631f89c16a22dc58c22c775db9f6886badec04417e2ee9108bccd75"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-5.png",
+      "index": 4,
+      "kind": "menu",
+      "label": "Is my session confidential?",
+      "sha256": "5eb3d14218361740a1343e34061fc4a05d7ca94983b53dd02f0637b356d69595"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-6.png",
+      "index": 5,
+      "kind": "menu",
+      "label": "What platform is the session conducted on?",
+      "sha256": "e2187aca9f8163682ad12229e2c147c89893f19c399666da51aaf3981fcbb35c"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-7.png",
+      "index": 6,
+      "kind": "menu",
+      "label": "Can I cancel or reschedule?",
+      "sha256": "e9feed0a9431e5b38edd899b1a8f295a3c586612b5e4db43dcf727b36496a8e8"
+    },
+    {
+      "changed": [
+        "expanded"
+      ],
+      "file": "state-8.png",
+      "index": 7,
+      "kind": "menu",
+      "label": "What qualifications do our psychologists have?",
+      "sha256": "aff6524410640ae71589ced2ced04a0d3fc86466739710a1f66f1311ced5ea5d"
+    }
+  ],
+  "url": "http://127.0.0.1:33151/",
+  "width": 1440
+}

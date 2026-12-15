@@ -1,0 +1,2734 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "banner": 1,
+      "contentinfo": 1,
+      "main": 1,
+      "navigation": 1
+    },
+    "lang": "en",
+    "unnamed_controls": 0,
+    "unnamed_examples": []
+  },
+  "assets": {
+    "background_images": [],
+    "fonts": [
+      "https://www.aprochhere.com/_next/static/media/google_sans_latin_400_normal-s.p.0o7bjzcm1a7k8.woff2",
+      "https://www.aprochhere.com/_next/static/media/google_sans_latin_500_normal-s.p.0zfqqa6z1ei_v.woff2",
+      "https://www.aprochhere.com/_next/static/media/google_sans_latin_600_normal-s.p.12gbuqmgt4h2z.woff2",
+      "https://www.aprochhere.com/_next/static/media/google_sans_latin_700_normal-s.p.38z7ikol2z7zi.woff2"
+    ],
+    "images": [
+      {
+        "alt": "Aproch Health",
+        "h": 98,
+        "src": "https://www.aprochhere.com/_next/image?url=%2Fimages%2Faproch-logo.svg&w=1080&q=75",
+        "w": 300
+      },
+      {
+        "alt": "Aproch Health",
+        "h": 98,
+        "src": "https://www.aprochhere.com/_next/image?url=%2Fimages%2Faproch-logo.svg&w=1080&q=75",
+        "w": 300
+      }
+    ],
+    "inline_scripts": 20,
+    "requests": [
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://www.aprochhere.com/_next/static/media/google_sans_latin_400_normal-s.p.0o7bjzcm1a7k8.woff2"
+      },
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://www.aprochhere.com/_next/static/media/google_sans_latin_500_normal-s.p.0zfqqa6z1ei_v.woff2"
+      },
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://www.aprochhere.com/_next/static/media/google_sans_latin_600_normal-s.p.12gbuqmgt4h2z.woff2"
+      },
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://www.aprochhere.com/_next/static/media/google_sans_latin_700_normal-s.p.38z7ikol2z7zi.woff2"
+      },
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://www.aprochhere.com/_next/image"
+      },
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://www.aprochhere.com/_next/static/chunks/0364gpklvcvt-.css"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://www.aprochhere.com/_next/static/chunks/1_0v6exngdege.js"
+      },
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://www.aprochhere.com/_next/static/chunks/2j4i_r0abifib.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://www.aprochhere.com/_next/static/chunks/1q-d5l1tshtbn.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://www.aprochhere.com/_next/static/chunks/1_864o2edv2p4.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://www.aprochhere.com/_next/static/chunks/turbopack-3hxr5l8iciegk.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://www.aprochhere.com/_next/static/chunks/1n3qyhcs40oqf.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://www.aprochhere.com/_next/static/chunks/3qq3k3hua1xgf.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://www.aprochhere.com/_next/static/chunks/0jubty45h__ir.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://www.aprochhere.com/_next/static/chunks/0seku84j57cpk.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://www.aprochhere.com/_next/static/chunks/3-8xb8jrl1rje.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://www.aprochhere.com/_next/static/chunks/2k6zsswq_tqom.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://www.aprochhere.com/_next/static/chunks/24c7pck6l70hs.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://www.aprochhere.com/_next/static/chunks/2oy3csfamrcy8.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://www.aprochhere.com/_next/static/chunks/2jsi8mu17ds2c.js"
+      },
+      {
+        "bytes": 1116,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/book"
+      },
+      {
+        "bytes": 1123,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/crisis-help"
+      },
+      {
+        "bytes": 1119,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/contact"
+      },
+      {
+        "bytes": 1128,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/our-psychologist"
+      },
+      {
+        "bytes": 1048,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/"
+      },
+      {
+        "bytes": 1194,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/book"
+      },
+      {
+        "bytes": 3166,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/book"
+      },
+      {
+        "bytes": 739,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/book"
+      },
+      {
+        "bytes": 805,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/book"
+      },
+      {
+        "bytes": 1220,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/crisis-help"
+      },
+      {
+        "bytes": 739,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/crisis-help"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://www.aprochhere.com/_next/static/chunks/1f5ipptp8slt2.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://www.aprochhere.com/_next/static/chunks/1kfj697scavto.js"
+      },
+      {
+        "bytes": 3040,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/crisis-help"
+      },
+      {
+        "bytes": 1179,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/contact"
+      },
+      {
+        "bytes": 739,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/contact"
+      },
+      {
+        "bytes": 788,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/contact"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://www.aprochhere.com/_next/static/chunks/2ar0a7qaq-iww.js"
+      },
+      {
+        "bytes": 1194,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/our-psychologist"
+      },
+      {
+        "bytes": 739,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/our-psychologist"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://www.aprochhere.com/_next/static/chunks/1o79xorghwjrk.js"
+      },
+      {
+        "bytes": 6402,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/our-psychologist"
+      },
+      {
+        "bytes": 1215,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/how-it-works"
+      },
+      {
+        "bytes": 739,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/how-it-works"
+      },
+      {
+        "bytes": 4088,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/how-it-works"
+      },
+      {
+        "bytes": 1252,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://www.aprochhere.com/_next/static/chunks/10v7z9l-v1bwq.js"
+      },
+      {
+        "bytes": 3768,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://www.aprochhere.com/_next/static/chunks/1levq3zg5e_60.js"
+      },
+      {
+        "bytes": 1119,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/privacy"
+      },
+      {
+        "bytes": 1119,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/therapy"
+      },
+      {
+        "bytes": 1197,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/therapy"
+      },
+      {
+        "bytes": 745,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/therapy"
+      },
+      {
+        "bytes": 5362,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/therapy"
+      },
+      {
+        "bytes": 1197,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/privacy"
+      },
+      {
+        "bytes": 745,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/privacy"
+      },
+      {
+        "bytes": 7747,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/privacy"
+      },
+      {
+        "bytes": 1127,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/security-policy"
+      },
+      {
+        "bytes": 1131,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/minor-safety-policy"
+      },
+      {
+        "bytes": 1125,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/refund-policy"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://www.aprochhere.com/_next/static/chunks/2p3hllfpx8xa0.js"
+      },
+      {
+        "bytes": 1117,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/terms"
+      },
+      {
+        "bytes": 1121,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/nutrition"
+      },
+      {
+        "bytes": 1199,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/security-policy"
+      },
+      {
+        "bytes": 745,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/security-policy"
+      },
+      {
+        "bytes": 8078,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/security-policy"
+      },
+      {
+        "bytes": 1190,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/minor-safety-policy"
+      },
+      {
+        "bytes": 745,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/minor-safety-policy"
+      },
+      {
+        "bytes": 7039,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/minor-safety-policy"
+      },
+      {
+        "bytes": 1205,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/refund-policy"
+      },
+      {
+        "bytes": 745,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/refund-policy"
+      },
+      {
+        "bytes": 6524,
+        "type": "fetch",
+        "url": "https://www.aprochhere.com/refund-policy"
+      }
+    ],
+    "scripts": [
+      "https://www.aprochhere.com/_next/static/chunks/1_0v6exngdege.js",
+      "https://www.aprochhere.com/_next/static/chunks/1_864o2edv2p4.js",
+      "https://www.aprochhere.com/_next/static/chunks/1q-d5l1tshtbn.js",
+      "https://www.aprochhere.com/_next/static/chunks/turbopack-3hxr5l8iciegk.js",
+      "https://www.aprochhere.com/_next/static/chunks/1n3qyhcs40oqf.js",
+      "https://www.aprochhere.com/_next/static/chunks/0jubty45h__ir.js",
+      "https://www.aprochhere.com/_next/static/chunks/3qq3k3hua1xgf.js",
+      "https://www.aprochhere.com/_next/static/chunks/0seku84j57cpk.js",
+      "https://www.aprochhere.com/_next/static/chunks/2k6zsswq_tqom.js",
+      "https://www.aprochhere.com/_next/static/chunks/3-8xb8jrl1rje.js",
+      "https://www.aprochhere.com/_next/static/chunks/24c7pck6l70hs.js",
+      "https://www.aprochhere.com/_next/static/chunks/2oy3csfamrcy8.js",
+      "https://www.aprochhere.com/_next/static/chunks/2jsi8mu17ds2c.js",
+      "https://www.aprochhere.com/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "https://www.aprochhere.com/_next/static/chunks/1f5ipptp8slt2.js",
+      "https://www.aprochhere.com/_next/static/chunks/1kfj697scavto.js",
+      "https://www.aprochhere.com/_next/static/chunks/2ar0a7qaq-iww.js",
+      "https://www.aprochhere.com/_next/static/chunks/1o79xorghwjrk.js",
+      "https://www.aprochhere.com/_next/static/chunks/10v7z9l-v1bwq.js",
+      "https://www.aprochhere.com/_next/static/chunks/1levq3zg5e_60.js",
+      "https://www.aprochhere.com/_next/static/chunks/2p3hllfpx8xa0.js",
+      "https://www.aprochhere.com/_next/static/chunks/2j4i_r0abifib.js"
+    ],
+    "stylesheets": [
+      "https://www.aprochhere.com/_next/static/chunks/0364gpklvcvt-.css"
+    ]
+  },
+  "breakpoints": [
+    {
+      "count": 1,
+      "px": 640,
+      "query": "min-width 640px"
+    },
+    {
+      "count": 2,
+      "px": 767,
+      "query": "max-width 767px"
+    },
+    {
+      "count": 2,
+      "px": 768,
+      "query": "min-width 768px"
+    },
+    {
+      "count": 2,
+      "px": 1024,
+      "query": "min-width 1024px"
+    },
+    {
+      "count": 1,
+      "px": 1280,
+      "query": "min-width 1280px"
+    }
+  ],
+  "design": {
+    "backgrounds": [
+      {
+        "count": 4,
+        "value": "#ffffff"
+      },
+      {
+        "count": 3,
+        "value": "#ffffff80"
+      },
+      {
+        "count": 2,
+        "value": "#2563eb"
+      },
+      {
+        "count": 1,
+        "value": "#fefffe7f"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff8c"
+      }
+    ],
+    "css_variables": {
+      "--background": "#fff",
+      "--bg-spot-opacity": ".12",
+      "--blur-md": "12px",
+      "--blur-sm": "8px",
+      "--body-text": "#5c5c5c",
+      "--border": "#efe8e3",
+      "--border-light-opacity": ".6",
+      "--border-spot-opacity": ".85",
+      "--color-black": "#000",
+      "--color-red-400": "lab(63.7053% 60.745 31.3109)",
+      "--color-red-50": "lab(96.5005% 4.18508 1.52328)",
+      "--color-red-500": "lab(55.4814% 75.0732 48.8528)",
+      "--color-red-600": "lab(48.4493% 77.4328 61.5452)",
+      "--color-red-950": "lab(13.003% 29.04 16.7519)",
+      "--color-white": "#fff",
+      "--container-2xl": "42rem",
+      "--container-3xl": "48rem",
+      "--container-5xl": "64rem",
+      "--container-lg": "32rem",
+      "--container-md": "28rem",
+      "--container-sm": "24rem",
+      "--container-xl": "36rem",
+      "--container-xs": "20rem",
+      "--dark-text": "#1a1a1a",
+      "--default-font-family": "var(--font-google-sans)",
+      "--default-mono-font-family": "var(--font-mono)",
+      "--default-transition-duration": ".15s",
+      "--default-transition-timing-function": "cubic-bezier(.4, 0, .2, 1)",
+      "--ease-in-out": "cubic-bezier(.4, 0, .2, 1)",
+      "--error": "#e5484d",
+      "--font-mono": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+      "--font-weight-bold": "700",
+      "--font-weight-extrabold": "800",
+      "--font-weight-medium": "500",
+      "--font-weight-normal": "400",
+      "--font-weight-semibold": "600",
+      "--foreground": "#1a1a1a",
+      "--glass-bg": "#ffffff8c",
+      "--glass-bg-hover": "#ffffffb8",
+      "--glow-backdrop": "#ffffff8c",
+      "--glow-backup-border": "color-mix(in srgb, var(--border) 80%, transparent)",
+      "--hero-accent": "#0d9488",
+      "--hero-brown": "#1a1a1a",
+      "--hero-cream": "#fff",
+      "--hero-end": "#fff",
+      "--hero-fade-duration": "0s",
+      "--hero-fade-peach": "#fff",
+      "--hero-nav": "#2a2a2a",
+      "--hero-start": "#fff",
+      "--hero-subtext": "#5c5c5c",
+      "--leading-normal": "1.5",
+      "--leading-relaxed": "1.625",
+      "--leading-snug": "1.375",
+      "--leading-tight": "1.25",
+      "--light-green": "#fff",
+      "--muted": "#8a8a8a",
+      "--primary": "#2563eb",
+      "--primary-dark": "#1d4ed8",
+      "--radius-2xl": "1rem",
+      "--radius-3xl": "1.5rem",
+      "--radius-lg": ".5rem",
+      "--radius-xl": ".75rem",
+      "--shadow-medium": "#1a1a1a17",
+      "--shadow-soft": "#1a1a1a0d",
+      "--spacing": ".25rem",
+      "--success": "#30a46c",
+      "--surface": "#fff",
+      "--surface-elevated": "#fff",
+      "--text-2xl": "1.5rem",
+      "--text-2xl--line-height": "calc(2 / 1.5)",
+      "--text-3xl": "1.875rem",
+      "--text-3xl--line-height": "calc(2.25 / 1.875)",
+      "--text-4xl": "2.25rem",
+      "--text-4xl--line-height": "calc(2.5 / 2.25)",
+      "--text-5xl": "3rem",
+      "--text-5xl--line-height": "1",
+      "--text-6xl": "3.75rem",
+      "--text-6xl--line-height": "1",
+      "--text-base": "1rem",
+      "--text-base--line-height": "calc(1.5 / 1)",
+      "--text-lg": "1.125rem",
+      "--text-lg--line-height": "calc(1.75 / 1.125)",
+      "--text-sm": ".875rem",
+      "--text-sm--line-height": "calc(1.25 / .875)",
+      "--text-xl": "1.25rem",
+      "--text-xl--line-height": "calc(1.75 / 1.25)",
+      "--text-xs": ".75rem",
+      "--text-xs--line-height": "calc(1 / .75)",
+      "--theme-color-duration": "0s",
+      "--theme-duration": ".4s",
+      "--theme-easing": "ease-in-out",
+      "--theme-surface-duration": "0s",
+      "--tracking-tight": "-.025em",
+      "--tracking-wide": ".025em",
+      "--tracking-wider": ".05em",
+      "--tracking-widest": ".1em",
+      "--yellow": "#ffb347",
+      "--yellow-hover": "#f5a623"
+    },
+    "font_faces": [
+      {
+        "family": "googleSans",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "googleSans",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "googleSans",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "googleSans",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "googleSans Fallback",
+        "status": "error",
+        "style": "normal",
+        "weight": "normal"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 19,
+        "value": "16px"
+      },
+      {
+        "count": 18,
+        "value": "14px"
+      },
+      {
+        "count": 7,
+        "value": "12px"
+      },
+      {
+        "count": 5,
+        "value": "15px"
+      },
+      {
+        "count": 5,
+        "value": "24px"
+      },
+      {
+        "count": 3,
+        "value": "60px"
+      },
+      {
+        "count": 1,
+        "value": "56px"
+      },
+      {
+        "count": 1,
+        "value": "18px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 37,
+        "value": "400"
+      },
+      {
+        "count": 11,
+        "value": "600"
+      },
+      {
+        "count": 7,
+        "value": "500"
+      },
+      {
+        "count": 4,
+        "value": "700"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 56,
+        "value": "googleSans, \"googleSans Fallback\", system-ui, \"Segoe UI\", sans-serif, system-ui, sans-serif"
+      },
+      {
+        "count": 3,
+        "value": "googleSans, \"googleSans Fallback\", system-ui, \"Segoe UI\", sans-serif"
+      }
+    ],
+    "max_widths": [
+      {
+        "count": 4,
+        "value": "1200px"
+      },
+      {
+        "count": 3,
+        "value": "800px"
+      },
+      {
+        "count": 1,
+        "value": "1400px"
+      },
+      {
+        "count": 1,
+        "value": "384px"
+      },
+      {
+        "count": 1,
+        "value": "576px"
+      }
+    ],
+    "radii": [
+      {
+        "count": 4,
+        "value": "9999px"
+      },
+      {
+        "count": 3,
+        "value": "24px"
+      }
+    ],
+    "shadows": [
+      {
+        "count": 2,
+        "value": "rgba(37, 99, 235, 0.28) 0px 8px 22px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.055) 0px 0.552744px 1.65823px 0px, rgba(0, 0, 0, 0.055) 0px 0.552744px 1.10549px -0.552744px"
+      }
+    ],
+    "spacing": [
+      {
+        "count": 27,
+        "value": "12px"
+      },
+      {
+        "count": 23,
+        "value": "24px"
+      },
+      {
+        "count": 16,
+        "value": "48px"
+      },
+      {
+        "count": 15,
+        "value": "16px"
+      },
+      {
+        "count": 14,
+        "value": "80px"
+      },
+      {
+        "count": 12,
+        "value": "10px"
+      },
+      {
+        "count": 7,
+        "value": "64px"
+      },
+      {
+        "count": 5,
+        "value": "8px"
+      },
+      {
+        "count": 4,
+        "value": "32px"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "14px"
+      },
+      {
+        "count": 2,
+        "value": "2px"
+      },
+      {
+        "count": 2,
+        "value": "6px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 25,
+        "value": "#5c5c5c"
+      },
+      {
+        "count": 13,
+        "value": "#2563eb"
+      },
+      {
+        "count": 6,
+        "value": "#1a1a1a"
+      },
+      {
+        "count": 6,
+        "value": "#8a8a8a"
+      },
+      {
+        "count": 5,
+        "value": "#2a2a2a"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#0d9488"
+      },
+      {
+        "count": 1,
+        "value": "#e7010a"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Here's exactly how it works"
+    },
+    {
+      "level": 2,
+      "text": "Step 1: Choose your psychologist"
+    },
+    {
+      "level": 2,
+      "text": "Step 2: Pick your slot"
+    },
+    {
+      "level": 2,
+      "text": "Step 3: Confirm on WhatsApp"
+    },
+    {
+      "level": 2,
+      "text": "What happens after you book"
+    },
+    {
+      "level": 2,
+      "text": "What to expect in your first session"
+    }
+  ],
+  "health": {
+    "errors": [],
+    "failed_requests": []
+  },
+  "lang": "en",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "background": "#fefffe7f",
+          "column": {
+            "max_w": 1400,
+            "pad": [
+              32,
+              32
+            ],
+            "w": 1400,
+            "x": 13
+          },
+          "h": 84,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 1425,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 1400,
+            "pad": [
+              32,
+              32
+            ],
+            "w": 1400,
+            "x": 13
+          },
+          "gap": 24,
+          "h": 84,
+          "pad": [
+            14,
+            32,
+            14,
+            32
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 1400,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 800,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 692,
+            "x": 367
+          },
+          "h": 2427,
+          "heading": "Here's exactly how it works",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 1425,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 800,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 692,
+            "x": 367
+          },
+          "h": 450,
+          "heading": "Here's exactly how it works",
+          "pad": [
+            48,
+            24,
+            64,
+            24
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 1425,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 1200,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 1200,
+            "x": 113
+          },
+          "h": 346,
+          "heading": "Step 1: Choose your psychologist",
+          "pad": [
+            80,
+            24,
+            80,
+            24
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 1425,
+          "y": 450
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 1200,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 1200,
+            "x": 113
+          },
+          "h": 346,
+          "heading": "Step 2: Pick your slot",
+          "pad": [
+            80,
+            24,
+            80,
+            24
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 1425,
+          "y": 796
+        },
+        {
+          "column": {
+            "max_w": 1200,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 1200,
+            "x": 113
+          },
+          "h": 346,
+          "heading": "Step 3: Confirm on WhatsApp",
+          "pad": [
+            80,
+            24,
+            80,
+            24
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 1425,
+          "y": 1141
+        },
+        {
+          "column": {
+            "max_w": 800,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 800,
+            "x": 313
+          },
+          "h": 368,
+          "heading": "What happens after you book",
+          "pad": [
+            80,
+            24,
+            80,
+            24
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 1425,
+          "y": 1487
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 800,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 800,
+            "x": 313
+          },
+          "h": 368,
+          "heading": "What to expect in your first session",
+          "pad": [
+            80,
+            24,
+            80,
+            24
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 1425,
+          "y": 1855
+        },
+        {
+          "h": 204,
+          "pad": [
+            80,
+            24,
+            80,
+            24
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 1425,
+          "y": 2223
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 1200,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 1200,
+            "x": 113
+          },
+          "h": 555,
+          "pad": [
+            80,
+            32,
+            80,
+            32
+          ],
+          "per_row": 3,
+          "tag": "footer",
+          "w": 1425,
+          "y": 2427
+        }
+      ],
+      "page_h": 2982,
+      "page_w": 1425,
+      "type": {
+        "body": 18,
+        "h1": 56,
+        "h2": 24,
+        "h3": 0
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "background": "#fefffe7f",
+          "column": {
+            "max_w": 1400,
+            "pad": [
+              0,
+              16
+            ],
+            "w": 753,
+            "x": 0
+          },
+          "h": 72,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 753,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 1400,
+            "pad": [
+              0,
+              16
+            ],
+            "w": 753,
+            "x": 0
+          },
+          "gap": 12,
+          "h": 72,
+          "pad": [
+            12,
+            16,
+            12,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 753,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 800,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 474,
+            "x": 139
+          },
+          "h": 2243,
+          "heading": "Here's exactly how it works",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 753,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 800,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 474,
+            "x": 139
+          },
+          "h": 450,
+          "heading": "Here's exactly how it works",
+          "pad": [
+            48,
+            16,
+            48,
+            16
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 753,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 1200,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 721,
+            "x": 16
+          },
+          "h": 368,
+          "heading": "Step 1: Choose your psychologist",
+          "pad": [
+            48,
+            16,
+            48,
+            16
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 753,
+          "y": 450
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 1200,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 721,
+            "x": 16
+          },
+          "h": 336,
+          "heading": "Step 2: Pick your slot",
+          "pad": [
+            48,
+            16,
+            48,
+            16
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 753,
+          "y": 818
+        },
+        {
+          "column": {
+            "max_w": 1200,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 721,
+            "x": 16
+          },
+          "h": 341,
+          "heading": "Step 3: Confirm on WhatsApp",
+          "pad": [
+            48,
+            16,
+            48,
+            16
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 753,
+          "y": 1154
+        },
+        {
+          "column": {
+            "max_w": 800,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 721,
+            "x": 16
+          },
+          "h": 304,
+          "heading": "What happens after you book",
+          "pad": [
+            48,
+            16,
+            48,
+            16
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 753,
+          "y": 1495
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 800,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 721,
+            "x": 16
+          },
+          "h": 304,
+          "heading": "What to expect in your first session",
+          "pad": [
+            48,
+            16,
+            48,
+            16
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 753,
+          "y": 1799
+        },
+        {
+          "h": 140,
+          "pad": [
+            48,
+            16,
+            48,
+            16
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 753,
+          "y": 2103
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 1200,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 705,
+            "x": 24
+          },
+          "h": 523,
+          "pad": [
+            64,
+            24,
+            64,
+            24
+          ],
+          "per_row": 3,
+          "tag": "footer",
+          "w": 753,
+          "y": 2243
+        }
+      ],
+      "page_h": 2766,
+      "page_w": 753,
+      "type": {
+        "body": 18,
+        "h1": 38,
+        "h2": 24,
+        "h3": 0
+      },
+      "width": 768
+    },
+    {
+      "blocks": [
+        {
+          "background": "#fefffe7f",
+          "column": {
+            "max_w": 1400,
+            "pad": [
+              0,
+              16
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 68,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 1400,
+            "pad": [
+              0,
+              16
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "gap": 12,
+          "h": 68,
+          "pad": [
+            12,
+            16,
+            12,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 800,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 358,
+            "x": 16
+          },
+          "h": 1866,
+          "heading": "Here's exactly how it works",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 800,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 358,
+            "x": 16
+          },
+          "h": 243,
+          "heading": "Here's exactly how it works",
+          "pad": [
+            96,
+            16,
+            32,
+            16
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 1200,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 358,
+            "x": 16
+          },
+          "h": 343,
+          "heading": "Step 1: Choose your psychologist",
+          "pad": [
+            32,
+            16,
+            32,
+            16
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 390,
+          "y": 243
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 1200,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 358,
+            "x": 16
+          },
+          "h": 343,
+          "heading": "Step 2: Pick your slot",
+          "pad": [
+            32,
+            16,
+            32,
+            16
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 390,
+          "y": 586
+        },
+        {
+          "column": {
+            "max_w": 1200,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 358,
+            "x": 16
+          },
+          "h": 321,
+          "heading": "Step 3: Confirm on WhatsApp",
+          "pad": [
+            32,
+            16,
+            32,
+            16
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 390,
+          "y": 930
+        },
+        {
+          "column": {
+            "max_w": 800,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 358,
+            "x": 16
+          },
+          "h": 281,
+          "heading": "What happens after you book",
+          "pad": [
+            32,
+            16,
+            32,
+            16
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 390,
+          "y": 1250
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 800,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 358,
+            "x": 16
+          },
+          "h": 235,
+          "heading": "What to expect in your first session",
+          "pad": [
+            32,
+            16,
+            32,
+            16
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 390,
+          "y": 1531
+        },
+        {
+          "h": 100,
+          "pad": [
+            32,
+            16,
+            32,
+            16
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 390,
+          "y": 1766
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 1200,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 358,
+            "x": 16
+          },
+          "h": 937,
+          "pad": [
+            48,
+            16,
+            48,
+            16
+          ],
+          "per_row": 1,
+          "tag": "footer",
+          "w": 390,
+          "y": 1866
+        }
+      ],
+      "page_h": 2803,
+      "page_w": 390,
+      "type": {
+        "body": 14,
+        "h1": 32,
+        "h2": 18,
+        "h3": 0
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "https://www.aprochhere.com/",
+      "text": ""
+    },
+    {
+      "href": "https://www.aprochhere.com/",
+      "text": "Home"
+    },
+    {
+      "href": "https://www.aprochhere.com/how-it-works",
+      "text": "How It Works"
+    },
+    {
+      "href": "https://www.aprochhere.com/our-psychologist",
+      "text": "Our Psychologists"
+    },
+    {
+      "href": "https://www.aprochhere.com/contact",
+      "text": "Contact"
+    },
+    {
+      "href": "https://www.aprochhere.com/crisis-help",
+      "text": "Crisis Help"
+    },
+    {
+      "href": "https://www.aprochhere.com/book",
+      "text": "Book a Session"
+    },
+    {
+      "href": "https://www.aprochhere.com/crisis-help",
+      "text": "Crisis Help"
+    },
+    {
+      "href": "https://www.aprochhere.com/book",
+      "text": "Book a Session"
+    },
+    {
+      "href": "https://www.aprochhere.com/",
+      "text": ""
+    },
+    {
+      "href": "https://www.instagram.com/aprochhere",
+      "text": "Instagram"
+    },
+    {
+      "href": "https://www.linkedin.com/company/aprochhere/",
+      "text": "LinkedIn"
+    },
+    {
+      "href": "https://www.facebook.com/share/1Ef38bBwd6/",
+      "text": "Facebook"
+    },
+    {
+      "href": "https://www.aprochhere.com/therapy",
+      "text": "Therapy"
+    },
+    {
+      "href": "https://www.aprochhere.com/nutrition",
+      "text": "Food & Nutrition"
+    },
+    {
+      "href": "https://www.aprochhere.com/our-psychologist",
+      "text": "Our Psychologists"
+    },
+    {
+      "href": "https://www.aprochhere.com/how-it-works",
+      "text": "How It Works"
+    },
+    {
+      "href": "https://www.aprochhere.com/book",
+      "text": "Book a Session"
+    },
+    {
+      "href": "https://www.aprochhere.com/contact",
+      "text": "Contact"
+    },
+    {
+      "href": "https://www.aprochhere.com/privacy",
+      "text": "Privacy Policy"
+    },
+    {
+      "href": "https://www.aprochhere.com/terms",
+      "text": "Terms"
+    },
+    {
+      "href": "https://www.aprochhere.com/refund-policy",
+      "text": "Refund Policy"
+    },
+    {
+      "href": "https://www.aprochhere.com/minor-safety-policy",
+      "text": "Minor Safety"
+    },
+    {
+      "href": "https://www.aprochhere.com/security-policy",
+      "text": "Security Policy"
+    },
+    {
+      "href": "https://www.aprochhere.com/crisis-help",
+      "text": "Crisis Help"
+    },
+    {
+      "href": "https://kaltrix.live/",
+      "text": "Kaltrix"
+    },
+    {
+      "href": "https://www.aprochhere.com/crisis-help",
+      "text": "Crisis Help"
+    },
+    {
+      "href": "tel:919152987821",
+      "text": "9152987821"
+    }
+  ],
+  "meta": {
+    "description": "Learn how to book an online therapy session with Aproch Health — from choosing a slot to meeting your psychologist on Google Meet.",
+    "icons": [
+      "https://www.aprochhere.com/favicon.ico?favicon.2vob68tjqpejf.ico",
+      "https://www.aprochhere.com/icon.svg?icon.2161eu0mjhbr3.svg"
+    ],
+    "og_image": "",
+    "og_title": "How It Works | Aproch Health",
+    "theme_color": ""
+  },
+  "outline": [
+    {
+      "background": "#fefffe7f",
+      "box": {
+        "h": 84,
+        "w": 1425,
+        "x": 0,
+        "y": 0
+      },
+      "class": "theme-surface fixed top-0 z-50 w-full transition-all duration-300 bg-transparent",
+      "color": "#5c5c5c",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "header"
+    },
+    {
+      "box": {
+        "h": 84,
+        "w": 1400,
+        "x": 13,
+        "y": 0
+      },
+      "class": "mx-auto flex max-w-[1400px] items-center gap-3 py-3 pl-0 pr-4 lg:gap-4 lg:px-6 lg:py-3.5 xl:gap-6 xl:px-8",
+      "color": "#5c5c5c",
+      "depth": 4,
+      "display": "flex",
+      "flex": "row",
+      "font": "16px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 56,
+        "w": 171,
+        "x": 45,
+        "y": 14
+      },
+      "class": "group inline-flex shrink-0 items-center",
+      "color": "#5c5c5c",
+      "depth": 5,
+      "font": "16px 400",
+      "href": "https://www.aprochhere.com/",
+      "tag": "a"
+    },
+    {
+      "alt": "Aproch Health",
+      "box": {
+        "h": 56,
+        "w": 171,
+        "x": 45,
+        "y": 14
+      },
+      "class": "h-full w-auto",
+      "color": "#00000000",
+      "depth": 7,
+      "font": "16px 400",
+      "src": "https://www.aprochhere.com/_next/image?url=%2Fimages%2Faproch-logo.svg&w=1080&q=75",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 42,
+        "x": 340,
+        "y": 31
+      },
+      "class": "nav-link-warm whitespace-nowrap text-sm font-medium xl:text-[15px]",
+      "color": "#2a2a2a",
+      "depth": 6,
+      "font": "15px 500",
+      "href": "https://www.aprochhere.com/",
+      "tag": "a",
+      "text": "Home"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 93,
+        "x": 405,
+        "y": 31
+      },
+      "class": "nav-link-warm whitespace-nowrap text-sm font-medium xl:text-[15px] nav-link-warm-active",
+      "color": "#0d9488",
+      "depth": 6,
+      "font": "15px 500",
+      "href": "https://www.aprochhere.com/how-it-works",
+      "tag": "a",
+      "text": "How It Works"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 126,
+        "x": 522,
+        "y": 31
+      },
+      "class": "nav-link-warm whitespace-nowrap text-sm font-medium xl:text-[15px]",
+      "color": "#2a2a2a",
+      "depth": 6,
+      "font": "15px 500",
+      "href": "https://www.aprochhere.com/our-psychologist",
+      "tag": "a",
+      "text": "Our Psychologists"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 105,
+        "x": 672,
+        "y": 32
+      },
+      "class": "nav-link-warm inline-flex items-center gap-0.5 whitespace-nowrap text-sm font-medium xl:text-[15px]",
+      "color": "#2a2a2a",
+      "depth": 7,
+      "font": "15px 500",
+      "tag": "button",
+      "text": "Our Services"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 763,
+        "y": 36
+      },
+      "color": "#2a2a2a",
+      "depth": 8,
+      "font": "15px 500",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 56,
+        "x": 801,
+        "y": 31
+      },
+      "class": "nav-link-warm whitespace-nowrap text-sm font-medium xl:text-[15px]",
+      "color": "#2a2a2a",
+      "depth": 6,
+      "font": "15px 500",
+      "href": "https://www.aprochhere.com/contact",
+      "tag": "a",
+      "text": "Contact"
+    },
+    {
+      "box": {
+        "h": 34,
+        "w": 96,
+        "x": 982,
+        "y": 25
+      },
+      "class": "inline-flex items-center justify-center rounded-full border border-red-500/80 font-semibold text-red-600 transition-colo",
+      "color": "#e7010a",
+      "depth": 6,
+      "font": "14px 600",
+      "href": "https://www.aprochhere.com/crisis-help",
+      "tag": "a",
+      "text": "Crisis Help"
+    },
+    {
+      "background": "#2563eb",
+      "box": {
+        "h": 40,
+        "w": 162,
+        "x": 1218,
+        "y": 22
+      },
+      "class": "btn-coral inline-flex items-center gap-2 whitespace-nowrap px-5 py-2.5 text-sm font-semibold",
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "14px 600",
+      "href": "https://www.aprochhere.com/book",
+      "tag": "a",
+      "text": "Book a Session"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1238,
+        "y": 34
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "14px 600",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 2427,
+        "w": 1425,
+        "x": 0,
+        "y": 0
+      },
+      "class": "flex-1",
+      "color": "#5c5c5c",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "main"
+    },
+    {
+      "box": {
+        "h": 450,
+        "w": 1425,
+        "x": 0,
+        "y": 0
+      },
+      "class": "hero-gradient flex min-h-0 items-center px-4 pt-24 pb-8 md:min-h-[50vh] md:py-12 lg:px-6 lg:pb-16",
+      "color": "#5c5c5c",
+      "depth": 4,
+      "display": "flex",
+      "flex": "row",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 70,
+        "w": 692,
+        "x": 367,
+        "y": 155
+      },
+      "class": "font-display text-[clamp(2rem,5vw,3.5rem)] font-bold leading-tight tracking-tight text-dark-text",
+      "color": "#1a1a1a",
+      "depth": 6,
+      "font": "56px 700",
+      "tag": "h1",
+      "text": "Here's exactly how it works"
+    },
+    {
+      "box": {
+        "h": 31,
+        "w": 692,
+        "x": 367,
+        "y": 249
+      },
+      "class": "mt-3 text-sm leading-relaxed text-body-text md:mt-6 md:text-lg md:leading-[1.7]",
+      "color": "#5c5c5c",
+      "depth": 6,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "Simple, private, and designed around your schedule."
+    },
+    {
+      "box": {
+        "h": 346,
+        "w": 1425,
+        "x": 0,
+        "y": 450
+      },
+      "class": "px-4 py-8 md:py-12 lg:px-6 lg:py-20",
+      "color": "#5c5c5c",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 40,
+        "x": 113,
+        "y": 530
+      },
+      "color": "#2563eb",
+      "depth": 7,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 568,
+        "x": 113,
+        "y": 586
+      },
+      "class": "mt-3 font-display text-lg font-semibold text-dark-text md:mt-4 md:text-2xl",
+      "color": "#1a1a1a",
+      "depth": 7,
+      "font": "24px 600",
+      "tag": "h2",
+      "text": "Step 1: Choose your psychologist"
+    },
+    {
+      "box": {
+        "h": 82,
+        "w": 568,
+        "x": 113,
+        "y": 634
+      },
+      "class": "mt-3 text-sm leading-relaxed text-body-text md:mt-4 md:text-base md:leading-[1.7]",
+      "color": "#5c5c5c",
+      "depth": 7,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Browse our RCI-registered psychologists and pick who you'd like to speak with. Every session is a 60-minute introductory session — a gentle way to get comfortable and start the conversation."
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 346,
+        "w": 1425,
+        "x": 0,
+        "y": 796
+      },
+      "class": "px-4 py-8 md:py-12 lg:px-6 lg:py-20 bg-hero-start",
+      "color": "#5c5c5c",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 40,
+        "x": 745,
+        "y": 876
+      },
+      "color": "#2563eb",
+      "depth": 7,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 568,
+        "x": 745,
+        "y": 932
+      },
+      "class": "mt-3 font-display text-lg font-semibold text-dark-text md:mt-4 md:text-2xl",
+      "color": "#1a1a1a",
+      "depth": 7,
+      "font": "24px 600",
+      "tag": "h2",
+      "text": "Step 2: Pick your slot"
+    },
+    {
+      "box": {
+        "h": 82,
+        "w": 568,
+        "x": 745,
+        "y": 980
+      },
+      "class": "mt-3 text-sm leading-relaxed text-body-text md:mt-4 md:text-base md:leading-[1.7]",
+      "color": "#5c5c5c",
+      "depth": 7,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Pick a date and set your preferred time using the time picker — just like setting an alarm. Sessions can be booked any time, day or night, and you don't need to create an account."
+    },
+    {
+      "box": {
+        "h": 346,
+        "w": 1425,
+        "x": 0,
+        "y": 1141
+      },
+      "class": "px-4 py-8 md:py-12 lg:px-6 lg:py-20",
+      "color": "#5c5c5c",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 40,
+        "x": 113,
+        "y": 1221
+      },
+      "color": "#2563eb",
+      "depth": 7,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 568,
+        "x": 113,
+        "y": 1277
+      },
+      "class": "mt-3 font-display text-lg font-semibold text-dark-text md:mt-4 md:text-2xl",
+      "color": "#1a1a1a",
+      "depth": 7,
+      "font": "24px 600",
+      "tag": "h2",
+      "text": "Step 3: Confirm on WhatsApp"
+    },
+    {
+      "box": {
+        "h": 82,
+        "w": 568,
+        "x": 113,
+        "y": 1325
+      },
+      "class": "mt-3 text-sm leading-relaxed text-body-text md:mt-4 md:text-base md:leading-[1.7]",
+      "color": "#5c5c5c",
+      "depth": 7,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Review your details and send a pre-filled message to us on WhatsApp. We'll confirm your slot and follow up with any next steps, including payment if applicable."
+    },
+    {
+      "box": {
+        "h": 368,
+        "w": 1425,
+        "x": 0,
+        "y": 1487
+      },
+      "class": "px-4 py-8 md:py-12 lg:px-6 lg:py-20",
+      "color": "#5c5c5c",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 800,
+        "x": 313,
+        "y": 1567
+      },
+      "class": "font-display text-xl font-semibold text-dark-text md:text-2xl",
+      "color": "#1a1a1a",
+      "depth": 6,
+      "font": "24px 600",
+      "tag": "h2",
+      "text": "What happens after you book"
+    },
+    {
+      "box": {
+        "h": 152,
+        "w": 800,
+        "x": 313,
+        "y": 1623
+      },
+      "class": "mt-4 space-y-3 md:mt-6 md:space-y-4",
+      "color": "#5c5c5c",
+      "depth": 6,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 368,
+        "w": 1425,
+        "x": 0,
+        "y": 1855
+      },
+      "class": "bg-hero-start px-4 py-8 md:py-12 lg:px-6 lg:py-20",
+      "color": "#5c5c5c",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 800,
+        "x": 313,
+        "y": 1935
+      },
+      "class": "font-display text-xl font-semibold text-dark-text md:text-2xl",
+      "color": "#1a1a1a",
+      "depth": 6,
+      "font": "24px 600",
+      "tag": "h2",
+      "text": "What to expect in your first session"
+    },
+    {
+      "box": {
+        "h": 152,
+        "w": 800,
+        "x": 313,
+        "y": 1991
+      },
+      "class": "mt-4 space-y-3 md:mt-6 md:space-y-4",
+      "color": "#5c5c5c",
+      "depth": 6,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 204,
+        "w": 1425,
+        "x": 0,
+        "y": 2223
+      },
+      "class": "px-4 py-8 text-center md:py-12 lg:px-6 lg:py-20",
+      "color": "#5c5c5c",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "background": "#2563eb",
+      "box": {
+        "h": 44,
+        "w": 141,
+        "x": 642,
+        "y": 2303
+      },
+      "class": "inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-semibold tracking-tight btn-coral cursor-pointer !p",
+      "color": "#ffffff",
+      "depth": 5,
+      "font": "14px 600",
+      "href": "https://www.aprochhere.com/book",
+      "tag": "a",
+      "text": "Book a Session"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 555,
+        "w": 1425,
+        "x": 0,
+        "y": 2427
+      },
+      "class": "theme-surface border-t border-border bg-hero-cream px-4 py-12 md:px-6 md:py-16 lg:px-8 lg:py-20",
+      "color": "#5c5c5c",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "footer"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 122,
+        "x": 113,
+        "y": 2508
+      },
+      "class": "inline-flex",
+      "color": "#5c5c5c",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://www.aprochhere.com/",
+      "tag": "a"
+    },
+    {
+      "alt": "Aproch Health",
+      "box": {
+        "h": 40,
+        "w": 122,
+        "x": 113,
+        "y": 2508
+      },
+      "class": "h-full w-auto",
+      "color": "#00000000",
+      "depth": 9,
+      "font": "16px 400",
+      "src": "https://www.aprochhere.com/_next/image?url=%2Fimages%2Faproch-logo.svg&w=1080&q=75",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 46,
+        "w": 384,
+        "x": 113,
+        "y": 2567
+      },
+      "class": "mt-3 max-w-sm text-sm leading-relaxed text-body-text",
+      "color": "#5c5c5c",
+      "depth": 7,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "Mental wellness, made accessible — online therapy and nutrition support for students and young adults."
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 113,
+        "y": 2632
+      },
+      "class": "text-muted transition-colors hover:text-hero-accent",
+      "color": "#8a8a8a",
+      "depth": 8,
+      "font": "16px 400",
+      "href": "https://www.instagram.com/aprochhere",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 113,
+        "y": 2632
+      },
+      "color": "#8a8a8a",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 149,
+        "y": 2632
+      },
+      "class": "text-muted transition-colors hover:text-hero-accent",
+      "color": "#8a8a8a",
+      "depth": 8,
+      "font": "16px 400",
+      "href": "https://www.linkedin.com/company/aprochhere/",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 149,
+        "y": 2632
+      },
+      "color": "#8a8a8a",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 185,
+        "y": 2632
+      },
+      "class": "text-muted transition-colors hover:text-hero-accent",
+      "color": "#8a8a8a",
+      "depth": 8,
+      "font": "16px 400",
+      "href": "https://www.facebook.com/share/1Ef38bBwd6/",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 185,
+        "y": 2632
+      },
+      "color": "#8a8a8a",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 345,
+        "x": 575,
+        "y": 2508
+      },
+      "class": "text-xs font-semibold uppercase tracking-wider text-muted",
+      "color": "#8a8a8a",
+      "depth": 7,
+      "font": "12px 600",
+      "tag": "p",
+      "text": "EXPLORE"
+    },
+    {
+      "box": {
+        "h": 194,
+        "w": 345,
+        "x": 575,
+        "y": 2536
+      },
+      "class": "mt-3 space-y-2.5",
+      "color": "#5c5c5c",
+      "depth": 7,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 51,
+        "x": 575,
+        "y": 2539
+      },
+      "class": "text-sm text-body-text transition-colors hover:text-primary",
+      "color": "#5c5c5c",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "https://www.aprochhere.com/therapy",
+      "tag": "a",
+      "text": "Therapy"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 102,
+        "x": 575,
+        "y": 2573
+      },
+      "class": "text-sm text-body-text transition-colors hover:text-primary",
+      "color": "#5c5c5c",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "https://www.aprochhere.com/nutrition",
+      "tag": "a",
+      "text": "Food & Nutrition"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 113,
+        "x": 575,
+        "y": 2607
+      },
+      "class": "text-sm text-body-text transition-colors hover:text-primary",
+      "color": "#5c5c5c",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "https://www.aprochhere.com/our-psychologist",
+      "tag": "a",
+      "text": "Our Psychologists"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 84,
+        "x": 575,
+        "y": 2641
+      },
+      "class": "text-sm text-body-text transition-colors hover:text-primary",
+      "color": "#5c5c5c",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "https://www.aprochhere.com/how-it-works",
+      "tag": "a",
+      "text": "How It Works"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 94,
+        "x": 575,
+        "y": 2675
+      },
+      "class": "text-sm text-body-text transition-colors hover:text-primary",
+      "color": "#5c5c5c",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "https://www.aprochhere.com/book",
+      "tag": "a",
+      "text": "Book a Session"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 51,
+        "x": 575,
+        "y": 2709
+      },
+      "class": "text-sm text-body-text transition-colors hover:text-primary",
+      "color": "#5c5c5c",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "https://www.aprochhere.com/contact",
+      "tag": "a",
+      "text": "Contact"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 345,
+        "x": 968,
+        "y": 2508
+      },
+      "class": "text-xs font-semibold uppercase tracking-wider text-muted",
+      "color": "#8a8a8a",
+      "depth": 7,
+      "font": "12px 600",
+      "tag": "p",
+      "text": "SUPPORT"
+    },
+    {
+      "box": {
+        "h": 194,
+        "w": 345,
+        "x": 968,
+        "y": 2536
+      },
+      "class": "mt-3 space-y-2.5",
+      "color": "#5c5c5c",
+      "depth": 7,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 85,
+        "x": 968,
+        "y": 2539
+      },
+      "class": "text-sm text-body-text transition-colors hover:text-primary",
+      "color": "#5c5c5c",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "https://www.aprochhere.com/privacy",
+      "tag": "a",
+      "text": "Privacy Policy"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 38,
+        "x": 968,
+        "y": 2573
+      },
+      "class": "text-sm text-body-text transition-colors hover:text-primary",
+      "color": "#5c5c5c",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "https://www.aprochhere.com/terms",
+      "tag": "a",
+      "text": "Terms"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 85,
+        "x": 968,
+        "y": 2607
+      },
+      "class": "text-sm text-body-text transition-colors hover:text-primary",
+      "color": "#5c5c5c",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "https://www.aprochhere.com/refund-policy",
+      "tag": "a",
+      "text": "Refund Policy"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 79,
+        "x": 968,
+        "y": 2641
+      },
+      "class": "text-sm text-body-text transition-colors hover:text-primary",
+      "color": "#5c5c5c",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "https://www.aprochhere.com/minor-safety-policy",
+      "tag": "a",
+      "text": "Minor Safety"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 91,
+        "x": 968,
+        "y": 2675
+      },
+      "class": "text-sm text-body-text transition-colors hover:text-primary",
+      "color": "#5c5c5c",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "https://www.aprochhere.com/security-policy",
+      "tag": "a",
+      "text": "Security Policy"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 67,
+        "x": 968,
+        "y": 2709
+      },
+      "class": "text-sm text-body-text transition-colors hover:text-primary",
+      "color": "#5c5c5c",
+      "depth": 9,
+      "font": "14px 400",
+      "href": "https://www.aprochhere.com/crisis-help",
+      "tag": "a",
+      "text": "Crisis Help"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 1200,
+        "x": 113,
+        "y": 2803
+      },
+      "class": "text-xs text-muted md:text-sm",
+      "color": "#8a8a8a",
+      "depth": 6,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "© 2026 Aproch Health. All rights reserved."
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 1200,
+        "x": 113,
+        "y": 2831
+      },
+      "class": "mt-1.5 text-[11px] text-muted md:mt-2 md:text-xs",
+      "color": "#8a8a8a",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Website by Kaltrix"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 33,
+        "x": 175,
+        "y": 2831
+      },
+      "class": "underline-offset-2 hover:text-primary hover:underline",
+      "color": "#8a8a8a",
+      "depth": 7,
+      "font": "12px 400",
+      "href": "https://kaltrix.live/",
+      "tag": "a",
+      "text": "Kaltrix"
+    },
+    {
+      "box": {
+        "h": 39,
+        "w": 576,
+        "x": 113,
+        "y": 2863
+      },
+      "class": "mt-3 max-w-xl text-[11px] leading-relaxed text-muted md:mt-4 md:text-xs",
+      "color": "#8a8a8a",
+      "depth": 6,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Aproch Health does not handle medical or psychological emergencies. If you are in crisis, see Crisis Help or contact iCall: 9152987821."
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 60,
+        "x": 613,
+        "y": 2865
+      },
+      "class": "font-semibold text-primary hover:underline",
+      "color": "#2563eb",
+      "depth": 7,
+      "font": "12px 600",
+      "href": "https://www.aprochhere.com/crisis-help",
+      "tag": "a",
+      "text": "Crisis Help"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 64,
+        "x": 185,
+        "y": 2884
+      },
+      "class": "font-medium text-primary hover:underline",
+      "color": "#2563eb",
+      "depth": 7,
+      "font": "12px 500",
+      "href": "tel:919152987821",
+      "tag": "a",
+      "text": "9152987821"
+    }
+  ],
+  "own_browser": false,
+  "page": {
+    "h": 2982,
+    "w": 1425
+  },
+  "sign_in_page": false,
+  "signed_in": true,
+  "signed_in_site": "site-www.aprochhere.com_443",
+  "text": "Home How It Works Our Psychologists Our Services Contact Crisis Help 6:14:21 pm Book a Session Here's exactly how it works Simple, private, and designed around your schedule. Step 1: Choose your psychologist Browse our RCI-registered psychologists and pick who you'd like to speak with. Every session is a 60-minute introductory session — a gentle way to get comfortable and start the conversation. 1 Step 2: Pick your slot Pick a date and set your preferred time using the time picker — just like setting an alarm. Sessions can be booked any time, day or night, and you don't need to create an account. 2 Step 3: Confirm on WhatsApp Review your details and send a pre-filled message to us on WhatsApp. We'll confirm your slot and follow up with any next steps, including payment if applicable. 3 What happens after you book ✓ Booking request received on WhatsApp ✓ Slot confirmation from our team ✓ Google Meet link shared by psychologist 30 minutes before session ✓ You don't need to download anything — Google Meet works in browser What to expect in your first session ✓ You won't be asked to justify why you're there ✓ The first session is about getting to know you ✓ Nothing leaves the session without your consent ✓ You can stop or reschedule at any time Book a Session Mental wellness, made accessible — online therapy and nutrition support for students and young adults. EXPLORE Therapy Food & Nutrition Our Psychologists How It Works Book a Session Contact SUPPORT Privacy Policy Terms Refund Policy Minor Safety Security Policy Crisis Help © 2026 Aproch Health. All rights reserved. Website by Kaltrix Aproch Health does not handle medical or psychological emergencies. If you are in crisis, see Crisis Help or contact iCall: 9152987821.",
+  "title": "How It Works | Aproch Health",
+  "unreadable_stylesheets": 0,
+  "url": "https://www.aprochhere.com/how-it-works",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}

@@ -1,0 +1,2230 @@
+{
+  "version": 7,
+  "name": "aprochhere.com",
+  "request": "i want it's front end since we have the job to create it's backend using frappe",
+  "target": {
+    "kind": "website",
+    "url": "https://www.aprochhere.com/"
+  },
+  "stack": "Builder's choice",
+  "status": "ready",
+  "note": "Ready: about 69% like the original, 33 of 36 claims hold.",
+  "created_ms": 1797244064878,
+  "updated_ms": 1797312427517,
+  "checks": [
+    {
+      "round": 1,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 62.29377713496062,
+      "note": "start page: 54% (1440 px: 67% alike (layout 81%, detail 53%; page height 9328 vs 7440 px); 768 px: 46% alike (layout 70%, detail 23%; page height 9868 vs 7698 px); 390 px: 49% alike (layout 72%, detail 27%; page height 11871 vs 9538 px); text 89% alike; missing headings: \"We'rereimagininghowpeopleaccessmentalhealthcare\"; missing words: 30, 42, 485, 60, fully, habits, happens, later, long, nourishment, practical, price; structure 93% alike; missing parts: 3 buttons, 2 lists; at 1440 px: top heading 56 px, the original's 16 px; the \"You matter. Your wellbeing matters.\" section: 1 per row vs 2; the \"Common questions\" section: padding 72 24 96 24 vs the original's 96 24 96 24; at 768 px: top heading 44 px, the original's 16 px; subheadings 36 px, the original's 31 px; the nav: padding 12 16 12 16 vs the original's 12 16 12 0; the \"Start where you are.\" section: 1 per row vs 2; the \"Food & Nutrition\" article: 2 per row vs 1; the \"We'rereimagininghowpeopleaccessmentalhealthcare\" section: padding 80 24 96 24 vs the original's 56 16 64 16; at 390 px: top heading 30 px, the original's 16 px; the nav: padding 12 16 12 16 vs the original's 12 16 12 0; the \"A little closer to a healthier you.\" section: 1 per row vs 2; the \"Food & Nutrition\" article: 2 per row vs 1; the \"We'rereimagininghowpeopleaccessmentalhealthcare\" section: padding 56 16 56 16 vs the original's 56 16 64 16, 1 per row vs 3; 1 request(s) fail in the build: /favicon.ico (404)) | /how-it-works: 67% (1440 px: 80% alike (layout 88%, detail 71%; page height 2982 vs 3336 px); 768 px: 67% alike (layout 79%, detail 55%; page height 2766 vs 3982 px); 390 px: 56% alike (layout 70%, detail 41%; page height 2803 vs 4821 px); text 67% alike; missing headings: \"Step 1: Choose your psychologist\", \"Step 2: Pick your slot\", \"Step 3: Confirm on WhatsApp\"; missing words: any, an, be, don, like, 11, 30, 31, 60, about, account, alarm; structure 88% alike; missing parts: 2 lists; colours the original uses that the build doesn't: #fffefe92 (background); text sizes the original uses that the build doesn't: 16px, 24px, 60px; at 1440 px: subheadings 40 px, the original's 24 px; body text 12 px, the original's 18 px; at 768 px: top heading 56 px, the original's 38 px; subheadings 40 px, the original's 24 px; body text 12 px, the original's 18 px; the nav: padding 12 16 12 16 vs the original's 12 16 12 0; the \"Here's exactly how it works\" section: padding 48 24 64 24 vs the original's 48 16 48 16; the \"Step 1: Choose your psychologist\" section: padding 80 24 80 24 vs the original's 48 16 48 16; the \"Step 2: Pick your slot\" section: padding 80 24 80 24 vs the original's 48 16 48 16; at 390 px: subheadings 40 px, the original's 18 px; the nav: padding 12 16 12 16 vs the original's 12 16 12 0; the \"Here's exactly how it works\" section: padding 48 24 64 24 vs the original's 96 16 32 16; the \"Step 1: Choose your psychologist\" section: padding 80 24 80 24 vs the original's 32 16 32 16; the \"Step 2: Pick your slot\" section: padding 80 24 80 24 vs the original's 32 16 32 16; 1 request(s) fail in the build: /favicon.ico (404)) | /our-psychologist: 56% (1440 px: 66% alike (layout 78%, detail 55%; page height 3205 vs 2294 px); 768 px: 53% alike (layout 72%, detail 34%; page height 4331 vs 2802 px); 390 px: 49% alike (layout 69%, detail 29%; page height 6571 vs 4382 px); text 92% alike; missing words: 31, adaptive, based, booking, choose, client, each, evidence, first, general, needs, personalized; structure 99% alike; missing parts: a section; colours the original uses that the build doesn't: #fffefe93 (background); text sizes the original uses that the build doesn't: 16px; spacing the original uses that the build doesn't: 4px; at 1440 px: the \"Our Psychologists\" section: padding 80 24 48 24 vs the original's 80 24 80 24; the \"Safiyath T S\" section: padding 32 24 96 24 vs the original's 80 24 80 24; at 768 px: top heading 72 px, the original's 48 px; the nav: padding 12 16 12 16 vs the original's 12 16 12 0; the \"Our Psychologists\" section: padding 80 24 48 24 vs the original's 96 16 48 16; the \"Safiyath T S\" section: padding 32 16 64 16 vs the original's 48 16 48 16; at 390 px: the page scrolls sideways (478 px wide); top heading 72 px, the original's 36 px; body text 18 px, the original's 14 px; the nav: padding 12 16 12 16 vs the original's 12 16 12 0; the \"Our Psychologists\" section: padding 80 24 48 24 vs the original's 96 16 32 16; the \"Safiyath T S\" section: padding 32 16 56 16 vs the original's 32 16 32 16; 1 request(s) fail in the build: /favicon.ico (404)) | /contact: 76% (1440 px: 86% alike (layout 93%, detail 79%; page height 2404 vs 2006 px); 768 px: 75% alike (layout 86%, detail 64%; page height 2533 vs 1962 px); 390 px: 66% alike (layout 82%, detail 50%; page height 2699 vs 2865 px); text 67% alike; missing words: what, platform, cancel, 31, 42, after, confidential, few, full, happens, hours, last; structure 78% alike; missing parts: 8 buttons; colours the original uses that the build doesn't: #fffefe92 (background); text sizes the original uses that the build doesn't: 20px, 44px; at 1440 px: subheadings 28 px, the original's 20 px; body text 12 px, the original's 16 px; the \"Frequently asked questions\" section: padding 40 24 96 24 vs the original's 96 24 96 24; at 768 px: top heading 52 px, the original's 32 px; subheadings 28 px, the original's 20 px; body text 12 px, the original's 16 px; the nav: padding 12 16 12 16 vs the original's 12 16 12 0; the \"We're here to help\" main: 2 per row vs 1; the \"We're here to help\" section: padding 96 24 40 24 vs the original's 96 16 32 16; the \"Get in touch\" section: padding 0 24 80 24 vs the original's 0 16 48 16, 2 per row vs 1; at 390 px: top heading 52 px, the original's 32 px; subheadings 28 px, the original's 18 px; the nav: padding 12 16 12 16 vs the original's 12 16 12 0; the \"We're here to help\" section: padding 96 24 40 24 vs the original's 96 16 24 16; the \"Get in touch\" section: padding 0 24 80 24 vs the original's 0 16 32 16; the \"Frequently asked questions\" section: padding 40 16 72 16 vs the original's 56 16 56 16; 1 request(s) fail in the build: /favicon.ico (404)) | /crisis-help: 58% (1440 px: 60% alike (layout 60%, detail 59%; page height 1859 vs 1773 px); 768 px: 62% alike (layout 67%, detail 57%; page height 1395 vs 1819 px); 390 px: 52% alike (layout 58%, detail 46%; page height 1682 vs 3081 px); text 67% alike; missing words: 00, 91, 10, foundation, sneha, 08, 1091, 10am, 14416, 18, 19, 20; structure 97% alike; colours the original uses that the build doesn't: #fffefe39 (background), #fefffe66 (background), #fefeffb2 (text); text sizes the original uses that the build doesn't: 30px; spacing the original uses that the build doesn't: 4px; at 1440 px: subheadings 24 px, the original's 30 px; body text 14 px, the original's 18 px; the \"Crisis Helplines\" main: padding 0 0 0 0 vs the original's 64 32 64 32; at 768 px: top heading 48 px, the original's 30 px; subheadings 24 px, the original's 20 px; the nav: padding 12 16 12 16 vs the original's 12 16 12 0; the \"Crisis Helplines\" main: padding 0 0 0 0 vs the original's 96 16 40 16, 2 per row vs 1, content column 1024 px vs 512 px; at 390 px: top heading 48 px, the original's 24 px; subheadings 24 px, the original's 18 px; the nav: padding 12 16 12 16 vs the original's 12 16 12 0; the \"Crisis Helplines\" main: padding 0 0 0 0 vs the original's 96 16 32 16, content column 1024 px vs 512 px; 1 request(s) fail in the build: /favicon.ico (404)) | opened menus and pop-ups at 1440 px: the \"Our Services\" menu 75% alike, the \"Show Personalized Support\" tab doesn't open in the build, the \"Show Evidence-Based\" tab 59% alike, the \"Show Safe & Confidential\" tab 59% alike | opened menus and pop-ups at 390 px: the \"Show Compassionate Care\" tab doesn't open in the build, the \"Show Personalized Support\" tab 62% alike, the \"Show Safe & Confidential\" tab 58% alike | 8 of 36 claims don't hold yet: The start page loads every file it asks for (/favicon.ico (404)); /how-it-works loads every file it asks for (/favicon.ico (404)); /our-psychologist doesn't scroll sideways at 390 px (it's 478 px wide); /our-psychologist loads every file it asks for (/favicon.ico (404)); /contact loads every file it asks for (/favicon.ico (404)); /crisis-help loads every file it asks for (/favicon.ico (404)); the \"Show Personalized Support\" tab opens in the build at 1440 px (no such control opens); the \"Show Compassionate Care\" tab opens in the build at 390 px (no such control opens)",
+      "artifacts": [
+        "checks/round-1/screenshot-1440.png",
+        "checks/round-1/screenshot-768.png",
+        "checks/round-1/screenshot-390.png",
+        "checks/round-1/routes/how-it-works/screenshot-1440.png",
+        "checks/round-1/routes/how-it-works/screenshot-768.png",
+        "checks/round-1/routes/how-it-works/screenshot-390.png",
+        "checks/round-1/routes/our-psychologist/screenshot-1440.png",
+        "checks/round-1/routes/our-psychologist/screenshot-768.png",
+        "checks/round-1/routes/our-psychologist/screenshot-390.png",
+        "checks/round-1/routes/contact/screenshot-1440.png",
+        "checks/round-1/routes/contact/screenshot-768.png",
+        "checks/round-1/routes/contact/screenshot-390.png",
+        "checks/round-1/routes/crisis-help/screenshot-1440.png",
+        "checks/round-1/routes/crisis-help/screenshot-768.png",
+        "checks/round-1/routes/crisis-help/screenshot-390.png"
+      ],
+      "at_ms": 1797247204822,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 54.407434510779645
+        },
+        {
+          "name": "/how-it-works",
+          "dir": "routes/how-it-works",
+          "similarity": 67.46224554636383
+        },
+        {
+          "name": "/our-psychologist",
+          "dir": "routes/our-psychologist",
+          "similarity": 56.18578868180305
+        },
+        {
+          "name": "/contact",
+          "dir": "routes/contact",
+          "similarity": 75.69413217704546
+        },
+        {
+          "name": "/crisis-help",
+          "dir": "routes/crisis-help",
+          "similarity": 57.719284758811085
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "The start page logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "The start page loads every file it asks for",
+          "passed": false,
+          "detail": "/favicon.ico (404)"
+        },
+        {
+          "title": "The start page has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works loads every file it asks for",
+          "passed": false,
+          "detail": "/favicon.ico (404)"
+        },
+        {
+          "title": "/how-it-works has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 390 px",
+          "passed": false,
+          "detail": "it's 478 px wide"
+        },
+        {
+          "title": "/our-psychologist logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist loads every file it asks for",
+          "passed": false,
+          "detail": "/favicon.ico (404)"
+        },
+        {
+          "title": "/our-psychologist has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/contact logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/contact loads every file it asks for",
+          "passed": false,
+          "detail": "/favicon.ico (404)"
+        },
+        {
+          "title": "/contact has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help loads every file it asks for",
+          "passed": false,
+          "detail": "/favicon.ico (404)"
+        },
+        {
+          "title": "/crisis-help has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "the \"Our Services\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Personalized Support\" tab opens in the build at 1440 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Show Evidence-Based\" tab opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Safe & Confidential\" tab opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Compassionate Care\" tab opens in the build at 390 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Show Personalized Support\" tab opens in the build at 390 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Safe & Confidential\" tab opens in the build at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 61.94828743546597,
+      "note": "start page: 54% (1440 px: 67% alike (layout 81%, detail 53%; page height 9328 vs 7440 px); 768 px: 47% alike (layout 70%, detail 23%; page height 9868 vs 7698 px); 390 px: 50% alike (layout 71%, detail 28%; page height 11871 vs 9546 px); text 89% alike; missing headings: \"We'rereimagininghowpeopleaccessmentalhealthcare\"; missing words: 30, 42, 485, 60, fully, habits, happens, later, long, nourishment, practical, price; structure 93% alike; missing parts: 3 buttons, 2 lists; at 1440 px: top heading 56 px, the original's 16 px; the nav: padding 14 24 14 0 vs the original's 14 32 14 32; the \"You matter. Your wellbeing matters.\" section: 1 per row vs 2; the \"Common questions\" section: padding 72 24 96 24 vs the original's 96 24 96 24; at 768 px: top heading 44 px, the original's 16 px; subheadings 36 px, the original's 31 px; the \"Start where you are.\" section: 1 per row vs 2; the \"Food & Nutrition\" article: 2 per row vs 1; the \"We'rereimagininghowpeopleaccessmentalhealthcare\" section: padding 80 24 96 24 vs the original's 56 16 64 16; the \"Book your first session in 3 steps\" section: padding 80 24 80 24 vs the original's 80 16 80 16; at 390 px: top heading 30 px, the original's 16 px; the \"A little closer to a healthier you.\" section: 1 per row vs 2; the \"Food & Nutrition\" article: 2 per row vs 1; the \"We'rereimagininghowpeopleaccessmentalhealthcare\" section: 1 per row vs 3; the \"Book your first session in 3 steps\" section: padding 64 16 64 16 vs the original's 56 16 56 16, 1 per row vs 3) | /how-it-works: 66% (1440 px: 79% alike (layout 87%, detail 71%; page height 2982 vs 3340 px); 768 px: 64% alike (layout 79%, detail 49%; page height 2766 vs 3796 px); 390 px: 54% alike (layout 70%, detail 39%; page height 2803 vs 4444 px); text 66% alike; missing headings: \"Step 1: Choose your psychologist\", \"Step 2: Pick your slot\", \"Step 3: Confirm on WhatsApp\"; missing words: any, an, be, don, like, 11, 30, 31, 60, about, alarm, anything; structure 88% alike; missing parts: 2 lists; colours the original uses that the build doesn't: #fffefe92 (background); text sizes the original uses that the build doesn't: 16px, 56px; at 1440 px: top heading 60 px, the original's 56 px; body text 12 px, the original's 18 px; the nav: padding 14 24 14 0 vs the original's 14 32 14 32; at 768 px: top heading 60 px, the original's 38 px; body text 12 px, the original's 18 px; the \"What happens after you book\" section: padding 80 24 80 24 vs the original's 48 16 48 16; the \"What to expect in your first session\" section: padding 80 24 80 24 vs the original's 48 16 48 16; the section: padding 80 24 80 24 vs the original's 48 16 48 16; at 390 px: subheadings 24 px, the original's 18 px; the \"What happens after you book\" section: padding 80 24 80 24 vs the original's 32 16 32 16; the \"What to expect in your first session\" section: padding 80 24 80 24 vs the original's 32 16 32 16; the section: padding 80 24 80 24 vs the original's 32 16 32 16) | /our-psychologist: 57% (1440 px: 67% alike (layout 79%, detail 55%; page height 3205 vs 2358 px); 768 px: 54% alike (layout 73%, detail 36%; page height 4331 vs 2793 px); 390 px: 51% alike (layout 70%, detail 31%; page height 6571 vs 4269 px); text 92% alike; missing words: 31, 26, adaptive, based, booking, choose, client, each, evidence, first, general, needs; structure 99% alike; missing parts: a section; colours the original uses that the build doesn't: #fffefe93 (background); text sizes the original uses that the build doesn't: 16px; spacing the original uses that the build doesn't: 4px; at 1440 px: the nav: padding 14 24 14 0 vs the original's 14 32 14 32; at 390 px: body text 18 px, the original's 14 px; the \"Safiyath T S\" section: padding 32 16 56 16 vs the original's 32 16 32 16) | /contact: 77% (1440 px: 84% alike (layout 93%, detail 76%; page height 2404 vs 2102 px); 768 px: 76% alike (layout 86%, detail 65%; page height 2533 vs 1962 px); 390 px: 71% alike (layout 86%, detail 55%; page height 2699 vs 2707 px); text 67% alike; missing words: what, platform, cancel, 31, after, confidential, few, full, happens, hours, last, later; structure 78% alike; missing parts: 8 buttons; colours the original uses that the build doesn't: #fffefe92 (background); text sizes the original uses that the build doesn't: 52px; at 1440 px: top heading 44 px, the original's 52 px; body text 12 px, the original's 16 px; the nav: padding 14 24 14 0 vs the original's 14 32 14 32; the \"We're here to help\" section: padding 96 24 96 24 vs the original's 96 24 40 24; at 768 px: top heading 44 px, the original's 32 px; body text 12 px, the original's 16 px; the \"We're here to help\" main: 2 per row vs 1; the \"Get in touch\" section: 2 per row vs 1; the \"Frequently asked questions\" section: padding 96 24 96 24 vs the original's 64 16 64 16) | /crisis-help: 55% (1440 px: 61% alike (layout 62%, detail 61%; page height 1859 vs 2084 px); 768 px: 57% alike (layout 60%, detail 54%; page height 1395 vs 2052 px); 390 px: 48% alike (layout 49%, detail 47%; page height 1682 vs 3056 px); text 70% alike; missing words: 08, 10am, 10pm, 18, 19, 20, 22, 31, 4424640050, 4842448830, 4842540530, 56; structure 97% alike; colours the original uses that the build doesn't: #fffefe39 (background), #fefffe66 (background), #fefeffb2 (text); text sizes the original uses that the build doesn't: 48px; spacing the original uses that the build doesn't: 4px; at 1440 px: top heading 30 px, the original's 48 px; body text 14 px, the original's 18 px; the nav: padding 14 24 14 0 vs the original's 14 32 14 32; the \"Crisis Helplines\" main: padding 0 0 0 0 vs the original's 64 32 64 32; at 768 px: the \"Crisis Helplines\" main: padding 0 0 0 0 vs the original's 96 16 40 16, 2 per row vs 1, content column 1024 px vs 512 px; at 390 px: the \"Crisis Helplines\" main: padding 0 0 0 0 vs the original's 96 16 32 16, content column 1024 px vs 512 px) | opened menus and pop-ups at 1440 px: the \"Our Services\" menu 74% alike, the \"Show Personalized Support\" tab doesn't open in the build, the \"Show Evidence-Based\" tab 59% alike, the \"Show Safe & Confidential\" tab 59% alike | opened menus and pop-ups at 390 px: the \"Show Compassionate Care\" tab doesn't open in the build, the \"Show Personalized Support\" tab 62% alike, the \"Show Safe & Confidential\" tab 58% alike | 2 of 36 claims don't hold yet: the \"Show Personalized Support\" tab opens in the build at 1440 px (no such control opens); the \"Show Compassionate Care\" tab opens in the build at 390 px (no such control opens)",
+      "artifacts": [
+        "checks/round-2/screenshot-1440.png",
+        "checks/round-2/screenshot-768.png",
+        "checks/round-2/screenshot-390.png",
+        "checks/round-2/routes/how-it-works/screenshot-1440.png",
+        "checks/round-2/routes/how-it-works/screenshot-768.png",
+        "checks/round-2/routes/how-it-works/screenshot-390.png",
+        "checks/round-2/routes/our-psychologist/screenshot-1440.png",
+        "checks/round-2/routes/our-psychologist/screenshot-768.png",
+        "checks/round-2/routes/our-psychologist/screenshot-390.png",
+        "checks/round-2/routes/contact/screenshot-1440.png",
+        "checks/round-2/routes/contact/screenshot-768.png",
+        "checks/round-2/routes/contact/screenshot-390.png",
+        "checks/round-2/routes/crisis-help/screenshot-1440.png",
+        "checks/round-2/routes/crisis-help/screenshot-768.png",
+        "checks/round-2/routes/crisis-help/screenshot-390.png"
+      ],
+      "at_ms": 1797247754043,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 54.42365640235153
+        },
+        {
+          "name": "/how-it-works",
+          "dir": "routes/how-it-works",
+          "similarity": 65.7014780081016
+        },
+        {
+          "name": "/our-psychologist",
+          "dir": "routes/our-psychologist",
+          "similarity": 57.27224434038745
+        },
+        {
+          "name": "/contact",
+          "dir": "routes/contact",
+          "similarity": 76.90679100329247
+        },
+        {
+          "name": "/crisis-help",
+          "dir": "routes/crisis-help",
+          "similarity": 55.43726742319678
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "The start page logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "The start page loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "The start page has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/contact logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/contact loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/contact has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "the \"Our Services\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Personalized Support\" tab opens in the build at 1440 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Show Evidence-Based\" tab opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Safe & Confidential\" tab opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Compassionate Care\" tab opens in the build at 390 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Show Personalized Support\" tab opens in the build at 390 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Safe & Confidential\" tab opens in the build at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 61.930356448993095,
+      "note": "start page: 55% (1440 px: 68% alike (layout 80%, detail 56%; page height 9328 vs 7821 px); 768 px: 46% alike (layout 69%, detail 23%; page height 9868 vs 8079 px); 390 px: 51% alike (layout 71%, detail 31%; page height 11871 vs 9883 px); text 83% alike; missing headings: \"We'rereimagininghowpeopleaccessmentalhealthcare\"; missing words: 42, 485, habits, price, reason, rereimagininghowpeopleaccessmentalhealthcare, starting, upward, years; structure 95% alike; missing parts: 2 lists; at 1440 px: top heading 56 px, the original's 16 px; the \"You matter. Your wellbeing matters.\" section: 1 per row vs 2; at 768 px: top heading 44 px, the original's 16 px; subheadings 36 px, the original's 31 px; the \"Start where you are.\" section: 1 per row vs 2; the \"Food & Nutrition\" article: 2 per row vs 1; the \"We'rereimagininghowpeopleaccessmentalhealthcare\" section: padding 80 24 96 24 vs the original's 56 16 64 16; the \"Book your first session in 3 steps\" section: padding 80 24 80 24 vs the original's 80 16 80 16; at 390 px: top heading 30 px, the original's 16 px; the \"A little closer to a healthier you.\" section: 1 per row vs 2; the \"Food & Nutrition\" article: 2 per row vs 1; the \"We'rereimagininghowpeopleaccessmentalhealthcare\" section: 1 per row vs 3; the \"Book your first session in 3 steps\" section: padding 64 16 64 16 vs the original's 56 16 56 16, 1 per row vs 3) | /how-it-works: 65% (1440 px: 80% alike (layout 88%, detail 71%; page height 2982 vs 3367 px); 768 px: 62% alike (layout 76%, detail 49%; page height 2766 vs 3822 px); 390 px: 52% alike (layout 69%, detail 35%; page height 2803 vs 4603 px); text 66% alike; missing words: an, be, 11, 30, 31, about, applicable, asked, booked, browser, comfortable, confirmation; structure 88% alike; missing parts: 2 lists; colours the original uses that the build doesn't: #fffefe92 (background); text sizes the original uses that the build doesn't: 16px, 60px; at 1440 px: body text 12 px, the original's 18 px; at 768 px: top heading 56 px, the original's 38 px; body text 12 px, the original's 18 px; the \"What happens after you book\" section: padding 80 24 80 24 vs the original's 48 16 48 16; the \"What to expect in your first session\" section: padding 80 24 80 24 vs the original's 48 16 48 16; the section: padding 80 24 80 24 vs the original's 48 16 48 16; at 390 px: subheadings 24 px, the original's 18 px; the \"What happens after you book\" section: padding 80 24 80 24 vs the original's 32 16 32 16; the \"What to expect in your first session\" section: padding 80 24 80 24 vs the original's 32 16 32 16; the section: padding 80 24 80 24 vs the original's 32 16 32 16) | /our-psychologist: 57% (1440 px: 67% alike (layout 79%, detail 56%; page height 3205 vs 2358 px); 768 px: 54% alike (layout 73%, detail 36%; page height 4331 vs 2793 px); 390 px: 51% alike (layout 70%, detail 31%; page height 6571 vs 4269 px); text 92% alike; missing words: 31, 26, adaptive, based, booking, choose, client, each, evidence, first, general, needs; structure 99% alike; missing parts: a section; colours the original uses that the build doesn't: #fffefe93 (background); text sizes the original uses that the build doesn't: 16px; spacing the original uses that the build doesn't: 4px; at 390 px: body text 18 px, the original's 14 px; the \"Safiyath T S\" section: padding 32 16 56 16 vs the original's 32 16 32 16) | /contact: 77% (1440 px: 85% alike (layout 93%, detail 77%; page height 2404 vs 2102 px); 768 px: 76% alike (layout 86%, detail 65%; page height 2533 vs 1962 px); 390 px: 71% alike (layout 86%, detail 55%; page height 2699 vs 2707 px); text 67% alike; missing words: what, platform, cancel, 31, 42, after, confidential, few, full, happens, hours, last; structure 78% alike; missing parts: 8 buttons; colours the original uses that the build doesn't: #fffefe92 (background); text sizes the original uses that the build doesn't: 52px; at 1440 px: top heading 44 px, the original's 52 px; body text 12 px, the original's 16 px; the \"We're here to help\" section: padding 96 24 96 24 vs the original's 96 24 40 24; at 768 px: top heading 44 px, the original's 32 px; body text 12 px, the original's 16 px; the \"We're here to help\" main: 2 per row vs 1; the \"Get in touch\" section: 2 per row vs 1; the \"Frequently asked questions\" section: padding 96 24 96 24 vs the original's 64 16 64 16) | /crisis-help: 55% (1440 px: 61% alike (layout 61%, detail 61%; page height 1859 vs 2106 px); 768 px: 57% alike (layout 60%, detail 54%; page height 1395 vs 2052 px); 390 px: 48% alike (layout 49%, detail 47%; page height 1682 vs 3056 px); text 70% alike; missing words: 08, 10am, 10pm, 18, 19, 20, 22, 31, 4424640050, 4842448830, 4842540530, 56; structure 97% alike; colours the original uses that the build doesn't: #fffefe39 (background), #fefffe66 (background), #fefeffb2 (text); spacing the original uses that the build doesn't: 4px; at 1440 px: body text 14 px, the original's 18 px; the \"Crisis Helplines\" main: padding 0 0 0 0 vs the original's 64 32 64 32; at 768 px: the \"Crisis Helplines\" main: padding 0 0 0 0 vs the original's 96 16 40 16, 2 per row vs 1, content column 1024 px vs 512 px; at 390 px: the \"Crisis Helplines\" main: padding 0 0 0 0 vs the original's 96 16 32 16, content column 1024 px vs 512 px) | opened menus and pop-ups at 1440 px: the \"Our Services\" menu 75% alike, the \"Show Personalized Support\" tab doesn't open in the build, the \"Show Evidence-Based\" tab 59% alike, the \"Show Safe & Confidential\" tab 59% alike | opened menus and pop-ups at 390 px: the \"Show Compassionate Care\" tab doesn't open in the build, the \"Show Personalized Support\" tab 62% alike, the \"Show Safe & Confidential\" tab 58% alike | 2 of 36 claims don't hold yet: the \"Show Personalized Support\" tab opens in the build at 1440 px (no such control opens); the \"Show Compassionate Care\" tab opens in the build at 390 px (no such control opens)",
+      "artifacts": [
+        "checks/round-3/screenshot-1440.png",
+        "checks/round-3/screenshot-768.png",
+        "checks/round-3/screenshot-390.png",
+        "checks/round-3/routes/how-it-works/screenshot-1440.png",
+        "checks/round-3/routes/how-it-works/screenshot-768.png",
+        "checks/round-3/routes/how-it-works/screenshot-390.png",
+        "checks/round-3/routes/our-psychologist/screenshot-1440.png",
+        "checks/round-3/routes/our-psychologist/screenshot-768.png",
+        "checks/round-3/routes/our-psychologist/screenshot-390.png",
+        "checks/round-3/routes/contact/screenshot-1440.png",
+        "checks/round-3/routes/contact/screenshot-768.png",
+        "checks/round-3/routes/contact/screenshot-390.png",
+        "checks/round-3/routes/crisis-help/screenshot-1440.png",
+        "checks/round-3/routes/crisis-help/screenshot-768.png",
+        "checks/round-3/routes/crisis-help/screenshot-390.png"
+      ],
+      "at_ms": 1797248367887,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 55.21579158445208
+        },
+        {
+          "name": "/how-it-works",
+          "dir": "routes/how-it-works",
+          "similarity": 64.60034467033034
+        },
+        {
+          "name": "/our-psychologist",
+          "dir": "routes/our-psychologist",
+          "similarity": 57.41136726333831
+        },
+        {
+          "name": "/contact",
+          "dir": "routes/contact",
+          "similarity": 77.06411841035562
+        },
+        {
+          "name": "/crisis-help",
+          "dir": "routes/crisis-help",
+          "similarity": 55.36016031648908
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "The start page logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "The start page loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "The start page has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/contact logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/contact loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/contact has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "the \"Our Services\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Personalized Support\" tab opens in the build at 1440 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Show Evidence-Based\" tab opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Safe & Confidential\" tab opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Compassionate Care\" tab opens in the build at 390 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Show Personalized Support\" tab opens in the build at 390 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Safe & Confidential\" tab opens in the build at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 68.13064038946362,
+      "note": "start page: 67% (1440 px: 77% alike (layout 87%, detail 66%; page height 9328 vs 9113 px); 768 px: 54% alike (layout 74%, detail 34%; page height 9868 vs 9747 px); 390 px: 69% alike (layout 76%, detail 61%; page height 11871 vs 12000 px); text 99% alike; missing words: 30, 42; structure 97% alike; missing parts: a list; at 768 px: the \"Food & Nutrition\" article: 2 per row vs 1; at 390 px: the \"Food & Nutrition\" article: 2 per row vs 1) | /how-it-works: 75% (1440 px: 87% alike (layout 93%, detail 80%; page height 2982 vs 2968 px); 768 px: 72% alike (layout 85%, detail 59%; page height 2766 vs 2552 px); 390 px: 66% alike (layout 85%, detail 47%; page height 2803 vs 2501 px); text 99% alike; missing words: 11, 31; structure 100% alike; colours the original uses that the build doesn't: #fefffe80 (background); text sizes the original uses that the build doesn't: 16px, 60px) | /our-psychologist: 63% (1440 px: 72% alike (layout 83%, detail 60%; page height 3205 vs 3189 px); 768 px: 63% alike (layout 79%, detail 47%; page height 4331 vs 4284 px); 390 px: 56% alike (layout 77%, detail 35%; page height 6571 vs 6517 px); text 97% alike; missing words: 31, 26; structure 100% alike) | /contact: 75% (1440 px: 84% alike (layout 91%, detail 76%; page height 2404 vs 2445 px); 768 px: 75% alike (layout 86%, detail 63%; page height 2533 vs 2625 px); 390 px: 66% alike (layout 82%, detail 49%; page height 2699 vs 2869 px); text 99% alike; missing words: 31, 42; structure 98% alike) | /crisis-help: 61% (1440 px: 60% alike (layout 60%, detail 60%; page height 1859 vs 1822 px); 768 px: 64% alike (layout 71%, detail 58%; page height 1395 vs 1607 px); 390 px: 59% alike (layout 69%, detail 49%; page height 1682 vs 1979 px); text 99% alike; missing words: 31, 56; structure 94% alike; colours the original uses that the build doesn't: #fffefecc (text), #fefeffb2 (text); spacing the original uses that the build doesn't: 4px; at 768 px: the \"Crisis Helplines\" main: 2 per row vs 1; at 390 px: the \"Crisis Helplines\" main: 2 per row vs 1) | opened menus and pop-ups at 1440 px: the \"Our Services\" menu 89% alike, the \"Show Personalized Support\" tab doesn't open in the build, the \"Show Evidence-Based\" tab 61% alike, the \"Show Safe & Confidential\" tab 61% alike | opened menus and pop-ups at 390 px: the \"Show Compassionate Care\" tab doesn't open in the build, the \"Show Personalized Support\" tab 63% alike, the \"Show Safe & Confidential\" tab 58% alike | 2 of 36 claims don't hold yet: the \"Show Personalized Support\" tab opens in the build at 1440 px (no such control opens); the \"Show Compassionate Care\" tab opens in the build at 390 px (no such control opens)",
+      "artifacts": [
+        "checks/round-0/screenshot-1440.png",
+        "checks/round-0/screenshot-768.png",
+        "checks/round-0/screenshot-390.png",
+        "checks/round-0/routes/how-it-works/screenshot-1440.png",
+        "checks/round-0/routes/how-it-works/screenshot-768.png",
+        "checks/round-0/routes/how-it-works/screenshot-390.png",
+        "checks/round-0/routes/our-psychologist/screenshot-1440.png",
+        "checks/round-0/routes/our-psychologist/screenshot-768.png",
+        "checks/round-0/routes/our-psychologist/screenshot-390.png",
+        "checks/round-0/routes/contact/screenshot-1440.png",
+        "checks/round-0/routes/contact/screenshot-768.png",
+        "checks/round-0/routes/contact/screenshot-390.png",
+        "checks/round-0/routes/crisis-help/screenshot-1440.png",
+        "checks/round-0/routes/crisis-help/screenshot-768.png",
+        "checks/round-0/routes/crisis-help/screenshot-390.png"
+      ],
+      "at_ms": 1797251465649,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 66.51380303675593
+        },
+        {
+          "name": "/how-it-works",
+          "dir": "routes/how-it-works",
+          "similarity": 74.91131157016649
+        },
+        {
+          "name": "/our-psychologist",
+          "dir": "routes/our-psychologist",
+          "similarity": 63.38242211877027
+        },
+        {
+          "name": "/contact",
+          "dir": "routes/contact",
+          "similarity": 74.62434276986801
+        },
+        {
+          "name": "/crisis-help",
+          "dir": "routes/crisis-help",
+          "similarity": 61.22132245175744
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "The start page logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "The start page loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "The start page has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/contact logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/contact loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/contact has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "the \"Our Services\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Personalized Support\" tab opens in the build at 1440 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Show Evidence-Based\" tab opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Safe & Confidential\" tab opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Compassionate Care\" tab opens in the build at 390 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Show Personalized Support\" tab opens in the build at 390 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Safe & Confidential\" tab opens in the build at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 68.18435226633193,
+      "note": "start page: 67% (1440 px: 77% alike (layout 87%, detail 66%; page height 9328 vs 9113 px); 768 px: 54% alike (layout 74%, detail 34%; page height 9868 vs 9747 px); 390 px: 69% alike (layout 76%, detail 61%; page height 11871 vs 12000 px); text 98% alike; missing words: 13, pm, 477, 52, 59; structure 97% alike; missing parts: a list; at 768 px: the \"Food & Nutrition\" article: 2 per row vs 1; at 390 px: the \"Food & Nutrition\" article: 2 per row vs 1) | /how-it-works: 75% (1440 px: 87% alike (layout 94%, detail 79%; page height 2982 vs 2968 px); 768 px: 72% alike (layout 86%, detail 59%; page height 2766 vs 2552 px); 390 px: 66% alike (layout 85%, detail 47%; page height 2803 vs 2501 px); text 99% alike; missing words: 14, 21, pm; structure 100% alike; colours the original uses that the build doesn't: #ffffff80 (background), #fefffe7f (background); text sizes the original uses that the build doesn't: 16px, 60px) | /our-psychologist: 64% (1440 px: 72% alike (layout 83%, detail 61%; page height 3205 vs 3189 px); 768 px: 63% alike (layout 79%, detail 46%; page height 4331 vs 4284 px); 390 px: 56% alike (layout 77%, detail 36%; page height 6571 vs 6517 px); text 97% alike; missing words: 14, pm, 36; structure 100% alike) | /contact: 75% (1440 px: 84% alike (layout 91%, detail 76%; page height 2404 vs 2445 px); 768 px: 75% alike (layout 86%, detail 63%; page height 2533 vs 2625 px); 390 px: 66% alike (layout 83%, detail 49%; page height 2699 vs 2869 px); text 98% alike; missing words: 14, 52, pm; structure 98% alike) | /crisis-help: 61% (1440 px: 60% alike (layout 60%, detail 60%; page height 1859 vs 1822 px); 768 px: 65% alike (layout 71%, detail 58%; page height 1395 vs 1607 px); 390 px: 58% alike (layout 69%, detail 48%; page height 1682 vs 1979 px); text 99% alike; missing words: 07, 15, pm; structure 94% alike; colours the original uses that the build doesn't: #fffefe4b (background), #fefeffcc (text), #fffefeb2 (text); spacing the original uses that the build doesn't: 4px; at 768 px: the \"Crisis Helplines\" main: 2 per row vs 1; at 390 px: the \"Crisis Helplines\" main: 2 per row vs 1) | opened menus and pop-ups at 1440 px: the \"Our Services\" menu 89% alike, the \"Show Personalized Support\" tab doesn't open in the build, the \"Show Evidence-Based\" tab 61% alike, the \"Show Safe & Confidential\" tab 61% alike | opened menus and pop-ups at 390 px: the \"Show Compassionate Care\" tab doesn't open in the build, the \"Show Personalized Support\" tab 63% alike, the \"Show Safe & Confidential\" tab 58% alike | 2 of 36 claims don't hold yet: the \"Show Personalized Support\" tab opens in the build at 1440 px (no such control opens); the \"Show Compassionate Care\" tab opens in the build at 390 px (no such control opens)",
+      "artifacts": [
+        "checks/round-5/screenshot-1440.png",
+        "checks/round-5/screenshot-768.png",
+        "checks/round-5/screenshot-390.png",
+        "checks/round-5/routes/how-it-works/screenshot-1440.png",
+        "checks/round-5/routes/how-it-works/screenshot-768.png",
+        "checks/round-5/routes/how-it-works/screenshot-390.png",
+        "checks/round-5/routes/our-psychologist/screenshot-1440.png",
+        "checks/round-5/routes/our-psychologist/screenshot-768.png",
+        "checks/round-5/routes/our-psychologist/screenshot-390.png",
+        "checks/round-5/routes/contact/screenshot-1440.png",
+        "checks/round-5/routes/contact/screenshot-768.png",
+        "checks/round-5/routes/contact/screenshot-390.png",
+        "checks/round-5/routes/crisis-help/screenshot-1440.png",
+        "checks/round-5/routes/crisis-help/screenshot-768.png",
+        "checks/round-5/routes/crisis-help/screenshot-390.png"
+      ],
+      "at_ms": 1797308357663,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 66.53241757690672
+        },
+        {
+          "name": "/how-it-works",
+          "dir": "routes/how-it-works",
+          "similarity": 74.99802432230506
+        },
+        {
+          "name": "/our-psychologist",
+          "dir": "routes/our-psychologist",
+          "similarity": 63.552610973559375
+        },
+        {
+          "name": "/contact",
+          "dir": "routes/contact",
+          "similarity": 74.75535509909642
+        },
+        {
+          "name": "/crisis-help",
+          "dir": "routes/crisis-help",
+          "similarity": 61.083353359792035
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "The start page logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "The start page loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "The start page has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/contact logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/contact loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/contact has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "the \"Our Services\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Personalized Support\" tab opens in the build at 1440 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Show Evidence-Based\" tab opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Safe & Confidential\" tab opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Compassionate Care\" tab opens in the build at 390 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Show Personalized Support\" tab opens in the build at 390 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Safe & Confidential\" tab opens in the build at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 68.20926527694249,
+      "note": "start page: 67% (1440 px: 77% alike (layout 88%, detail 66%; page height 9328 vs 9113 px); 768 px: 54% alike (layout 74%, detail 34%; page height 9868 vs 9747 px); 390 px: 69% alike (layout 76%, detail 61%; page height 11871 vs 12000 px); text 98% alike; missing words: 13, pm, 477, 52, 59; structure 97% alike; missing parts: a list; at 768 px: the \"Food & Nutrition\" article: 2 per row vs 1; at 390 px: the \"Food & Nutrition\" article: 2 per row vs 1) | /how-it-works: 75% (1440 px: 87% alike (layout 93%, detail 80%; page height 2982 vs 2968 px); 768 px: 72% alike (layout 86%, detail 59%; page height 2766 vs 2552 px); 390 px: 66% alike (layout 85%, detail 48%; page height 2803 vs 2501 px); text 99% alike; missing words: 14, 21, pm; structure 100% alike; colours the original uses that the build doesn't: #ffffff80 (background), #fefffe7f (background); text sizes the original uses that the build doesn't: 16px, 60px) | /our-psychologist: 63% (1440 px: 71% alike (layout 83%, detail 59%; page height 3205 vs 3189 px); 768 px: 63% alike (layout 79%, detail 46%; page height 4331 vs 4284 px); 390 px: 56% alike (layout 77%, detail 36%; page height 6571 vs 6517 px); text 97% alike; missing words: 14, pm, 36; structure 100% alike) | /contact: 75% (1440 px: 84% alike (layout 91%, detail 76%; page height 2404 vs 2445 px); 768 px: 75% alike (layout 86%, detail 63%; page height 2533 vs 2625 px); 390 px: 66% alike (layout 82%, detail 50%; page height 2699 vs 2869 px); text 98% alike; missing words: 14, 52, pm; structure 98% alike) | /crisis-help: 61% (1440 px: 60% alike (layout 60%, detail 60%; page height 1859 vs 1822 px); 768 px: 64% alike (layout 71%, detail 58%; page height 1395 vs 1607 px); 390 px: 59% alike (layout 69%, detail 49%; page height 1682 vs 1979 px); text 98% alike; missing words: 07, 15, pm; structure 94% alike; colours the original uses that the build doesn't: #fffefe4b (background), #fefeffcc (text), #fffefeb2 (text); spacing the original uses that the build doesn't: 4px; at 768 px: the \"Crisis Helplines\" main: 2 per row vs 1; at 390 px: the \"Crisis Helplines\" main: 2 per row vs 1) | opened menus and pop-ups at 1440 px: the \"Our Services\" menu 89% alike, the \"Show Personalized Support\" tab doesn't open in the build, the \"Show Evidence-Based\" tab 61% alike, the \"Show Safe & Confidential\" tab 61% alike | opened menus and pop-ups at 390 px: the \"Show Compassionate Care\" tab doesn't open in the build, the \"Show Personalized Support\" tab 63% alike, the \"Show Safe & Confidential\" tab 58% alike | 2 of 36 claims don't hold yet: the \"Show Personalized Support\" tab opens in the build at 1440 px (no such control opens); the \"Show Compassionate Care\" tab opens in the build at 390 px (no such control opens)",
+      "artifacts": [
+        "checks/round-6/screenshot-1440.png",
+        "checks/round-6/screenshot-768.png",
+        "checks/round-6/screenshot-390.png",
+        "checks/round-6/routes/how-it-works/screenshot-1440.png",
+        "checks/round-6/routes/how-it-works/screenshot-768.png",
+        "checks/round-6/routes/how-it-works/screenshot-390.png",
+        "checks/round-6/routes/our-psychologist/screenshot-1440.png",
+        "checks/round-6/routes/our-psychologist/screenshot-768.png",
+        "checks/round-6/routes/our-psychologist/screenshot-390.png",
+        "checks/round-6/routes/contact/screenshot-1440.png",
+        "checks/round-6/routes/contact/screenshot-768.png",
+        "checks/round-6/routes/contact/screenshot-390.png",
+        "checks/round-6/routes/crisis-help/screenshot-1440.png",
+        "checks/round-6/routes/crisis-help/screenshot-768.png",
+        "checks/round-6/routes/crisis-help/screenshot-390.png"
+      ],
+      "at_ms": 1797309247110,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 66.57889219630472
+        },
+        {
+          "name": "/how-it-works",
+          "dir": "routes/how-it-works",
+          "similarity": 75.01377428061664
+        },
+        {
+          "name": "/our-psychologist",
+          "dir": "routes/our-psychologist",
+          "similarity": 63.4362658189294
+        },
+        {
+          "name": "/contact",
+          "dir": "routes/contact",
+          "similarity": 74.792925125578
+        },
+        {
+          "name": "/crisis-help",
+          "dir": "routes/crisis-help",
+          "similarity": 61.2244689632837
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "The start page logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "The start page loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "The start page has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/contact logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/contact loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/contact has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "the \"Our Services\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Personalized Support\" tab opens in the build at 1440 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Show Evidence-Based\" tab opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Safe & Confidential\" tab opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Compassionate Care\" tab opens in the build at 390 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Show Personalized Support\" tab opens in the build at 390 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Safe & Confidential\" tab opens in the build at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 67.96811725509914,
+      "note": "start page: 67% (1440 px: 77% alike (layout 87%, detail 66%; page height 9328 vs 9113 px); 768 px: 54% alike (layout 74%, detail 34%; page height 9868 vs 9747 px); 390 px: 69% alike (layout 77%, detail 62%; page height 11871 vs 12000 px); text 98% alike; missing words: 13, pm, 52; structure 97% alike; missing parts: a list; at 768 px: the \"Food & Nutrition\" article: 2 per row vs 1; at 390 px: the \"Compassionate Care\" article: content column 320 px vs 448 px; the \"Personalized Support\" article: content column 320 px vs 448 px; the \"Evidence-Based\" article: content column 320 px vs 448 px; the \"Safe & Confidential\" article: content column 320 px vs 448 px) | /how-it-works: 75% (1440 px: 86% alike (layout 93%, detail 80%; page height 2982 vs 2968 px); 768 px: 72% alike (layout 85%, detail 59%; page height 2766 vs 2552 px); 390 px: 66% alike (layout 85%, detail 47%; page height 2803 vs 2501 px); text 99% alike; missing words: 14, 21, pm; structure 100% alike; text sizes the original uses that the build doesn't: 16px, 56px; at 1440 px: top heading 60 px, the original's 56 px) | /our-psychologist: 63% (1440 px: 71% alike (layout 83%, detail 59%; page height 3205 vs 3189 px); 768 px: 63% alike (layout 79%, detail 46%; page height 4331 vs 4284 px); 390 px: 56% alike (layout 77%, detail 36%; page height 6571 vs 6517 px); text 97% alike; missing words: 14, pm, 36; structure 100% alike) | /contact: 75% (1440 px: 84% alike (layout 91%, detail 76%; page height 2404 vs 2445 px); 768 px: 75% alike (layout 86%, detail 63%; page height 2533 vs 2625 px); 390 px: 66% alike (layout 83%, detail 49%; page height 2699 vs 2869 px); text 98% alike; missing words: 14, 52, pm; structure 98% alike) | /crisis-help: 60% (1440 px: 60% alike (layout 61%, detail 60%; page height 1859 vs 1894 px); 768 px: 65% alike (layout 70%, detail 60%; page height 1395 vs 1798 px); 390 px: 56% alike (layout 68%, detail 43%; page height 1682 vs 2075 px); text 98% alike; missing words: 07, 15, pm; structure 94% alike; colours the original uses that the build doesn't: #fefeffcc (text), #fffefeb2 (text); at 768 px: the \"Crisis Helplines\" main: 2 per row vs 1; at 390 px: the \"Crisis Helplines\" main: 2 per row vs 1, no content column (the original's is 512 px)) | opened menus and pop-ups at 1440 px: the \"Our Services\" menu 89% alike, the \"Show Personalized Support\" tab doesn't open in the build, the \"Show Evidence-Based\" tab 61% alike, the \"Show Safe & Confidential\" tab 61% alike | opened menus and pop-ups at 390 px: the \"Show Compassionate Care\" tab doesn't open in the build, the \"Show Personalized Support\" tab 62% alike, the \"Show Safe & Confidential\" tab 58% alike | 2 of 36 claims don't hold yet: the \"Show Personalized Support\" tab opens in the build at 1440 px (no such control opens); the \"Show Compassionate Care\" tab opens in the build at 390 px (no such control opens)",
+      "artifacts": [
+        "checks/round-7/screenshot-1440.png",
+        "checks/round-7/screenshot-768.png",
+        "checks/round-7/screenshot-390.png",
+        "checks/round-7/routes/how-it-works/screenshot-1440.png",
+        "checks/round-7/routes/how-it-works/screenshot-768.png",
+        "checks/round-7/routes/how-it-works/screenshot-390.png",
+        "checks/round-7/routes/our-psychologist/screenshot-1440.png",
+        "checks/round-7/routes/our-psychologist/screenshot-768.png",
+        "checks/round-7/routes/our-psychologist/screenshot-390.png",
+        "checks/round-7/routes/contact/screenshot-1440.png",
+        "checks/round-7/routes/contact/screenshot-768.png",
+        "checks/round-7/routes/contact/screenshot-390.png",
+        "checks/round-7/routes/crisis-help/screenshot-1440.png",
+        "checks/round-7/routes/crisis-help/screenshot-768.png",
+        "checks/round-7/routes/crisis-help/screenshot-390.png"
+      ],
+      "at_ms": 1797310169211,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 66.64272564724807
+        },
+        {
+          "name": "/how-it-works",
+          "dir": "routes/how-it-works",
+          "similarity": 74.80987425888146
+        },
+        {
+          "name": "/our-psychologist",
+          "dir": "routes/our-psychologist",
+          "similarity": 63.302607649340736
+        },
+        {
+          "name": "/contact",
+          "dir": "routes/contact",
+          "similarity": 74.77430182255937
+        },
+        {
+          "name": "/crisis-help",
+          "dir": "routes/crisis-help",
+          "similarity": 60.311076897466144
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "The start page logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "The start page loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "The start page has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/contact logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/contact loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/contact has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "the \"Our Services\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Personalized Support\" tab opens in the build at 1440 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Show Evidence-Based\" tab opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Safe & Confidential\" tab opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Compassionate Care\" tab opens in the build at 390 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Show Personalized Support\" tab opens in the build at 390 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Safe & Confidential\" tab opens in the build at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 67.77526609668912,
+      "note": "start page: 65% (1440 px: 75% alike (layout 86%, detail 64%; page height 9328 vs 9188 px); 768 px: 51% alike (layout 73%, detail 30%; page height 9868 vs 10392 px); 390 px: 69% alike (layout 77%, detail 61%; page height 11871 vs 12000 px); text 98% alike; missing words: 13, pm, 52; structure 97% alike; missing parts: a list; at 768 px: the \"Our mental health services\" section: 1 per row vs 2; at 390 px: the \"Compassionate Care\" article: content column 358 px vs 448 px; the \"Personalized Support\" article: content column 358 px vs 448 px; the \"Evidence-Based\" article: content column 358 px vs 448 px; the \"Safe & Confidential\" article: content column 358 px vs 448 px) | /how-it-works: 75% (1440 px: 86% alike (layout 94%, detail 79%; page height 2982 vs 2968 px); 768 px: 72% alike (layout 86%, detail 59%; page height 2766 vs 2552 px); 390 px: 66% alike (layout 85%, detail 47%; page height 2803 vs 2501 px); text 99% alike; missing words: 14, 21, pm; structure 100% alike; text sizes the original uses that the build doesn't: 60px) | /our-psychologist: 64% (1440 px: 71% alike (layout 83%, detail 60%; page height 3205 vs 3189 px); 768 px: 63% alike (layout 79%, detail 47%; page height 4331 vs 4284 px); 390 px: 56% alike (layout 77%, detail 36%; page height 6571 vs 6517 px); text 97% alike; missing words: 14, pm, 36; structure 100% alike) | /contact: 75% (1440 px: 84% alike (layout 91%, detail 76%; page height 2404 vs 2445 px); 768 px: 75% alike (layout 86%, detail 63%; page height 2533 vs 2625 px); 390 px: 66% alike (layout 82%, detail 49%; page height 2699 vs 2869 px); text 98% alike; missing words: 14, 52, pm; structure 98% alike) | /crisis-help: 61% (1440 px: 60% alike (layout 61%, detail 60%; page height 1859 vs 1894 px); 768 px: 66% alike (layout 70%, detail 61%; page height 1395 vs 2048 px); 390 px: 56% alike (layout 66%, detail 47%; page height 1682 vs 2229 px); text 99% alike; missing words: 07, pm; structure 94% alike; colours the original uses that the build doesn't: #fefeffcc (text), #fffefeb2 (text); at 390 px: the \"Crisis Helplines\" main: no content column (the original's is 512 px)) | opened menus and pop-ups at 1440 px: the \"Our Services\" menu 89% alike, the \"Show Personalized Support\" tab doesn't open in the build, the \"Show Evidence-Based\" tab 62% alike, the \"Show Safe & Confidential\" tab 62% alike | opened menus and pop-ups at 390 px: the \"Show Compassionate Care\" tab doesn't open in the build, the \"Show Personalized Support\" tab 62% alike, the \"Show Safe & Confidential\" tab 58% alike | 2 of 36 claims don't hold yet: the \"Show Personalized Support\" tab opens in the build at 1440 px (no such control opens); the \"Show Compassionate Care\" tab opens in the build at 390 px (no such control opens)",
+      "artifacts": [
+        "checks/round-8/screenshot-1440.png",
+        "checks/round-8/screenshot-768.png",
+        "checks/round-8/screenshot-390.png",
+        "checks/round-8/routes/how-it-works/screenshot-1440.png",
+        "checks/round-8/routes/how-it-works/screenshot-768.png",
+        "checks/round-8/routes/how-it-works/screenshot-390.png",
+        "checks/round-8/routes/our-psychologist/screenshot-1440.png",
+        "checks/round-8/routes/our-psychologist/screenshot-768.png",
+        "checks/round-8/routes/our-psychologist/screenshot-390.png",
+        "checks/round-8/routes/contact/screenshot-1440.png",
+        "checks/round-8/routes/contact/screenshot-768.png",
+        "checks/round-8/routes/contact/screenshot-390.png",
+        "checks/round-8/routes/crisis-help/screenshot-1440.png",
+        "checks/round-8/routes/crisis-help/screenshot-768.png",
+        "checks/round-8/routes/crisis-help/screenshot-390.png"
+      ],
+      "at_ms": 1797310660840,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 65.14630302438955
+        },
+        {
+          "name": "/how-it-works",
+          "dir": "routes/how-it-works",
+          "similarity": 74.79047313262316
+        },
+        {
+          "name": "/our-psychologist",
+          "dir": "routes/our-psychologist",
+          "similarity": 63.52181475462718
+        },
+        {
+          "name": "/contact",
+          "dir": "routes/contact",
+          "similarity": 74.64789917367072
+        },
+        {
+          "name": "/crisis-help",
+          "dir": "routes/crisis-help",
+          "similarity": 60.76984039813501
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "The start page logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "The start page loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "The start page has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/contact logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/contact loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/contact has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "the \"Our Services\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Personalized Support\" tab opens in the build at 1440 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Show Evidence-Based\" tab opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Safe & Confidential\" tab opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Compassionate Care\" tab opens in the build at 390 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Show Personalized Support\" tab opens in the build at 390 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Safe & Confidential\" tab opens in the build at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 67.3845010049591,
+      "note": "start page: 63% (1440 px: 73% alike (layout 81%, detail 64%; page height 9328 vs 9188 px); 768 px: 50% alike (layout 70%, detail 29%; page height 9868 vs 10392 px); 390 px: 67% alike (layout 74%, detail 61%; page height 11871 vs 12000 px); text 98% alike; missing words: 13, pm, 52; structure 97% alike; missing parts: a list; at 768 px: the \"Our mental health services\" section: 1 per row vs 2; at 390 px: the \"Food & Nutrition\" article: 2 per row vs 1) | /how-it-works: 75% (1440 px: 86% alike (layout 93%, detail 79%; page height 2982 vs 2968 px); 768 px: 72% alike (layout 86%, detail 58%; page height 2766 vs 2552 px); 390 px: 66% alike (layout 85%, detail 48%; page height 2803 vs 2501 px); text 99% alike; missing words: 14, 21, pm; structure 100% alike; text sizes the original uses that the build doesn't: 56px; at 1440 px: top heading 60 px, the original's 56 px) | /our-psychologist: 64% (1440 px: 72% alike (layout 83%, detail 60%; page height 3205 vs 3189 px); 768 px: 63% alike (layout 79%, detail 47%; page height 4331 vs 4284 px); 390 px: 56% alike (layout 77%, detail 36%; page height 6571 vs 6517 px); text 97% alike; missing words: pm, 36; structure 100% alike) | /contact: 75% (1440 px: 84% alike (layout 91%, detail 76%; page height 2404 vs 2445 px); 768 px: 75% alike (layout 86%, detail 63%; page height 2533 vs 2625 px); 390 px: 66% alike (layout 82%, detail 49%; page height 2699 vs 2869 px); text 98% alike; missing words: 14, 52, pm; structure 98% alike) | /crisis-help: 61% (1440 px: 60% alike (layout 61%, detail 60%; page height 1859 vs 1894 px); 768 px: 66% alike (layout 70%, detail 61%; page height 1395 vs 2048 px); 390 px: 56% alike (layout 66%, detail 46%; page height 1682 vs 2229 px); text 98% alike; missing words: 07, 15, pm; structure 94% alike; colours the original uses that the build doesn't: #fffefeb2 (text)) | opened menus and pop-ups at 1440 px: the \"Our Services\" menu 78% alike, the \"Show Personalized Support\" tab 61% alike, the \"Show Evidence-Based\" tab doesn't open in the build, the \"Show Safe & Confidential\" tab 62% alike | opened menus and pop-ups at 390 px: the \"Show Compassionate Care\" tab 63% alike, the \"Show Personalized Support\" tab doesn't open in the build, the \"Show Safe & Confidential\" tab 58% alike | 2 of 36 claims don't hold yet: the \"Show Evidence-Based\" tab opens in the build at 1440 px (no such control opens); the \"Show Personalized Support\" tab opens in the build at 390 px (no such control opens)",
+      "artifacts": [
+        "checks/round-9/screenshot-1440.png",
+        "checks/round-9/screenshot-768.png",
+        "checks/round-9/screenshot-390.png",
+        "checks/round-9/routes/how-it-works/screenshot-1440.png",
+        "checks/round-9/routes/how-it-works/screenshot-768.png",
+        "checks/round-9/routes/how-it-works/screenshot-390.png",
+        "checks/round-9/routes/our-psychologist/screenshot-1440.png",
+        "checks/round-9/routes/our-psychologist/screenshot-768.png",
+        "checks/round-9/routes/our-psychologist/screenshot-390.png",
+        "checks/round-9/routes/contact/screenshot-1440.png",
+        "checks/round-9/routes/contact/screenshot-768.png",
+        "checks/round-9/routes/contact/screenshot-390.png",
+        "checks/round-9/routes/crisis-help/screenshot-1440.png",
+        "checks/round-9/routes/crisis-help/screenshot-768.png",
+        "checks/round-9/routes/crisis-help/screenshot-390.png"
+      ],
+      "at_ms": 1797311333455,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 63.2271945007872
+        },
+        {
+          "name": "/how-it-works",
+          "dir": "routes/how-it-works",
+          "similarity": 74.82345527038945
+        },
+        {
+          "name": "/our-psychologist",
+          "dir": "routes/our-psychologist",
+          "similarity": 63.59857644237792
+        },
+        {
+          "name": "/contact",
+          "dir": "routes/contact",
+          "similarity": 74.6850783609674
+        },
+        {
+          "name": "/crisis-help",
+          "dir": "routes/crisis-help",
+          "similarity": 60.588200450273554
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "The start page logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "The start page loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "The start page has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/contact logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/contact loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/contact has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "the \"Our Services\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Personalized Support\" tab opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Evidence-Based\" tab opens in the build at 1440 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Show Safe & Confidential\" tab opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Compassionate Care\" tab opens in the build at 390 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Personalized Support\" tab opens in the build at 390 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Show Safe & Confidential\" tab opens in the build at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 10,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 68.51130134470935,
+      "note": "start page: 69% (1440 px: 75% alike (layout 86%, detail 63%; page height 9328 vs 9188 px); 768 px: 62% alike (layout 79%, detail 45%; page height 9868 vs 9822 px); 390 px: 69% alike (layout 77%, detail 61%; page height 11871 vs 12000 px); text 98% alike; missing words: 13, pm, 52; structure 97% alike; missing parts: a list; at 768 px: the \"Food & Nutrition\" article: 2 per row vs 1; at 390 px: the \"Compassionate Care\" article: content column 358 px vs 448 px; the \"Personalized Support\" article: content column 358 px vs 448 px; the \"Evidence-Based\" article: content column 358 px vs 448 px; the \"Safe & Confidential\" article: content column 358 px vs 448 px) | /how-it-works: 75% (1440 px: 87% alike (layout 94%, detail 80%; page height 2982 vs 2968 px); 768 px: 72% alike (layout 86%, detail 59%; page height 2766 vs 2552 px); 390 px: 66% alike (layout 85%, detail 48%; page height 2803 vs 2501 px); text 99% alike; missing words: 14, 21, pm; structure 100% alike; text sizes the original uses that the build doesn't: 60px) | /our-psychologist: 64% (1440 px: 71% alike (layout 83%, detail 60%; page height 3205 vs 3189 px); 768 px: 63% alike (layout 80%, detail 47%; page height 4331 vs 4284 px); 390 px: 56% alike (layout 77%, detail 36%; page height 6571 vs 6517 px); text 97% alike; missing words: 14, pm; structure 100% alike) | /contact: 75% (1440 px: 83% alike (layout 91%, detail 76%; page height 2404 vs 2445 px); 768 px: 75% alike (layout 86%, detail 63%; page height 2533 vs 2625 px); 390 px: 66% alike (layout 82%, detail 49%; page height 2699 vs 2869 px); text 98% alike; missing words: 14, 52, pm; structure 98% alike) | /crisis-help: 61% (1440 px: 60% alike (layout 61%, detail 60%; page height 1859 vs 1894 px); 768 px: 66% alike (layout 70%, detail 61%; page height 1395 vs 2048 px); 390 px: 56% alike (layout 66%, detail 47%; page height 1682 vs 2229 px); text 98% alike; missing words: 07, 15, pm; structure 94% alike; colours the original uses that the build doesn't: #fefeffcc (text), #fffefeb2 (text); at 390 px: the \"Crisis Helplines\" main: no content column (the original's is 512 px)) | opened menus and pop-ups at 1440 px: the \"Our Services\" menu 89% alike, the \"Show Personalized Support\" tab doesn't open in the build, the \"Show Evidence-Based\" tab 62% alike, the \"Show Safe & Confidential\" tab 62% alike | opened menus and pop-ups at 390 px: the \"Show Compassionate Care\" tab doesn't open in the build, the \"Show Personalized Support\" tab 62% alike, the \"Show Safe & Confidential\" tab 58% alike | 2 of 36 claims don't hold yet: the \"Show Personalized Support\" tab opens in the build at 1440 px (no such control opens); the \"Show Compassionate Care\" tab opens in the build at 390 px (no such control opens)",
+      "artifacts": [
+        "checks/round-10/screenshot-1440.png",
+        "checks/round-10/screenshot-768.png",
+        "checks/round-10/screenshot-390.png",
+        "checks/round-10/routes/how-it-works/screenshot-1440.png",
+        "checks/round-10/routes/how-it-works/screenshot-768.png",
+        "checks/round-10/routes/how-it-works/screenshot-390.png",
+        "checks/round-10/routes/our-psychologist/screenshot-1440.png",
+        "checks/round-10/routes/our-psychologist/screenshot-768.png",
+        "checks/round-10/routes/our-psychologist/screenshot-390.png",
+        "checks/round-10/routes/contact/screenshot-1440.png",
+        "checks/round-10/routes/contact/screenshot-768.png",
+        "checks/round-10/routes/contact/screenshot-390.png",
+        "checks/round-10/routes/crisis-help/screenshot-1440.png",
+        "checks/round-10/routes/crisis-help/screenshot-768.png",
+        "checks/round-10/routes/crisis-help/screenshot-390.png"
+      ],
+      "at_ms": 1797311895360,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 68.63239452711355
+        },
+        {
+          "name": "/how-it-works",
+          "dir": "routes/how-it-works",
+          "similarity": 74.97738273674143
+        },
+        {
+          "name": "/our-psychologist",
+          "dir": "routes/our-psychologist",
+          "similarity": 63.563850046498715
+        },
+        {
+          "name": "/contact",
+          "dir": "routes/contact",
+          "similarity": 74.66919899445394
+        },
+        {
+          "name": "/crisis-help",
+          "dir": "routes/crisis-help",
+          "similarity": 60.71368041873911
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "The start page logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "The start page loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "The start page has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/contact logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/contact loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/contact has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "the \"Our Services\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Personalized Support\" tab opens in the build at 1440 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Show Evidence-Based\" tab opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Safe & Confidential\" tab opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Compassionate Care\" tab opens in the build at 390 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Show Personalized Support\" tab opens in the build at 390 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Safe & Confidential\" tab opens in the build at 390 px",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "round": 11,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 68.72049678456499,
+      "note": "start page: 69% (1440 px: 75% alike (layout 86%, detail 64%; page height 9328 vs 9188 px); 768 px: 63% alike (layout 79%, detail 48%; page height 9868 vs 9903 px); 390 px: 69% alike (layout 77%, detail 62%; page height 11871 vs 12000 px); text 98% alike; missing words: 13, pm, 52; structure 97% alike; missing parts: a list; at 768 px: the \"Therapy\" article: 2 per row vs 1; the \"Food & Nutrition\" article: 2 per row vs 1; at 390 px: the \"Compassionate Care\" article: content column 358 px vs 448 px; the \"Personalized Support\" article: content column 358 px vs 448 px; the \"Evidence-Based\" article: content column 358 px vs 448 px; the \"Safe & Confidential\" article: content column 358 px vs 448 px) | /how-it-works: 75% (1440 px: 86% alike (layout 93%, detail 79%; page height 2982 vs 2968 px); 768 px: 72% alike (layout 86%, detail 59%; page height 2766 vs 2552 px); 390 px: 66% alike (layout 85%, detail 48%; page height 2803 vs 2501 px); text 99% alike; missing words: 14, 21, pm; structure 100% alike; text sizes the original uses that the build doesn't: 56px; at 1440 px: top heading 60 px, the original's 56 px) | /our-psychologist: 64% (1440 px: 71% alike (layout 83%, detail 60%; page height 3205 vs 3189 px); 768 px: 63% alike (layout 80%, detail 47%; page height 4331 vs 4284 px); 390 px: 56% alike (layout 77%, detail 35%; page height 6571 vs 6517 px); text 97% alike; missing words: 14, pm, 36; structure 100% alike) | /contact: 75% (1440 px: 84% alike (layout 91%, detail 76%; page height 2404 vs 2445 px); 768 px: 75% alike (layout 86%, detail 63%; page height 2533 vs 2625 px); 390 px: 66% alike (layout 82%, detail 49%; page height 2699 vs 2869 px); text 98% alike; missing words: 14, 52, pm; structure 98% alike) | /crisis-help: 61% (1440 px: 60% alike (layout 61%, detail 60%; page height 1859 vs 1894 px); 768 px: 66% alike (layout 70%, detail 61%; page height 1395 vs 2048 px); 390 px: 58% alike (layout 69%, detail 47%; page height 1682 vs 2188 px); text 98% alike; missing words: 07, 15, pm; structure 94% alike; colours the original uses that the build doesn't: #fefeffcc (text), #fffefeb2 (text); at 390 px: the page scrolls sideways (528 px wide)) | opened menus and pop-ups at 1440 px: the \"Our Services\" menu 89% alike, the \"Show Personalized Support\" tab doesn't open in the build, the \"Show Evidence-Based\" tab 62% alike, the \"Show Safe & Confidential\" tab 62% alike | opened menus and pop-ups at 390 px: the \"Show Compassionate Care\" tab doesn't open in the build, the \"Show Personalized Support\" tab 62% alike, the \"Show Safe & Confidential\" tab 58% alike | 3 of 36 claims don't hold yet: /crisis-help doesn't scroll sideways at 390 px (it's 528 px wide); the \"Show Personalized Support\" tab opens in the build at 1440 px (no such control opens); the \"Show Compassionate Care\" tab opens in the build at 390 px (no such control opens)",
+      "artifacts": [
+        "checks/round-11/screenshot-1440.png",
+        "checks/round-11/screenshot-768.png",
+        "checks/round-11/screenshot-390.png",
+        "checks/round-11/routes/how-it-works/screenshot-1440.png",
+        "checks/round-11/routes/how-it-works/screenshot-768.png",
+        "checks/round-11/routes/how-it-works/screenshot-390.png",
+        "checks/round-11/routes/our-psychologist/screenshot-1440.png",
+        "checks/round-11/routes/our-psychologist/screenshot-768.png",
+        "checks/round-11/routes/our-psychologist/screenshot-390.png",
+        "checks/round-11/routes/contact/screenshot-1440.png",
+        "checks/round-11/routes/contact/screenshot-768.png",
+        "checks/round-11/routes/contact/screenshot-390.png",
+        "checks/round-11/routes/crisis-help/screenshot-1440.png",
+        "checks/round-11/routes/crisis-help/screenshot-768.png",
+        "checks/round-11/routes/crisis-help/screenshot-390.png"
+      ],
+      "at_ms": 1797312427511,
+      "pages": [
+        {
+          "name": "start page",
+          "dir": "",
+          "similarity": 69.22807959903324
+        },
+        {
+          "name": "/how-it-works",
+          "dir": "routes/how-it-works",
+          "similarity": 74.85403329439185
+        },
+        {
+          "name": "/our-psychologist",
+          "dir": "routes/our-psychologist",
+          "similarity": 63.5176124724639
+        },
+        {
+          "name": "/contact",
+          "dir": "routes/contact",
+          "similarity": 74.77097706461223
+        },
+        {
+          "name": "/crisis-help",
+          "dir": "routes/crisis-help",
+          "similarity": 61.23178149232377
+        }
+      ],
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "The start page logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "The start page loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "The start page has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/how-it-works has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/our-psychologist has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/contact doesn't scroll sideways at 390 px",
+          "passed": true
+        },
+        {
+          "title": "/contact logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/contact loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/contact has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help doesn't scroll sideways at 390 px",
+          "passed": false,
+          "detail": "it's 528 px wide"
+        },
+        {
+          "title": "/crisis-help logs no errors the original doesn't",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help loads every file it asks for",
+          "passed": true
+        },
+        {
+          "title": "/crisis-help has the original's landmarks",
+          "passed": true
+        },
+        {
+          "title": "the \"Our Services\" menu opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Personalized Support\" tab opens in the build at 1440 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Show Evidence-Based\" tab opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Safe & Confidential\" tab opens in the build at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Compassionate Care\" tab opens in the build at 390 px",
+          "passed": false,
+          "detail": "no such control opens"
+        },
+        {
+          "title": "the \"Show Personalized Support\" tab opens in the build at 390 px",
+          "passed": true
+        },
+        {
+          "title": "the \"Show Safe & Confidential\" tab opens in the build at 390 px",
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "agent_session": null,
+  "agent_session_by": "opencode",
+  "capture_deep": true,
+  "allowed_actions": [],
+  "last_reply": "I fixed the feature-carousel tabs so the first tab also registers as an opened state on desktop/mobile, set the How It Works hero heading to 60px, tightened the crisis page’s mobile content column/spacing and added the missing crisis text colors, and adjusted the home feature cards to 358px on mobile plus the Food & Nutrition list to a 2-per-row layout at tablet/mobile before rebuilding. I couldn’t run `rebuild_check` because it isn’t available in this environment, so the updated comparison scores and the remaining missing-word/tab-state claims are unverified.",
+  "asset_budget_usd": 5.0,
+  "generate_assets": false
+}

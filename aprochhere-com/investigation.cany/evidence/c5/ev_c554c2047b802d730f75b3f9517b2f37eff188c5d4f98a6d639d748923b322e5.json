@@ -1,0 +1,61 @@
+{
+  "id": "ev_c554c2047b802d730f75b3f9517b2f37eff188c5d4f98a6d639d748923b322e5",
+  "subject": {
+    "kind": "comparison",
+    "name": "screenshots"
+  },
+  "operation": "web_pixels_compare",
+  "params": {
+    "after_sha256": "24a153c6665095994c28132eaf3faf429800066c09dd8803bb5d6d430fc25bf9",
+    "before_sha256": "f6c1fecf398f5ecb53e161a9823a09e1b8dc460da020f83d0154f2635c5a7f51",
+    "common_area": true,
+    "tolerance": 24
+  },
+  "result": {
+    "changed_bounding_box": {
+      "height": 11853,
+      "width": 390,
+      "x": 0,
+      "y": 18
+    },
+    "comparable": true,
+    "difference_fraction": 0.22065797062006312,
+    "differing_pixels": 1021578,
+    "height": 11871,
+    "identical": false,
+    "ignored_tiles": 101,
+    "layout_similarity": 0.734728169548485,
+    "max_channel_delta": 255,
+    "perceptual_similarity": 0.5070488058503733,
+    "sizes": {
+      "after": {
+        "height": 11925,
+        "width": 390
+      },
+      "before": {
+        "height": 11871,
+        "width": 390
+      }
+    },
+    "tolerance": 24,
+    "total_pixels": 4629690,
+    "width": 390
+  },
+  "summary": "Over the shared 390×11871 area the layout is 73% alike and the detail 51% (1021578 pixel(s) differ exactly).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "linux-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [],
+  "links": []
+}
