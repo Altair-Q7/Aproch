@@ -1,0 +1,119 @@
+name: aproch-erp
+
+x-app: &app
+  image: aproch-erp-local:${ERPNEXT_VERSION:-v16.50.0}
+  pull_policy: never
+  restart: unless-stopped
+  entrypoint: []
+  volumes:
+    - sites:/home/frappe/frappe-bench/sites
+
+services:
+  db:
+    image: mariadb:11.8
+    restart: unless-stopped
+    command: [--character-set-server=utf8mb4, --collation-server=utf8mb4_unicode_ci, --innodb-snapshot-isolation=OFF]
+    environment:
+      MARIADB_ROOT_PASSWORD: ${APROCH_ERP_DB_ROOT_PASSWORD:?Create erp/.env}
+    healthcheck:
+      test: [CMD, healthcheck.sh, --connect, --innodb_initialized]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - db:/var/lib/mysql
+
+  redis-cache:
+    image: redis:8.6-alpine
+    restart: unless-stopped
+
+  redis-queue:
+    image: redis:8.6-alpine
+    restart: unless-stopped
+    volumes:
+      - redis-queue:/data
+
+  configurator:
+    <<: *app
+    restart: "no"
+    entrypoint: [bash, -ec]
+    command:
+      - >-
+        ln -sfnT /home/frappe/frappe-bench/assets sites/assets &&
+        printf 'frappe\nerpnext\naproch_payments\n' > sites/apps.txt &&
+        bench set-config -g db_host db &&
+        bench set-config -gp db_port 3306 &&
+        bench set-config -g redis_cache redis://redis-cache:6379 &&
+        bench set-config -g redis_queue redis://redis-queue:6379 &&
+        bench set-config -g redis_socketio redis://redis-queue:6379 &&
+        bench set-config -gp socketio_port 9000 &&
+        bench set-config -g webserver_host backend &&
+        bench set-config -gp webserver_port 8000
+    depends_on:
+      db:
+        condition: service_healthy
+      redis-cache:
+        condition: service_started
+      redis-queue:
+        condition: service_started
+
+  backend:
+    <<: *app
+    build:
+      context: ..
+      dockerfile: erp/Dockerfile
+      args:
+        ERPNEXT_VERSION: ${ERPNEXT_VERSION:-v16.50.0}
+    environment:
+      GUNICORN_WORKERS: ${GUNICORN_WORKERS:-2}
+      GUNICORN_THREADS: ${GUNICORN_THREADS:-4}
+      APROCH_PAYMENT_MODE: ${APROCH_ERP_PAYMENT_MODE:-}
+      APROCH_ERP_ORIGIN: ${APROCH_ERP_ORIGIN:-http://aproch-erp.localhost:${APROCH_ERP_PORT:-8084}}
+    depends_on:
+      configurator:
+        condition: service_completed_successfully
+
+  worker:
+    <<: *app
+    command: [bench, worker, --queue, "short,default,long"]
+    depends_on:
+      configurator:
+        condition: service_completed_successfully
+
+  scheduler:
+    <<: *app
+    command: [bench, schedule]
+    depends_on:
+      configurator:
+        condition: service_completed_successfully
+
+  websocket:
+    <<: *app
+    command: [node, /home/frappe/frappe-bench/apps/frappe/socketio.js]
+    depends_on:
+      configurator:
+        condition: service_completed_successfully
+
+  frontend:
+    <<: *app
+    command: [nginx-entrypoint.sh]
+    environment:
+      BACKEND: backend:8000
+      SOCKETIO: websocket:9000
+      NGINX_LISTEN_PORT: 80
+      FRAPPE_SITE_NAME_HEADER: aproch.localhost
+      CLIENT_MAX_BODY_SIZE: 50m
+      PROXY_READ_TIMEOUT: 120
+    ports:
+      - "127.0.0.1:${APROCH_ERP_PORT:-8084}:80"
+    networks:
+      default:
+        aliases: [aproch.localhost]
+    depends_on:
+      - backend
+      - websocket
+
+volumes:
+  db:
+  sites:
+  redis-queue:

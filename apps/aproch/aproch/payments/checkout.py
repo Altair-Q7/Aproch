@@ -89,10 +89,13 @@ def capture(session, payment, entity, client_token=None):
     session.db_set({"payment": payment.name, "payment_status": "Paid" if in_time else "Needs review"})
     if in_time:
         from aproch.bookings.lifecycle import confirm
+        from aproch.finance.ngs_booking import queue_test_booking
+
         confirm(session, client_token)
         if payment.purpose == "Nutrition package":
             from aproch.nutrition.plan import start_plan
             start_plan(session, payment)
+        queue_test_booking(session, payment)
     else:
         frappe.get_doc({
             "doctype": "Follow Up", "follow_up_type": "Payment needs review", "client": session.client,

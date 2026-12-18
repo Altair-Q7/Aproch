@@ -8,11 +8,14 @@
 
   async function call(method, params = {}, post = false) {
     const url = API + method + (post ? '' : '?' + new URLSearchParams(params));
-    const response = await fetch(url, post ? {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify(params),
-    } : { headers: { Accept: 'application/json' } });
+    // The public flow uses the booking link for access. A Desk session in the same browser is separate.
+    const options = { credentials: 'omit', headers: { Accept: 'application/json' } };
+    if (post) {
+      options.method = 'POST';
+      options.headers['Content-Type'] = 'application/json';
+      options.body = JSON.stringify(params);
+    }
+    const response = await fetch(url, options);
     let data = {};
     try { data = (await response.json()).message || {}; } catch { /* not JSON */ }
     if (!response.ok || data.error) {
@@ -121,6 +124,7 @@
       const mine = ++request;
       selected = null;
       toDetails.disabled = true;
+      result.className = 'booking-result is-hidden';
       renderDays();
       grid.replaceChildren(el('p', { class: 'booking-loading' }, 'Finding free times…'));
       try {
@@ -291,6 +295,7 @@
           } catch (error) {
             message.textContent = error.message;
             approve.disabled = false;
+            approve.textContent = 'Approve payment';
           }
         } }, 'Approve payment');
         actions.replaceChildren(el('div', { class: 'upi-sheet', role: 'dialog', 'aria-label': 'UPI payment' },

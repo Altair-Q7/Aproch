@@ -1,0 +1,13 @@
+{
+ "doctype": "Page",
+ "name": "aproch-today",
+ "page_name": "aproch-today",
+ "title": "Today",
+ "module": "Aproch Payments",
+ "standard": "Yes",
+ "roles": [
+  {"role": "Aproch Operator"},
+  {"role": "Aproch Refund Manager"},
+  {"role": "System Manager"}
+ ]
+}

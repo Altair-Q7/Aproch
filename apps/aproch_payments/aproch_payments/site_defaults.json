@@ -1,0 +1,81 @@
+{
+  "doctypes": [
+    {
+      "doctype": "DocType",
+      "name": "Aproch Booking",
+      "module": "CRM",
+      "custom": 1,
+      "autoname": "field:booking_reference",
+      "is_submittable": 1,
+      "track_changes": 1,
+      "allow_rename": 1,
+      "fields": [
+        {"fieldname": "booking_reference", "label": "Booking Reference", "fieldtype": "Data", "reqd": 1, "read_only": 1, "unique": 1},
+        {"fieldname": "customer_name", "label": "First Name", "fieldtype": "Data", "reqd": 1},
+        {"fieldname": "phone", "label": "WhatsApp Number", "fieldtype": "Data", "reqd": 1},
+        {"fieldname": "email", "label": "Email", "fieldtype": "Data", "reqd": 1},
+        {"fieldname": "service", "label": "Service", "fieldtype": "Select", "options": "therapy\nnutrition", "reqd": 1, "in_list_view": 1},
+        {"fieldname": "topic", "label": "Topic", "fieldtype": "Data"},
+        {"fieldname": "psychologist", "label": "Practitioner", "fieldtype": "Data", "reqd": 1, "in_list_view": 1},
+        {"fieldname": "session_date", "label": "Session Date", "fieldtype": "Date", "reqd": 1, "in_list_view": 1},
+        {"fieldname": "session_time", "label": "Session Time (IST)", "fieldtype": "Time", "reqd": 1},
+        {"fieldname": "fee", "label": "Fee (INR)", "fieldtype": "Currency", "reqd": 1, "read_only": 1},
+        {"fieldname": "status", "label": "Status", "fieldtype": "Select", "options": "Payment Pending\nAproch Demo Confirmed", "reqd": 1, "read_only": 1, "in_list_view": 1},
+        {"fieldname": "hold_expires_at", "label": "Hold Expires (IST)", "fieldtype": "Datetime", "reqd": 1, "read_only": 1},
+        {"fieldname": "consent", "label": "Booking Consent", "fieldtype": "Check", "reqd": 1, "default": "0"},
+        {"fieldname": "source", "label": "Source", "fieldtype": "Data", "reqd": 1},
+        {"fieldname": "demo_payment_section", "label": "Demo Payment Verification", "fieldtype": "Section Break"},
+        {"fieldname": "demo_payment_reference", "label": "Demo Payment Reference", "fieldtype": "Data", "unique": 1},
+        {"fieldname": "demo_amount_received", "label": "Demo Amount Received (INR)", "fieldtype": "Currency"},
+        {"fieldname": "demo_payment_verified_at", "label": "Demo Payment Verified At", "fieldtype": "Datetime", "read_only": 1}
+      ],
+      "permissions": [
+        {"role": "System Manager", "read": 1, "write": 1, "create": 1, "submit": 1},
+        {"role": "Aproch Demo API", "create": 1},
+        {"role": "Aproch Operator", "read": 1, "write": 1, "submit": 1, "report": 1}
+      ]
+    },
+    {
+      "doctype": "DocType",
+      "name": "Aproch Enquiry",
+      "module": "CRM",
+      "custom": 1,
+      "autoname": "hash",
+      "track_changes": 1,
+      "allow_rename": 1,
+      "fields": [
+        {"fieldname": "full_name", "label": "Full Name", "fieldtype": "Data", "reqd": 1},
+        {"fieldname": "email", "label": "Email", "fieldtype": "Data", "reqd": 1},
+        {"fieldname": "message", "label": "Message", "fieldtype": "Small Text", "reqd": 1},
+        {"fieldname": "status", "label": "Status", "fieldtype": "Select", "options": "Open\nClosed", "reqd": 1, "in_list_view": 1},
+        {"fieldname": "source", "label": "Source", "fieldtype": "Data", "reqd": 1}
+      ],
+      "permissions": [
+        {"role": "System Manager", "read": 1, "write": 1, "create": 1},
+        {"role": "Aproch Demo API", "create": 1},
+        {"role": "Aproch Operator", "read": 1, "write": 1, "report": 1}
+      ]
+    }
+  ],
+  "workflow": {
+    "doctype": "Workflow",
+    "workflow_name": "Aproch Demo Payment Verification",
+    "document_type": "Aproch Booking",
+    "workflow_state_field": "status",
+    "is_active": 1,
+    "override_status": 1,
+    "states": [
+      {"state": "Payment Pending", "doc_status": "0", "allow_edit": "Aproch Operator"},
+      {"state": "Aproch Demo Confirmed", "doc_status": "1", "allow_edit": "Aproch Operator", "update_field": "demo_payment_verified_at", "update_value": "frappe.utils.now()"}
+    ],
+    "transitions": [
+      {
+        "state": "Payment Pending",
+        "action": "Verify Demo Payment",
+        "next_state": "Aproch Demo Confirmed",
+        "allowed": "Aproch Operator",
+        "condition": "doc.source == \"Website Demo\" and doc.demo_payment_reference and doc.demo_payment_reference.startswith(\"DEMO-\") and doc.demo_payment_reference != \"DEMO-\" and doc.fee > 0 and doc.demo_amount_received == doc.fee and doc.hold_expires_at and frappe.utils.get_datetime(doc.hold_expires_at) > frappe.utils.now_datetime()"
+      }
+    ]
+  }
+}

@@ -28,7 +28,7 @@ after_migrate = "aproch.aproch_setup.install.after_migrate"
 scheduler_events = {
     "cron": {
         # Hold expiry, due reminders, no-join alerts and session close-out.
-        "* * * * *": ["aproch.bookings.jobs.every_minute"],
+        "* * * * *": ["aproch.bookings.jobs.every_minute", "aproch.finance.ngs_booking.retry_pending"],
         # The payout sheet for last Monday to Sunday, every Friday at 10:00.
         "0 10 * * 5": ["aproch.finance.payout.create_weekly_payout"],
     },

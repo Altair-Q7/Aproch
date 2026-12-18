@@ -1,0 +1,154 @@
+@import url('./brand.css');
+
+body.aproch-demo-login {
+  --font-stack: var(--aproch-font);
+  --text-color: var(--aproch-ink);
+  --ink-gray-5: #52655d;
+  --ink-gray-6: #42564f;
+  --ink-gray-9: var(--aproch-ink);
+  color: var(--aproch-ink);
+  background: radial-gradient(ellipse at 0% 30%, #fff1e2, transparent 43%),
+              radial-gradient(ellipse at 100% 80%, #e1f5e8, transparent 47%),
+              var(--aproch-paper);
+}
+
+body.aproch-demo-login .page-content-wrapper {
+  display: grid;
+  align-items: center;
+  min-height: 100svh;
+  padding: 42px 14px;
+}
+
+.aproch-demo-login .for-login {
+  display: grid;
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, .94fr);
+  width: min(100%, 930px);
+  margin: 0 auto;
+  border: 1px solid #fff;
+  overflow: hidden;
+  border-radius: 30px;
+  box-shadow: 0 20px 70px #3156441c;
+  background: #fff;
+}
+
+.aproch-login-illustration {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 450px;
+  overflow: hidden;
+  padding: clamp(28px, 5vw, 60px);
+  background:
+    radial-gradient(ellipse at 105% 11%, #d0e8ff, transparent 51%),
+    radial-gradient(ellipse at 20% 110%, #bdeed6, transparent 70%),
+    linear-gradient(130deg, #fff8e8, #e9f8ed);
+  color: var(--aproch-ink);
+}
+
+.aproch-login-illustration::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  width: 75%;
+  height: 35%;
+  right: -14%;
+  bottom: 6%;
+  border: 1px dashed #70b49f;
+  border-radius: 50%;
+  transform: rotate(-19deg);
+}
+
+.aproch-login-kicker {
+  margin: 0 0 10px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: var(--aproch-teal-ink);
+}
+
+.aproch-login-illustration h1 {
+  margin: 0;
+  color: var(--aproch-ink);
+  font-size: clamp(40px, 5.65vw, 69px);
+  font-weight: 700;
+  line-height: .99;
+  letter-spacing: -.065em;
+}
+
+.aproch-login-description {
+  margin: 15px 0 0;
+  font-size: 16px;
+  color: #425d55;
+}
+
+.aproch-login-stickers {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  margin-top: 37px;
+}
+
+.aproch-login-stickers span {
+  display: grid;
+  place-items: center;
+  background: #ffb7d6;
+  width: 66px;
+  height: 66px;
+  border: 2px solid #ffffffbe;
+  border-radius: 19px;
+  box-shadow: 0 8px 15px #28594122;
+  transform: rotate(-9deg);
+}
+
+.aproch-login-stickers span:nth-child(2) { transform: rotate(8deg) translateY(6px); background: #ffe789; }
+.aproch-login-stickers span:nth-child(3) { transform: rotate(-6deg); background: #a4d4ff; }
+.aproch-login-stickers img { width: 42px; height: 42px; border-radius: 12px; }
+
+body.aproch-demo-login :is(.for-login, .for-forgot, .for-login-with-email-link) .login-content {
+  display: flex;
+  align-self: center;
+  justify-self: center;
+  width: 100%;
+  min-height: auto;
+  max-width: 430px;
+  padding: clamp(24px, 4.8vw, 55px);
+  background: #fff;
+  color: var(--aproch-ink);
+}
+
+.aproch-demo-login .page-card-head img.app-logo { max-height: 38px; }
+.aproch-demo-login .page-card-head h4 { color: var(--aproch-ink); font-size: 29px; letter-spacing: -.04em; }
+
+.aproch-demo-login .login-content .page-card-body input:is([type='text'], [type='email'], [type='password']) {
+  min-height: 43px;
+  border-radius: 10px;
+  background: #fffefa;
+}
+
+.aproch-demo-login .login-content .page-card-body input:focus-visible {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px #2563eb20;
+}
+
+.aproch-demo-login .login-content .es-button[data-variant='solid']:not(:disabled) {
+  min-height: 43px;
+  border-radius: 999px;
+  color: white;
+  background: var(--aproch-blue);
+}
+
+.aproch-demo-login .login-content .es-button[data-variant='solid']:not(:disabled):hover {
+  background: var(--aproch-blue-hover);
+}
+
+@media (max-width: 680px) {
+  body.aproch-demo-login .page-content-wrapper { min-height: auto; padding: 24px 10px; }
+  .aproch-demo-login .for-login { grid-template-columns: minmax(0, 1fr); border-radius: 22px; }
+  .aproch-login-illustration { min-height: 155px; padding: 27px 23px; }
+  .aproch-login-illustration h1 { max-width: 11ch; font-size: clamp(33px, 8vw, 48px); }
+  .aproch-login-description { margin-top: 10px; font-size: 14px; }
+  .aproch-login-stickers { display: none; }
+}

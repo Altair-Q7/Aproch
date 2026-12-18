@@ -1,0 +1,17 @@
+{
+ "doctype": "Sidebar",
+ "app": "aproch_payments",
+ "name": "Aproch Payments",
+ "title": "Aproch Payments",
+ "module": "Aproch Payments",
+ "standard": 1,
+ "header_icon": "layout-dashboard",
+ "items": [
+  {"type":"Link","label":"Today","link_type":"Page","link_to":"aproch-today","icon":"layout-dashboard","is_default_module":1},
+  {"type":"Section Break","label":"Practice","collapsible":0},
+  {"type":"Link","label":"Enquiries","link_type":"DocType","link_to":"Aproch Enquiry","icon":"inbox","child":1,"is_default_module":1},
+  {"type":"Link","label":"Bookings","link_type":"DocType","link_to":"Aproch Booking","icon":"calendar-days","child":1,"is_default_module":1},
+  {"type":"Link","label":"Payments & refunds","link_type":"DocType","link_to":"Aproch UPI Payment","icon":"wallet","child":1,"is_default_module":1},
+  {"type":"Link","label":"Administration","link_type":"Page","link_to":"aproch-admin","icon":"settings","is_default_module":1}
+ ]
+}

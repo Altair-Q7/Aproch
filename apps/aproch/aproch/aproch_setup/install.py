@@ -28,7 +28,7 @@ better off without me"""
 
 DEMO_USERS = [
     ("founder@aproch.demo", "Meera", "Founder", ["Founder", "System Manager"], None),
-    ("admin@aproch.demo", "Arun", "Admin", ["Aproch Admin"], None),
+    ("admin@demo.in", "Arun", "Admin", ["Aproch Admin"], None),
     ("safiyath@aproch.demo", "Safiyath", "T S", ["Practitioner"], "Safiyath T S"),
 ]
 

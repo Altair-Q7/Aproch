@@ -1,0 +1,11 @@
+# Optional private link for NGS to reach the Aproch module-policy API.
+services:
+  frontend:
+    networks:
+      aproch_module_control:
+        aliases: [aproch-module-policy]
+
+networks:
+  aproch_module_control:
+    name: ngs-aproch-modules
+    external: true

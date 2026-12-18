@@ -1,0 +1,16 @@
+*
+!apps
+!apps/aproch
+!apps/aproch/aproch
+!apps/aproch/aproch/public
+!apps/aproch/aproch/public/site
+!apps/aproch/aproch/public/site/favicon.svg
+!apps/aproch/aproch/public/site/fonts
+!apps/aproch/aproch/public/site/fonts/*.woff2
+!apps/aproch/aproch/public/site/images
+!apps/aproch/aproch/public/site/images/aproch-logo.svg
+!apps/aproch/aproch/public/site/images/feature-*.jpg
+!apps/aproch_payments
+!apps/aproch_payments/**
+**/__pycache__
+**/*.pyc

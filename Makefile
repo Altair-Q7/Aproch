@@ -9,9 +9,9 @@ EXEC := $(COMPOSE) exec -T backend
 demo: .env build up bootstrap passwords
 
 .env:
-	@python3 -c "import secrets; t=secrets.token_urlsafe; print(f'DB_ROOT_PASSWORD={t(24)}\nADMIN_PASSWORD={t(18)}\nDEMO_PASSWORD=aproch-{secrets.token_hex(3)}\nAPROCH_PORT=8080\nAPROCH_PAYMENT_MODE=simulator')" > .env
+	@python3 -c "import secrets; t=secrets.token_urlsafe; print(f'DB_ROOT_PASSWORD={t(24)}\nADMIN_PASSWORD=admin\nDEMO_PASSWORD=admin\nAPROCH_PORT=8080\nAPROCH_PAYMENT_MODE=simulator')" > .env
 	@chmod 600 .env
-	@echo "Created .env with fresh local passwords."
+	@echo "Created local demo configuration."
 
 build: .env
 	$(COMPOSE) build
@@ -63,6 +63,7 @@ passwords:
 	echo "  Website:  http://127.0.0.1:$$APROCH_PORT/"; \
 	echo "  Desk:     http://127.0.0.1:$$APROCH_PORT/desk/aproch-operations"; \
 	echo "  Logins (password: $$DEMO_PASSWORD)"; \
+	echo "    Administrator          Frappe system owner"; \
 	echo "    founder@aproch.demo    Founder: everything, full client names, refunds, payouts"; \
-	echo "    admin@aproch.demo      Admin: daily queues, masked client names, no exports"; \
+	echo "    admin@demo.in          Admin: daily queues, masked client names, no exports"; \
 	echo "    safiyath@aproch.demo   Practitioner: own sessions and availability only"

@@ -1,4 +1,6 @@
 *
 !apps/aproch
+!apps/aproch_payments
 apps/aproch/**/__pycache__
 apps/aproch/**/node_modules
+apps/aproch_payments/**/__pycache__

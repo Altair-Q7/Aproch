@@ -260,7 +260,12 @@ setInterval(updateIndiaTime, 1000);
     const button=form.querySelector('button[type="submit"]');
     if(button) button.disabled=true;
     try {
-      const response=await fetch('/api/method/aproch.api.public.contact',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(form)))});
+      const response = await fetch('/api/method/aproch.api.public.contact', {
+        method: 'POST',
+        credentials: 'omit',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+      });
       const data=(await response.json()).message||{};
       if(!response.ok) throw new Error(data.error||'Unable to send');
       if(note){note.textContent='Thank you. Your message is with our team (reference '+data.reference+'). We reply within 15 minutes during working hours.';note.style.display='block';}

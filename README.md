@@ -26,19 +26,21 @@ The first run builds the image, which takes about ten minutes. It then creates t
 ```
 Website:  http://127.0.0.1:8080/
 Desk:     http://127.0.0.1:8080/desk/aproch-operations
-Logins (password: aproch-xxxxxx)
+Logins (password: admin)
   founder@aproch.demo    Founder: everything, full client names, refunds, payouts
-  admin@aproch.demo      Admin: daily queues, masked client names, no exports
+  admin@demo.in          Admin: daily queues, masked client names, no exports
   safiyath@aproch.demo   Practitioner: own sessions and availability only
+  Administrator         Frappe system owner
 ```
 
-The passwords are generated into `.env` on the first run. That file stays on your machine and is ignored by git. Everything listens on 127.0.0.1 only.
+The password is `admin` for every browser login, including `Administrator`. The database password stays generated in `.env`, which is ignored by git. Everything listens on 127.0.0.1 only.
 
 | Command | What it does |
 | --- | --- |
 | `make demo` | Build, start, create the site, seed it, print the logins |
-| `make reset` | Throw the site away and seed it again. Dates are relative to today, so run this before each presentation |
-| `make passwords` | Print the logins again |
+| `./demo/start.sh` | Check the website and print the customer-side demo steps |
+| `make reset` | Recreate the local demo site and seed it again |
+| `make passwords` | Print the demo login again |
 | `make test` | Run the test suite on a separate test site |
 | `make restart` | Pick up Python changes in `apps/aproch` |
 | `make logs` / `make shell` / `make down` | Follow logs, open a shell in the backend, stop everything |

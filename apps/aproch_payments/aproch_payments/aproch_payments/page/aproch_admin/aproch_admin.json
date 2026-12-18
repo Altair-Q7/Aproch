@@ -1,0 +1,9 @@
+{
+ "doctype": "Page",
+ "name": "aproch-admin",
+ "page_name": "aproch-admin",
+ "title": "Administration",
+ "module": "Aproch Payments",
+ "standard": "Yes",
+ "roles": [{"role": "System Manager"}]
+}

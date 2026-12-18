@@ -1,0 +1,15 @@
+services:
+  website:
+    image: aproch-erp-website:local
+    build:
+      context: ../Aproch-Health-main
+      args:
+        NEXT_PUBLIC_SITE_URL: ${APROCH_WEB_ORIGIN:-http://aproch-web.localhost:3001}
+    env_file: .website.env
+    environment:
+      APROCH_ERP_URL: http://frontend
+    ports:
+      - "127.0.0.1:${APROCH_WEBSITE_PORT:-3001}:3000"
+    restart: unless-stopped
+    depends_on:
+      - frontend

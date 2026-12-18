@@ -1,0 +1,13 @@
+{
+ "doctype": "DocType",
+ "field_order": ["manufacturing_enabled", "disabled_modules"],
+ "fields": [
+  {"default": "0", "fieldname": "manufacturing_enabled", "fieldtype": "Check", "label": "Manufacturing enabled"},
+  {"fieldname": "disabled_modules", "fieldtype": "Long Text", "label": "Disabled business modules"}
+ ],
+ "issingle": 1,
+ "modified": "2026-12-18 17:00:00.000000",
+ "module": "Aproch Payments",
+ "name": "Aproch Module Controls",
+ "permissions": []
+}
